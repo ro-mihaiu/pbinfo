@@ -6,8 +6,8 @@
     <h1 class="page-title"><%= title %></h1>
     <p class="page-sub"><%= t('unresolved_intro') %></p>
     <form class="unresolved-search" method="get" action="/n" role="search">
-      <label class="sr-only" for="unresolvedSearch"><%= t('unresolved_search') %></label>
-      <input id="unresolvedSearch" type="search" name="q" value="<%= query %>" placeholder="<%= t('unresolved_search') %>" autocomplete="off">
+      <label class="sr-only" for="unresolvedSearch">Caută după ID sau titlu</label>
+      <input id="unresolvedSearch" type="search" name="q" value="<%= query %>" placeholder="Caută după ID sau titlu" autocomplete="off">
       <button class="btn btn-primary btn-sm" type="submit"><%= t('search') %></button>
       <% if (query) { %><a class="btn btn-ghost btn-sm" href="/n"><%= t('reset') %></a><% } %>
     </form>
@@ -29,8 +29,8 @@
   <% if (gradeGroups.length === 0) { %>
     <div class="unresolved-empty card panel">
       <% if (query) { %>
-        <h2>Niciun ID nu a fost găsit</h2>
-        <p>Nu există probleme incomplete cu ID-ul care conține „<%= query %>”. Încearcă alt număr.</p>
+        <h2>Nicio problemă nu a fost găsită</h2>
+        <p>Nu există probleme incomplete pentru „<%= query %>”. Încearcă alt ID sau titlu.</p>
       <% } else { %>
         <h2>Totul este complet</h2>
         <p>Toate problemele din arhivă au enunț și soluție.</p>
@@ -64,7 +64,7 @@
                 <% } else { %>
                   <div class="unresolved-ids">
                     <% category.problems.forEach(function(problem) { %>
-                      <a href="/p/<%= problem.id %>" aria-label="Deschide problema <%= problem.id %>">#<%= problem.id %></a>
+                      <a href="/p/<%= problem.id %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %></a>
                     <% }) %>
                   </div>
                 <% } %>

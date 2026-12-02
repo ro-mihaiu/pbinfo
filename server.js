@@ -311,7 +311,7 @@ app.get('/n', (req, res) => {
   const gradeGroups = getUnresolvedProblemGroups(categoryDefinitions);
 
   if (query) {
-    const matchesQuery = (problem) => String(problem.id).includes(query);
+    const matchesQuery = (problem) => String(problem.id).includes(query) || problem.titles.ro.toLocaleLowerCase('ro').includes(query.toLocaleLowerCase('ro'));
     for (const gradeGroup of gradeGroups) {
       for (const difficultyGroup of gradeGroup.difficulties) {
         for (const category of difficultyGroup.categories) {

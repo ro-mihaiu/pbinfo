@@ -1078,7 +1078,8 @@ body::before { display: none; }
 .unresolved-difficulty + .unresolved-difficulty { margin-top: 16px; }
 .unresolved-difficulty h4 { margin-bottom: 8px; color: var(--text-muted); font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .04em; }
 .unresolved-ids { display: flex; flex-wrap: wrap; gap: 6px; }
-.unresolved-ids a { display: inline-flex; min-width: 48px; justify-content: center; padding: 4px 8px; border: 1px solid var(--border); border-radius: 5px; background: var(--bg-primary); color: var(--accent); font: 12px var(--mono); }
+.unresolved-ids a { display: inline-flex; min-width: 48px; align-items: center; gap: 6px; justify-content: center; padding: 4px 8px; border: 1px solid var(--border); border-radius: 5px; background: var(--bg-primary); color: var(--accent); font: 12px var(--mono); }
+.unresolved-problem-title { color: var(--text-primary); font: 12px var(--sans); }
 .unresolved-ids a:hover { background: var(--accent-soft); border-color: var(--accent); }
 .unresolved-none, .unresolved-empty p { color: var(--text-muted); font-size: 13px; }
 .unresolved-empty { padding: 24px; }
