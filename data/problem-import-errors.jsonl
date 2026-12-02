@@ -79,3 +79,43 @@
 {"id": 1640, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
 {"id": 2626, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
 {"id": 703, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
+{"id": 4923, "status": "access_error", "checked_at": "2026-12-02", "detail": "Page timed out or showed a verification screen; neither missing nor 403 confirmed."}
+{"id": 4927, "status": "access_error", "checked_at": "2026-12-02", "detail": "Page timed out or showed a verification screen; neither missing nor 403 confirmed."}
+{"id": 4700, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4701, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4702, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4703, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4723, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4724, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4732, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4740, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4752, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4755, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4762, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4765, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4778, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4779, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4803, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4808, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4821, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4826, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4851, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4852, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4857, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4863, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4873, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4878, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4879, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4884, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4885, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4886, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4887, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4888, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4889, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4890, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4891, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4892, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4893, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4894, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4895, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id": 4896, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
