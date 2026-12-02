@@ -16,7 +16,7 @@
   <section class="unresolved-summary" aria-label="Rezumat">
     <div class="unresolved-summary-card">
       <strong><%= total %></strong>
-      <span><%= t('unresolved_title') %></span>
+      <span>De verificat</span>
     </div>
     <% categoryTotals.forEach(function(category) { %>
       <div class="unresolved-summary-card">
@@ -26,14 +26,16 @@
     <% }) %>
   </section>
 
+  <p class="unresolved-queue-note">Lista principală conține doar problemele care nu au fost verificate încă. Problemele deja analizate apar mai jos, în listele de urmărire.</p>
+
   <% if (gradeGroups.length === 0) { %>
     <div class="unresolved-empty card panel">
       <% if (query) { %>
         <h2>Nicio problemă nu a fost găsită</h2>
         <p>Nu există probleme incomplete pentru „<%= query %>”. Încearcă alt ID sau titlu.</p>
       <% } else { %>
-        <h2>Totul este complet</h2>
-        <p>Toate problemele din arhivă au enunț și soluție.</p>
+        <h2>Lista de verificare este goală</h2>
+        <p>Problemele deja verificate pot avea în continuare nevoie de o soluție sau de un nou acces la PBInfo.</p>
       <% } %>
     </div>
   <% } else { %>
@@ -75,6 +77,35 @@
       </section>
     <% }) %>
   <% } %>
+
+  <section class="unresolved-followups" aria-label="Probleme verificate">
+    <h2>Probleme verificate</h2>
+    <p>Aceste ID-uri au ieșit din lista principală și nu vor fi verificate din nou în loturile obișnuite.</p>
+    <% [
+      { key: 'solution', label: 'Enunț găsit — soluție de adăugat' },
+      { key: 'both', label: 'Date verificate — enunț și soluție de completat' },
+      { key: 'statement', label: 'Soluție existentă — enunț de completat' },
+      { key: 'retry403', label: 'Acces 403 — de reîncercat separat' },
+      { key: 'retryOther', label: 'Alte erori de acces — de reîncercat separat' },
+      { key: 'missing', label: '404 — problemă inexistentă pe PBInfo' }
+    ].forEach(function(group) { %>
+      <section class="unresolved-followup-group card panel">
+        <header class="unresolved-category-head">
+          <h3><%= group.label %></h3>
+          <span><%= reviewed[group.key].length %></span>
+        </header>
+        <% if (reviewed[group.key].length) { %>
+          <div class="unresolved-ids">
+            <% reviewed[group.key].forEach(function(problem) { %>
+              <a href="/p/<%= problem.id %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %></a>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <p class="unresolved-none">Nicio problemă în această categorie.</p>
+        <% } %>
+      </section>
+    <% }) %>
+  </section>
 </main>
 
 <%- include('partials/footer') %>

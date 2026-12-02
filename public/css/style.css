@@ -1083,6 +1083,12 @@ body::before { display: none; }
 .unresolved-official-status { color: var(--text-muted); font: 11px var(--sans); }
 .unresolved-ids a:hover { background: var(--accent-soft); border-color: var(--accent); }
 .unresolved-none, .unresolved-empty p { color: var(--text-muted); font-size: 13px; }
+.unresolved-queue-note { margin: -20px 0 30px; color: var(--text-muted); font-size: 13px; }
+.unresolved-followups { margin: 44px 0 60px; }
+.unresolved-followups > h2 { font-size: 22px; margin-bottom: 6px; }
+.unresolved-followups > p { color: var(--text-muted); font-size: 13px; margin-bottom: 18px; }
+.unresolved-followup-group { padding: 18px 20px; margin: 12px 0; }
+.unresolved-followup-group .unresolved-category-head { margin-bottom: 12px; }
 .unresolved-empty { padding: 24px; }
 .unresolved-empty h2 { margin-bottom: 6px; font-size: 18px; }
 @media (max-width: 700px) {

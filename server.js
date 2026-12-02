@@ -202,7 +202,7 @@ app.get('/archive', (req, res) => {
 });
 
 // Problems missing a solution and/or statement
-function getUnresolvedProblemGroups(categoryDefinitions) {
+function getUnresolvedProblemGroups(categoryDefinitions, reviewedIds = new Set()) {
   const byGrade = new Map();
 
   function getGradeKey(value) {
@@ -221,6 +221,7 @@ function getUnresolvedProblemGroups(categoryDefinitions) {
   }
 
   for (const problem of store.getProblems()) {
+    if (reviewedIds.has(problem.id)) continue;
     const statementExists = hasStatement(problem);
     const solutionExists = store.hasSolution(problem.id);
     if (statementExists && solutionExists) continue;
@@ -302,13 +303,58 @@ function summarizeUnresolvedGroups(gradeGroups, categoryDefinitions) {
   return { gradeGroups, total, categoryTotals };
 }
 
+function getReviewedProblemStatuses() {
+  const statuses = new Map();
+  const directory = path.join(__dirname, 'data/recovery-batches');
+  try {
+    for (const file of fs.readdirSync(directory).filter((name) => name.endsWith('.tsv')).sort()) {
+      const lines = fs.readFileSync(path.join(directory, file), 'utf8').split(/\r?\n/).slice(1);
+      for (const line of lines) {
+        const columns = line.split('\t');
+        const id = Number(columns[0]);
+        const status = columns[4];
+        if (!Number.isInteger(id) || !['verified', 'official_missing', 'http_403', 'access_error'].includes(status)) continue;
+        if (!statuses.has(id) || status === 'verified') statuses.set(id, status);
+      }
+    }
+  } catch (error) {
+    console.error('Failed to read recovery batches:', error.message);
+  }
+  return statuses;
+}
+
 app.get('/n', (req, res) => {
   const query = String(req.query.q || '').trim();
   const categoryDefinitions = ['both', 'solution', 'statement'].map((key) => ({
     key,
     label: res.locals.t(`unresolved_${key}`)
   }));
-  const gradeGroups = getUnresolvedProblemGroups(categoryDefinitions);
+  const reviewedStatus = getReviewedProblemStatuses();
+  const gradeGroups = getUnresolvedProblemGroups(categoryDefinitions, new Set(reviewedStatus.keys()));
+  const reviewed = { solution: [], both: [], statement: [], retry403: [], retryOther: [], missing: [] };
+  for (const problem of store.getProblems()) {
+    const status = reviewedStatus.get(problem.id);
+    if (!status) continue;
+    if (status === 'official_missing') {
+      reviewed.missing.push(problem);
+    } else if (status === 'http_403') {
+      reviewed.retry403.push(problem);
+    } else if (status === 'access_error') {
+      reviewed.retryOther.push(problem);
+    } else {
+      const statementExists = ['enunt', 'cerinta', 'date_intrare', 'date_iesire', 'restrictii']
+        .some((key) => String(problem.details?.[key] || '').trim())
+        || !!store.getParsedStatement(problem.id)?.some((section) => String(section.content || '').trim());
+      const solutionExists = store.hasSolution(problem.id);
+      if (!statementExists && !solutionExists) reviewed.both.push(problem);
+      else if (!solutionExists) reviewed.solution.push(problem);
+      else if (!statementExists) reviewed.statement.push(problem);
+    }
+  }
+  if (query) {
+    const matches = (problem) => String(problem.id).includes(query) || problem.titles.ro.toLocaleLowerCase('ro').includes(query.toLocaleLowerCase('ro'));
+    for (const key of Object.keys(reviewed)) reviewed[key] = reviewed[key].filter(matches);
+  }
 
   if (query) {
     const matchesQuery = (problem) => String(problem.id).includes(query) || problem.titles.ro.toLocaleLowerCase('ro').includes(query.toLocaleLowerCase('ro'));
@@ -342,6 +388,7 @@ app.get('/n', (req, res) => {
     title: res.locals.t('unresolved_title'),
     query,
     officialStatus,
+    reviewed,
     ...groups
   });
 });
