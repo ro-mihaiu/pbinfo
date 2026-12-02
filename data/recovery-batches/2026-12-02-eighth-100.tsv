@@ -1,101 +1,101 @@
 id	title	grade	difficulty	status	solution
-4665	ExpectedNiceNumbers	11	3	verified	
-1447	SecventaK	11	3	verified	
-4515	running_max	11	3	verified	
-1671				official_missing	
-3675				http_403	
-4397	Lamargini	9	4	verified	
-203				official_missing	
-3523	John	11	3	verified	
-4038				official_missing	
-2467	grup1	11	4	verified	
-1692	Calafat	11	4	verified	
-5010				http_403	
-3261	infestation	11	4	verified	
-2907	DivisionXXL	10	3	verified	
-1035	Blis	11	4	verified	
-4612	acoperire2	11	4	verified	
-1680	Sushi	11	4	verified	
-4141	autostrada1	9	4	verified	
-4080				official_missing	
-1480				official_missing	
-2472	fractal	9	4	verified	
-1736	Cuie	11	4	verified	
-4358	programari	11	4	verified	
-4603				official_missing	
-2517	panou	9	4	verified	
-1253				official_missing	
-3172				official_missing	
-1543				official_missing	
-1146	Greieri	9	4	verified	
-5000	Zapada1	9	4	verified	
+4665	ExpectedNiceNumbers	11	3	verified	-
+1447	SecventaK	11	3	verified	-
+4515	running_max	11	3	verified	-
+1671				official_missing	-
+3675				http_403	-
+4397	Lamargini	9	4	verified	-
+203				official_missing	-
+3523	John	11	3	verified	-
+4038				official_missing	-
+2467	grup1	11	4	verified	-
+1692	Calafat	11	4	verified	-
+5010				http_403	-
+3261	infestation	11	4	verified	-
+2907	DivisionXXL	10	3	verified	-
+1035	Blis	11	4	verified	-
+4612	acoperire2	11	4	verified	-
+1680	Sushi	11	4	verified	-
+4141	autostrada1	9	4	verified	-
+4080				official_missing	-
+1480				official_missing	-
+2472	fractal	9	4	verified	-
+1736	Cuie	11	4	verified	-
+4358	programari	11	4	verified	-
+4603				official_missing	-
+2517	panou	9	4	verified	-
+1253				official_missing	-
+3172				official_missing	-
+1543				official_missing	-
+1146	Greieri	9	4	verified	-
+5000	Zapada1	9	4	verified	-
 4683	FLsiMakeList	10	1	verified	added
-3651	ghem	9	4	verified	
-3687	Back to the Himalayas	10	4	verified	
-3204				official_missing	
-2286				official_missing	
-4426				official_missing	
-2744				official_missing	
-1274				http_403	
-685	Domino	9	4	verified	
-3600	numbers_tree	11	3	verified	
-2451	mexitate	9	4	verified	
-4066	LantZ		1	verified	
-2755				official_missing	
-1407				official_missing	
-711	desc	11	4	verified	
-4257				official_missing	
-1271				official_missing	
-4617	parking	10	4	verified	
-2188				official_missing	
-2972	rufe	11	4	verified	
-2854				http_403	
-3756	Bisortare	11	4	verified	
+3651	ghem	9	4	verified	-
+3687	Back to the Himalayas	10	4	verified	-
+3204				official_missing	-
+2286				official_missing	-
+4426				official_missing	-
+2744				official_missing	-
+1274				http_403	-
+685	Domino	9	4	verified	-
+3600	numbers_tree	11	3	verified	-
+2451	mexitate	9	4	verified	-
+4066	LantZ		1	verified	-
+2755				official_missing	-
+1407				official_missing	-
+711	desc	11	4	verified	-
+4257				official_missing	-
+1271				official_missing	-
+4617	parking	10	4	verified	-
+2188				official_missing	-
+2972	rufe	11	4	verified	-
+2854				http_403	-
+3756	Bisortare	11	4	verified	-
 3822	GCD2	11	4	verified	added
-1788	Rege1	11	4	verified	
-4362	sir16	9	4	verified	
-3705	rectangles	10	4	verified	
-1589				official_missing	
-3947				official_missing	
-3517				http_403	
-2386				official_missing	
+1788	Rege1	11	4	verified	-
+4362	sir16	9	4	verified	-
+3705	rectangles	10	4	verified	-
+1589				official_missing	-
+3947				official_missing	-
+3517				http_403	-
+2386				official_missing	-
 4354	HalfSortQS	10	2	verified	added
-3868	Planete	11	2	verified	
-2425	peri	9	4	verified	
-3532				http_403	
-4293	arborel	11	2	verified	
-4659	p13	9	4	verified	
-2591				official_missing	
-1402				official_missing	
-3515				http_403	
-3965				access_error	
-3069	maya	10	4	verified	
-1627				official_missing	
-4976	Mario2	9	4	verified	
-1757	Sec	11	4	verified	
-3635	Arithmetic Equality	11	4	verified	
-3531				official_missing	
-2504				official_missing	
-1836				official_missing	
-1634				official_missing	
-4658	puzzle1	9	4	verified	
-4063	Cartierul	11	3	verified	
-717	Implementare	10	4	verified	
-3777	FeteSiBaieti	10	4	verified	
-3606	limbaj	10	4	verified	
-2992				official_missing	
-2492	pqstr	11	4	verified	
-2832				official_missing	
-4977	rotatii	11	4	verified	
-1769	albume	11	4	verified	
-1201	Text1	11	4	verified	
+3868	Planete	11	2	verified	-
+2425	peri	9	4	verified	-
+3532				http_403	-
+4293	arborel	11	2	verified	-
+4659	p13	9	4	verified	-
+2591				official_missing	-
+1402				official_missing	-
+3515				http_403	-
+3965				access_error	-
+3069	maya	10	4	verified	-
+1627				official_missing	-
+4976	Mario2	9	4	verified	-
+1757	Sec	11	4	verified	-
+3635	Arithmetic Equality	11	4	verified	-
+3531				official_missing	-
+2504				official_missing	-
+1836				official_missing	-
+1634				official_missing	-
+4658	puzzle1	9	4	verified	-
+4063	Cartierul	11	3	verified	-
+717	Implementare	10	4	verified	-
+3777	FeteSiBaieti	10	4	verified	-
+3606	limbaj	10	4	verified	-
+2992				official_missing	-
+2492	pqstr	11	4	verified	-
+2832				official_missing	-
+4977	rotatii	11	4	verified	-
+1769	albume	11	4	verified	-
+1201	Text1	11	4	verified	-
 2421	CalculSume	11	2	verified	added
 5022	FlsiADD	10	1	verified	added
-1525				official_missing	
-2365				official_missing	
-3599				official_missing	
+1525				official_missing	-
+2365				official_missing	-
+3599				official_missing	-
 4556	InlocuireRec3		1	verified	added
-3473				http_403	
-2389				official_missing	
-1729	Dorel	10	4	verified	
-2374				official_missing	
+3473				http_403	-
+2389				official_missing	-
+1729	Dorel	10	4	verified	-
+2374				official_missing	-
