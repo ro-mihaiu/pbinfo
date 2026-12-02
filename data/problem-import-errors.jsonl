@@ -61,3 +61,21 @@
 {"id": 4372, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
 {"id": 4514, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
 {"id": 3061, "status": "access_error", "checked_at": "2026-12-02", "detail": "Official page navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE. Not classified as missing or 403; retry later."}
+{"id": 2762, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; the statement was not available."}
+{"id": 1721, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 2284, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1964, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1521, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 6, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1814, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1361, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1635, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 2618, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; the statement was not available."}
+{"id": 22, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1817, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1367, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page."}
+{"id": 1076, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
+{"id": 2089, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
+{"id": 1640, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
+{"id": 2626, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
+{"id": 703, "status": "access_error", "checked_at": "2026-12-02", "detail": "Navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE; not classified as 403 or missing."}
