@@ -329,10 +329,19 @@ app.get('/n', (req, res) => {
   }
 
   const groups = summarizeUnresolvedGroups(gradeGroups, categoryDefinitions);
+  let officialStatus = new Map();
+  try {
+    officialStatus = new Map(fs.readFileSync(path.join(__dirname, 'data/problem-import-errors.jsonl'), 'utf8')
+      .split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line))
+      .map((entry) => [Number(entry.id), entry.status]));
+  } catch (error) {
+    console.error('Failed to read problem import statuses:', error.message);
+  }
 
   res.render('unresolved', {
     title: res.locals.t('unresolved_title'),
     query,
+    officialStatus,
     ...groups
   });
 });

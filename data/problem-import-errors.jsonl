@@ -1,4 +1,10 @@
-{"id":4904,"status":"http_403","checked_at":"2026-12-02","detail":"Official page returned 403; title, class, difficulty and statement could not be verified."}
-{"id":4913,"status":"http_404","checked_at":"2026-12-02","detail":"Official page returned 404; confirm whether the problem has been removed or its ID changed."}
-{"id":4930,"status":"http_403","checked_at":"2026-12-02","detail":"Official page returned 403; metadata and statement were not imported."}
-{"id":4939,"status":"http_403","checked_at":"2026-12-02","detail":"Official page returned 403; metadata and statement were not imported."}
+{"id": 4904, "status": "http_403", "checked_at": "2026-12-02", "detail": "Official page returned 403; title, class, difficulty and statement could not be verified."}
+{"id": 4913, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed its 404 / Pagina nu există page; no official problem is available for this ID."}
+{"id": 4930, "status": "http_403", "checked_at": "2026-12-02", "detail": "Official page returned 403; metadata and statement were not imported."}
+{"id": 4939, "status": "http_403", "checked_at": "2026-12-02", "detail": "Official page returned 403; metadata and statement were not imported."}
+{"id": 349, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 2133, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 2277, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 3000, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 3016, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 4016, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}

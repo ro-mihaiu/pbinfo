@@ -64,7 +64,7 @@
                 <% } else { %>
                   <div class="unresolved-ids">
                     <% category.problems.forEach(function(problem) { %>
-                      <a href="/p/<%= problem.id %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %></a>
+                      <a href="/p/<%= problem.id %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %><% if (officialStatus.get(problem.id) === 'official_missing') { %><span class="unresolved-official-status">Nu există pe PBInfo</span><% } else if (officialStatus.get(problem.id) === 'http_403') { %><span class="unresolved-official-status">PBInfo: acces 403</span><% } %></a>
                     <% }) %>
                   </div>
                 <% } %>
