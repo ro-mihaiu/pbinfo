@@ -181,3 +181,34 @@
 {"id":3125,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
 {"id":1586,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
 {"id":3601,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":3136,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":4328,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1552,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2927,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":1524,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2986,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":3809,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2567,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":266,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":3494,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":3710,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1386,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2040,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1841,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1657,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":3137,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":3892,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":3138,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":4258,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":3186,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":174,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2984,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":2003,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2701,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":1853,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":2988,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":3099,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":3455,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":39,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1624,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1746,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
