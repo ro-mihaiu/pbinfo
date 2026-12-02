@@ -49,3 +49,14 @@
 {"id": 3280, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
 {"id": 4003, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
 {"id": 5011, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
+{"id": 4, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 818, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 940, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 2159, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 2190, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 2379, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 2481, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 3228, "status": "official_missing", "checked_at": "2026-12-02", "detail": "PBInfo displayed 404 / Pagina nu există."}
+{"id": 3279, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
+{"id": 4372, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
+{"id": 4514, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}

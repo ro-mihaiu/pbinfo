@@ -98,15 +98,15 @@
 {"id": 4847, "title": "ParcareMall", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
 {"id": 4848, "title": "Loterie", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 2, "clasa": 9, "tags": []}
 {"id": 4849, "title": "Trixie2", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 3, "clasa": 11, "tags": []}
-{"id": 4853, "title": "Teren2", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 10, "tags": []}
+{"id": 4853, "title": "Teren2", "enunt": "Un teren dreptunghiular este împărțit în parcele de arie egală.", "cerinta": "Definiți teren(x, y): afișați toate numerele pare de parcele, în ordine crescătoare, care divid aria și sunt strict mai mici decât aria unei parcele. Dacă nu există soluții, afișați nu exista.", "date_intrare": "x și y sunt între 2 și 100. Se trimite doar funcția.", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 10, "tags": []}
 {"id": 4854, "title": "Matrice21", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
 {"id": 4855, "title": "Centrala", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 2, "clasa": 9, "tags": []}
 {"id": 4856, "title": "cb_0", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
 {"id": 4859, "title": "CautaKth", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 2, "clasa": 10, "tags": []}
 {"id": 4860, "title": "Construct_Arbore", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 2, "clasa": 11, "tags": []}
-{"id": 4861, "title": "pal3", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
+{"id": 4861, "title": "pal3", "enunt": "Se citește un număr de trei cifre.", "cerinta": "Verificați dacă prima și ultima cifră sunt identice.", "date_intrare": "Citiți n.", "date_iesire": "Afișați DA pentru un palindrom, altfel NU.", "restrictii": "100 ≤ n ≤ 999.", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
 {"id": 4862, "title": "2n", "enunt": "Un număr natural are exact opt cifre.", "cerinta": "Verificați dacă primele patru cifre sunt identice cu ultimele patru.", "date_intrare": "Citiți numărul n de la tastatură.", "date_iesire": "Afișați DA dacă sunt egale, altfel NU.", "restrictii": "10000000 ≤ n ≤ 99999999.", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
-{"id": 4865, "title": "Copacul", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
+{"id": 4865, "title": "Copacul", "enunt": "La fiecare pas, două fructe sunt înlocuite cu unul: fructe identice produc o pară, fructe diferite produc un măr.", "cerinta": "Afișați numărul de zile până rămâne un singur fruct și tipul acestuia.", "date_intrare": "Citiți numărul de mere a și de pere b.", "date_iesire": "Afișați zilele pe primul rând și mar sau para pe al doilea.", "restrictii": "1 ≤ a,b ≤ 1000000000.", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
 {"id": 4866, "title": "MEX", "enunt": "MEX este cel mai mic număr natural pozitiv absent dintr-un șir. O operație poate modifica un element la orice valoare între 0 și n.", "cerinta": "Determinați câte operații sunt necesare minimum pentru ca MEX să devină k.", "date_intrare": "mex.in: n și k, apoi cele n elemente.", "date_iesire": "mex.out: numărul minim.", "restrictii": "1 ≤ n ≤ 100000; 1 ≤ k ≤ n; 0 ≤ a[i] ≤ n.", "exemple": [], "dificultate": 1, "clasa": 11, "tags": []}
 {"id": 4867, "title": "Asociat", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
 {"id": 4868, "title": "Echilibru", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 1, "clasa": 9, "tags": []}
@@ -252,3 +252,29 @@
 {"id": 4364, "title": "LHC", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
 {"id": 4378, "title": "HarapAlb", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
 {"id": 4500, "title": "gauss_partitions", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 3, "clasa": 11, "tags": []}
+{"id": 696, "title": "Mario", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 700, "title": "Labir", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 716, "title": "cmin", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 873, "title": "Vase", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 3, "clasa": 10, "tags": []}
+{"id": 1093, "title": "Text", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 1097, "title": "Placare", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
+{"id": 1113, "title": "Rascoala", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 1164, "title": "inception", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 1219, "title": "Cript", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 1235, "title": "Nessie", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
+{"id": 1239, "title": "Fractii3", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 2068, "title": "kpal", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 2485, "title": "nxy", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 2505, "title": "jocxzero", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
+{"id": 2536, "title": "kst", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 3004, "title": "Links", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 3106, "title": "points1", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 10, "tags": []}
+{"id": 3126, "title": "arbori_in_graf", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 3, "clasa": 11, "tags": []}
+{"id": 3177, "title": "arborelantmaxim", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 3, "clasa": 11, "tags": []}
+{"id": 3299, "title": "mostenire2", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
+{"id": 4026, "title": "Order", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 4046, "title": "parfum", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
+{"id": 4117, "title": "schema", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 11, "tags": []}
+{"id": 4199, "title": "flowers", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
+{"id": 4203, "title": "NumberOfPoints", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 3, "clasa": 11, "tags": []}
+{"id": 4396, "title": "Dale", "enunt": "", "cerinta": "", "date_intrare": "", "date_iesire": "", "restrictii": "", "exemple": [], "dificultate": 4, "clasa": 9, "tags": []}
