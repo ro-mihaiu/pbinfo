@@ -60,3 +60,4 @@
 {"id": 3279, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
 {"id": 4372, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
 {"id": 4514, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo returned 403; content could not be verified."}
+{"id": 3061, "status": "access_error", "checked_at": "2026-12-02", "detail": "Official page navigation failed with net::ERR_HTTP_RESPONSE_CODE_FAILURE. Not classified as missing or 403; retry later."}
