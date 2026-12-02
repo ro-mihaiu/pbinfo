@@ -119,3 +119,15 @@
 {"id": 4894, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
 {"id": 4895, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
 {"id": 4896, "status": "http_403", "checked_at": "2026-12-02", "detail": "PBInfo displayed 403 / Acces Interzis; statement unavailable."}
+{"id":2691,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":5,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":615,"status":"access_error","checked_at":"2026-12-02","detail":"PBInfo displayed verification screen; statement unavailable."}
+{"id":2452,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1338,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":1210,"status":"official_missing","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 404; problem page does not exist."}
+{"id":4957,"status":"access_error","checked_at":"2026-12-02","detail":"Scrape failed without a reliable HTTP status; statement unavailable."}
+{"id":3130,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":4453,"status":"http_403","checked_at":"2026-12-02","detail":"PBInfo returned HTTP 403 / Acces Interzis; not classified as missing."}
+{"id":4991,"status":"access_error","checked_at":"2026-12-02","detail":"Scrape failed without a reliable HTTP status; statement unavailable."}
+{"id":4493,"status":"access_error","checked_at":"2026-12-02","detail":"Scrape failed without a reliable HTTP status; statement unavailable."}
+{"id":2957,"status":"access_error","checked_at":"2026-12-02","detail":"Scrape failed without a reliable HTTP status; statement unavailable."}
