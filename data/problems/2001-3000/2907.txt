@@ -1,0 +1,28 @@
+Cerința
+
+Se dau numerele reale n și m, să se determine câtul lui nm afișat cu 6 zecimale exacte, iar pe urmatorul rând se afișeză n%m pentru numere întregi și fmod(n,m) pentru numere reale. fmod se calculează ca n-(parte_întreagă(n/m))*m).
+
+Date de intrare
+
+Programul citește de la tastatură numerele n și m, separate prin spații.
+
+Date de ieșire
+
+Programul va pe ecran pe primul rând câtul nm cu 6 zecimale exacte, și pe al doilea rând restul împărțirii lui n/m.
+
+Restricții și precizări
+
+- Numerele pot fi reale și/sau negative
+- 1≤nrcif(n)≤100.000
+- 1≤nrcif(m)≤100.000
+
+Exemplu:
+
+**Intrare**
+
+10 3
+
+**Iesire**
+
+3.333333
+1

@@ -1,7 +1,3 @@
-#4830
-casute
-Sursa: https://www.pbinfo.ro/probleme/4830/casute
-
 Există N căsuțe (pătrățele), așezate în ordine, de la stânga la dreapta, numerotate de la 1 la N. În interiorul fiecărei căsuțe putem scrie câte un număr natural. Inițial, în fiecare căsuță scriem același număr 0. Executăm, în ordine, Q operații, care pot fi de trei tipuri:
 
 - Primul tip de operație se codifică prin 1 st dr nr și înseamnă că în fiecare căsuță cu indicii între st inclusiv și dr exclusiv ștergem numerele care existau înainte și scriem în locul lor același număr nr.
@@ -39,7 +35,7 @@ Restricții și precizări
 - Pentru 15 puncte, N ≤ 1.000.000.000, D = 1, Op = {1, 2, 3}
 - Pentru 10 puncte, N ≤ 1.000.000.000, D = 0, Op = {1, 2, 3}
 
-Exemplu
+Exemplu:
 
 casute.in
 
@@ -68,7 +64,7 @@ casute.out
 1
 1
 
-### Explicație
+Explicație
 
 Sunt N = 9 căsuțe. Inițial numerele din cele 9 căsuțe sunt: 0 0 0 0 0 0 0 0 0 (scriem 0 pe toate pozițiile).
 

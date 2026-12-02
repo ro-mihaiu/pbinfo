@@ -1,0 +1,27 @@
+Se dă un dreptunghi cu lungimea egală cu 2N centimetri și lățimea egală cu 3 centimetri.
+
+Cerința
+
+Să se determine numărul M al pavărilor distincte cu dale dreptunghiulare care au lungimea egală cu un centimetru și lățimea egală cu 2 centimetri.
+
+Date de intrare
+
+Fișierul de intrare pavare.in conține pe prima linie numărul natural nenul N, reprezentând jumătatea lungimii dreptunghiului.
+
+Date de ieșire
+
+Fișierul de ieșire pavare.out va conține pe prima linie numărul natural nenul, reprezentând numărul modalităților de a pava dreptunghiul.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 100
+
+Exemplu:
+
+pavare.in
+
+2
+
+pavare.out
+
+11

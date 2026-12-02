@@ -1,0 +1,30 @@
+Cerința
+
+Se dau n şi k numere naturale. Calculați suma ∑i=1nik.
+
+Date de intrare
+
+Programul citește de la tastatură numerele naturale n şi k.
+
+Date de ieșire
+
+Programul va afișa pe ecran valoarea sumei ∑i=1nik, modulo 1.000.000.007.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 100.000 şi 1 ≤ k ≤ 1.000.000.000 pentru 70% din teste
+- 1 ≤ n ≤ 1.000.000.000 şi 1 ≤ k ≤ 100.000 pentru 30% din teste
+
+Exemplu:
+
+**Intrare**
+
+5 3
+
+**Ieșire**
+
+225
+
+Explicație
+
+∑i=15i3=13+23+33+43+53=225

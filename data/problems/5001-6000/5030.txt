@@ -1,0 +1,22 @@
+Cerința
+
+La o paradă de modă se prezintă modele de rochii și costume, iar ordinea acestora este dată ca o succesiune de cifre, cele impare reprezentând rochii, iar cele pare costume; în prezentare este inclus cel puțin un costum. Subprogramul moda are doi parametri:
+
+- n, prin care primește un număr natural din intervalul [0, 1.000.000.000], ale cărui cifre, de la stânga la dreapta, corespund modelelor, în ordinea prezentării lor;
+- pc, prin care furnizează numărul de ordine al primului costum prezentat.
+
+Scrieți definiția completă a subprogramului C/C++.
+
+Restricții și precizări
+
+- numele subprogramului va fi moda
+- parametrii sunt în ordine, n și pc
+- tipul parametrilor va fi int
+
+Exemplu
+
+Dacă n = 576798, atunci pc = 3.
+
+Important
+
+Soluția propusă va conține doar definiția funcției cerute. Prezența în soluție a altor instrucțiuni poate duce erori de compilare sau de execuție care vor avea ca efect depunctarea soluției.

@@ -1,7 +1,3 @@
-#4829
-cartonase4
-Sursa: https://www.pbinfo.ro/probleme/4829/cartonase4
-
 Maria inventează mereu câte ceva și îl provoacă la joacă pe fratele ei mai mic Petru. De data aceasta alege N cartonașe, pe care sunt înscrise valorile naturale distincte de la 1 la N (fiecare astfel de număr apare pe câte un singur cartonaș), le amestecă și le așează unul lângă altul într-un șir. După amestecare numerotează cartonașele cu valori de la 1 la N, după ordinea așezării în șir. Apoi îi formulează diverse cerințe lui Petru. Petru a învățat să programeze și acum dorește să scrie un program pentru a-i răspunde Mariei repede și fără să se mai gândească mult.
 
 Cerința
@@ -41,7 +37,7 @@ Restricții și precizări
 - Pentru 41 de puncte, C = 2
 - Pentru 36 de puncte, C = 3
 
-Exemplu
+Exemplul 1:
 
 cartonase.in
 
@@ -54,11 +50,11 @@ cartonase.out
 
 2
 
-### Explicație
+Explicație
 
 C = 1, poz = 5, pe cartonașul 5 se află valoarea 4. Primele două cartonașe din șirul dat au înscrise valori mai mici decât 4 iar al treilea are o valoare mai mare.
 
-Exemplu
+Exemplul 2:
 
 cartonase.in
 
@@ -70,11 +66,11 @@ cartonase.out
 
 3 6
 
-### Explicație
+Explicație
 
 C = 2, pe primele 3 cartonașe se află valorile 1, 2, 3 și, de asemenea, pe primele 6 cartonașe se află valorile 1, 2, 3, 4, 5, 6.
 
-Exemplu
+Exemplul 3:
 
 cartonase.in
 
@@ -86,6 +82,6 @@ cartonase.out
 
 1 2 4 5
 
-### Explicație
+Explicație
 
 C = 3, pe primul cartonaș (p = 1) se află p - 1 = 0 valori conform cerinței. Pe primele p = 2 cartonașe se află p - 1 = 1 valori conform cerinței (1). Pe primele p = 3 cartonașe se află 3 valori conform cerinței (1, 2, 3). Pe primele p = 4 cartonașe se află p - 1 = 3 valori conform cerinței (1, 2, 3). Pe primele p = 5 cartonașe se află p - 1 = 4 valori conform cerinței (1, 2, 3, 5). Pe primele p = 6 cartonașe se află 6 valori conform cerinței (1, 2, 3, 4, 5, 6).

@@ -1,7 +1,3 @@
-#4867
-Asociat
-Sursa: https://www.pbinfo.ro/probleme/4867/asociat
-
 Cerința
 
 Două numere naturale se numesc asociate dacă sumele cifrelor lor se împart exact la 2 sau la 3 sau la 5. Date două numere naturale a și b, să se verifice dacă sunt asociate.
@@ -18,7 +14,7 @@ Restricții și precizări
 
 - 1 ≤ a,b ≤ 1.000.000.000
 
-Exemplu
+Exemplul 1:
 
 **Intrare**
 
@@ -28,7 +24,7 @@ Exemplu
 
 DA
 
-### Explicație
+Explicație
 
 Suma cifrelor primului numer este 3, iar suma cifrelor celui de-al doilea este 5.
 

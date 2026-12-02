@@ -1,0 +1,13 @@
+Cerința
+
+Să se scrie o funcție Python care primește ca parametru un număr natural și returnează valoarea cifrei sale maxime.
+
+Restricții și precizări
+
+- nume funcției va fi CifMax
+- va avea un singur parametru, număr natural
+- returnează scifra maximă a valorii date ca parametru
+
+Exemplu:
+
+Apelul CifMax(2705) va returna 7

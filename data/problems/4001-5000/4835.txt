@@ -1,7 +1,3 @@
-#4835
-vnoroc
-Sursa: https://www.pbinfo.ro/probleme/4835/vnoroc
-
 Pentru avea succes la Olimpiada de Jocuri pe Internet (OJI), Vasilică a cumpărat de la Baba Yaga un talisman norocos. Talismanul norocos este un șir care îndeplineşte următoarele două condiţii:
 
 - toate elementele șirului sunt cifre mai mici sau egale cu magicul 7;
@@ -44,7 +40,7 @@ Restricții și precizări
 - Pentru 16 puncte, C=2, 100 < N ≤ 1000
 - Pentru 18 puncte, C=2, 1000 < N ≤ 1.000.000
 
-Exemplu
+Exemplul 1:
 
 vnoroc.in
 
@@ -55,11 +51,11 @@ vnoroc.out
 
 1
 
-### Explicație
+Explicație
 
 Pentru ca șirul să devină norocos, este suficient să eliminăm cifra 3.
 
-Exemplu
+Exemplul 2:
 
 vnoroc.in
 
@@ -70,11 +66,11 @@ vnoroc.out
 
 4 4 6 2
 
-### Explicație
+Explicație
 
 Singura soluţie care se poate obţine eliminând un număr minim de cifre (1) este 4 4 6 2.
 
-Exemplu
+Exemplul 3:
 
 vnoroc.in
 
@@ -85,11 +81,11 @@ vnoroc.out
 
 5 5 5
 
-### Explicație
+Explicație
 
 Numărul minim de cifre care trebuie să fie eliminate este 3. Se pot obţine două talismane norocoase prin eliminarea a câte 3 cifre: (5, 5, 5) și (7, 7, 7). Se afișează talismanul norocos minim lexicografic 5 5 5.
 
-Exemplu
+Exemplul 4:
 
 vnoroc.in
 
@@ -100,6 +96,6 @@ vnoroc.out
 
 3 3 0 0 5
 
-### Explicație
+Explicație
 
 Numărul minim de cifre care trebuie să fie eliminate este 4. Se poate obţine un singur talisman norocos (3, 3, 0, 0, 5) prin eliminarea a 4 cifre.

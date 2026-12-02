@@ -1,7 +1,3 @@
-#4790
-palindrom1
-Sursa: https://www.pbinfo.ro/probleme/4790/palindrom1
-
 **Oglinditul** unui număr natural este obținut din cifrele acestuia, citite de la dreapta la stânga. Un număr natural este **palindrom** dacă este egal cu oglinditul său. De exemplu, numărul 121 este palindrom deoarece oglinditul său este tot 121, iar numărul 124 nu este palindrom deoarece oglinditul său este 421.
 
 **Inserarea** unei cifre într-un număr natural se poate face înainte de prima cifră a numărului (numai dacă cifra inserată este nenulă), după ultima cifră a numărului sau între oricare două cifre învecinate.
@@ -39,7 +35,7 @@ Restricții și precizări
 - Pentru 11 puncte, C = 3, X ≤ 4
 - Pentru 19 puncte, C = 3, X > 4
 
-Exemplu
+Exemplul 1:
 
 palindrom.in
 
@@ -51,11 +47,11 @@ palindrom.out
 
 2
 
-### Explicație
+Explicație
 
 12321 și 10301 sunt palindrom. 10331 nu este palindrom.
 
-Exemplu
+Exemplul 2:
 
 palindrom.in
 
@@ -67,13 +63,13 @@ palindrom.out
 
 2
 
-### Explicație
+Explicație
 
 232 devine 2332 prin inserarea unei cifre, care este palindrom. 233 devine 2332 prin inserarea unei cifre, care este palindrom. 243 nu poate deveni palindrom prin inserarea unei singure cifre. 990 nu poate deveni palindrom prin inserarea unei singure cifre (nu se permite inserarea cifrei 0 înainte de prima cifră
 
 a numărului).
 
-Exemplu
+Exemplul 3:
 
 palindrom.in
 
@@ -86,6 +82,6 @@ palindrom.out
 
 4
 
-### Explicație
+Explicație
 
 1221 devine 123321, care este palindrom. 1231 devine 123321, care este palindrom. 3112 devine 231132, care este palindrom. 9880 devine 908809, care este palindrom. 9890 nu poate deveni palindrom prin inserarea a două cifre.

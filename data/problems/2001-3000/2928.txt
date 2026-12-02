@@ -1,0 +1,36 @@
+Cerința
+
+Se dă numărul real n. Calculați n cu 8 zecimale exacte.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran n cu 8 zecimale exacte.
+
+Restricții și precizări
+
+- Dacă numărul citit este negativ se calculează ca pentru un număr pozitiv și se afișează i după el.
+- 1 ≤ nrcif(n)+'.' ≤ 100.001
+
+Exemplul 1:
+
+**Intrare**
+
+26
+
+**Ieșire**
+
+5.09901951
+
+Exemplul 2:
+
+**Intrare**
+
+-25
+
+**Ieșire**
+
+5.00000000i

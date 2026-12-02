@@ -1,0 +1,37 @@
+Cerința
+
+Se dă numărul natural n. Afișați în ordine crescătoare:
+
+1) numerele naturale cuprinse între 1 și n care sunt divizibile cu 2
+
+2) numerele naturale cuprinse între 1 și n care sunt divizibile cu 3
+
+3) numerele naturale cuprinse între 1 și n care sunt divizibile fie cu 2, fie cu 3, dar nu sunt divizibile cu 6.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran:
+
+- pe prima linie numerele de la prima cerință
+- pe a doua linie numerele de la cerința 2)
+- pe a treia linie numerele de la cerința 3)
+
+Restricții și precizări
+
+- 10 ≤ n ≤ 1000
+
+Exemplu:
+
+**Intrare**
+
+21
+
+**Ieșire**
+
+2 4 6 8 10 12 14 16 18 20
+3 6 9 12 15 18 21
+2 3 4 8 9 10 14 15 16 20 21

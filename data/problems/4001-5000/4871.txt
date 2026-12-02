@@ -1,7 +1,3 @@
-#4871
-NextPrime
-Sursa: https://www.pbinfo.ro/probleme/4871/nextprime
-
 Cerința
 
 Se dă un șir de n numere naturale. Pentru fiecare din numerele din șir trebuie să afișați următorul număr natural, strict mai mare, care este prim.
@@ -19,7 +15,7 @@ Restricții și precizări
 - 2 ≤ n ≤ 100
 - numerele din șir sunt naturale și sunt mai mici decât 1012.
 
-Exemplu
+Exemplu:
 
 nextprime.in
 

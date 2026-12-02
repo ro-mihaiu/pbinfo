@@ -1,0 +1,35 @@
+Cerința
+
+Se dau a, b, c și p numere naturale, astfel încât a ≥ b + c și p număr prim. Să se afle dacă numărul a!b!⋅c! este divizibil cu p, și să se afle exponentul lui p în descompunerea în factori primi a acestui număr.
+
+Date de intrare
+
+Programul citește de la tastatură numerele a, b, c și p, separate prin spații.
+
+Date de ieșire
+
+Programul va afișa pe ecran numărul e, reprezentând exponentul lui p în descompunerea în factori primi a numărului natural a!b!⋅c!. Dacă numărul nu este divizibil cu p, atunci se va afișa 0.
+
+Restricții și precizări
+
+- 1 ≤ a , b , c ≤ 1.000.000.000
+- a ≥ b + c
+- 2 ≤ p ≤ 1.000
+
+Exemplu:
+
+**Intrare**
+
+12 4 5 3
+
+**Ieșire**
+
+3
+
+Explicație
+
+Știm de la matematică faptul că numărul a!b!⋅c!=(b+c)!⋅(b+c+1)⋅(b+c+2)⋅…⋅(a−1)⋅ab!⋅c!=Cb+cb⋅(b+c+1)⋅(b+c+2)⋅…⋅(a−1)⋅a este natural, deci putem vorbi despre divizibilitatea lui prin p ( Numărul Cb+cb reprezintă combinări de b+c elemente luate câte b ).
+
+De asemenea se știe că exponentul numărului prim p în descompunerea în factori primi a numărului a! este \[ap\]+\[ap2\]+\[ap3\]+…, unde prin \[x\] am notat partea întreagă a lui x.
+
+În exemplul dat avem 12!4!⋅5!=33⋅7⋅8⋅10⋅11, deci exponentul este 3.

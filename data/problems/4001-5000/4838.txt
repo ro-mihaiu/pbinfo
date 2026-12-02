@@ -1,7 +1,3 @@
-#4838
-antidivizor
-Sursa: https://www.pbinfo.ro/probleme/4838/antidivizor
-
 Lui Fibo îi plac numerele care **nu se potrivesc perfect**. Recent, acesta a descoperit niște numere mai speciale: el numește un număr x ca fiind **antidivizorul** unui număr natural nenul k, dacă x este cel mai mic număr natural nenul care nu-l divide pe k. Fie F(k) = x, unde x este antidivizorul lui k.
 
 Cerința
@@ -25,7 +21,7 @@ Restricții și precizări
 - Pentru 19 puncte, 1 ≤ N ≤ 1015, 1 ≤ T ≤ 100
 - Pentru 20 de puncte, fără restricții suplimentare
 
-Exemplu
+Exemplul 1:
 
 antidivizor.in
 
@@ -38,11 +34,11 @@ antidivizor.out
 2
 5
 
-### Explicație
+Explicație
 
 F(1) = 2 deoarece 1 divide pe 1, dar 2 nu divide pe 1. F(2) = 3, deoarece 1 divide pe 2, 2 divide pe 2, dar 3 nu divide pe 2.
 
-Exemplu
+Exemplul 2:
 
 antidivizor.in
 
@@ -59,7 +55,7 @@ antidivizor.out
 10
 26
 
-### Explicație
+Explicație
 
 F(1) = 2
 

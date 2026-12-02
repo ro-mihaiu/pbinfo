@@ -1,7 +1,3 @@
-#4792
-natatie
-Sursa: https://www.pbinfo.ro/probleme/4792/natatie
-
 Prințul Mugurel trebuie să organizeze un nou spectacol pentru locuitorii din Imperiul Rațelor de Cauciuc. De data aceasta s-a gândit la ceva inedit: o cursă de natație pe Râul Macilor. Mugurel a adunat cele mai bune N raţe din imperiu, numerotate de la 1 la N, fiecare rață fiind caracterizată prin viteză şi nivel de rezistenţă.
 
 Pe Râul Macilor s-au amenajat M culoare de înot, numerotate de la 1 la M; pe fiecare culoar este câte o baliză, situată la o anumită distanță (în metri) față de linia de start, iar această distanță este strict mai mare decât distanța balizei de pe culoarul anterior. Mugurel alege M rațe dintre cele N, care sunt așezate adecvat la linia de start, fiecare pe câte un culoar de înot. Apoi, toate aceste rațe alese pornesc simultan, fiecare rață înoată pe culoarul ei, până la baliza corespunzătoare, și se întoarce înapoi la linia de start, pe același culoar. Durata cursei se măsoară de la pornirea simultană a rațelor, până la momentul când toate rațele ajung înapoi la linia de start.
@@ -44,7 +40,7 @@ Restricții și precizări
 - Pentru 13 puncte, rezultatul este un număr natural
 - Pentru 10 puncte, fără restricții suplimentare.
 
-Exemplu
+Exemplul 1:
 
 natatie.in
 
@@ -57,7 +53,7 @@ natatie.out
 
 2.8
 
-### Explicație
+Explicație
 
 Perechile de rațe care pot participa în cursă sunt: (2, 1), (2, 3), (3, 2), (3, 1). Timpii obținuți pentru fiecare cursă sunt:
 

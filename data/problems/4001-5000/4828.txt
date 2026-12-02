@@ -1,7 +1,3 @@
-#4828
-special
-Sursa: https://www.pbinfo.ro/probleme/4828/special
-
 Mihai și Ioana au creat o reprezentare a matricii A cu N linii (numerotate de la 0 la N-1) şi M coloane (numerotate de la 0 la M-1) în care fiecare element A[i][j] este determinat pe baza următoarei formule: A[i][j] = (15 * i + 4 * j + 2025) % K, unde i și j sunt indicii liniei și coloanei, iar K este un număr natural nenul, ales de ei.
 
 Se definesc următoarele categorii de numere:
@@ -40,7 +36,7 @@ Restricții și precizări
 - Pentru 30 de puncte, C = 2, 1 ≤ N, M ≤ 1000
 - Pentru 20 de puncte, C = 2, 1000 < N, M ≤ 1000000
 
-Exemplu
+Exemplul 1:
 
 special.in
 
@@ -51,7 +47,7 @@ special.out
 
 2
 
-### Explicație
+Explicație
 
 C=1. Se rezolvă cerința 1. Matricea este
 
@@ -65,7 +61,7 @@ C=1. Se rezolvă cerința 1. Matricea este
 
 Numărul 11 este special și apare de 2 ori.
 
-Exemplu
+Exemplul 2:
 
 special.in
 
@@ -76,7 +72,7 @@ special.out
 
 1
 
-### Explicație
+Explicație
 
 C=2. Se rezolvă cerința 2. Matricea este
 
@@ -96,9 +92,9 @@ C=2. Se rezolvă cerința 2. Matricea este
 
 Cei doi copii se întâlnesc la plecare în A[0][0], apoi în A[3][2] și la sosire în A[6][4]. În A[6][4] se află numărul 131 care este aproape special.
 
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/special_001.jpg
 
-
-Exemplu
+Exemplul 3:
 
 special.in
 
@@ -109,6 +105,6 @@ special.out
 
 5
 
-### Explicație
+Explicație
 
 C=2. Se rezolvă cerința 2. Sunt 11 elemente ale matricii în care cei doi copii se întâlnesc, dintre care doar 5 au ca valori numere aproape speciale.

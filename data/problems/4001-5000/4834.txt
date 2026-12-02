@@ -1,10 +1,6 @@
-#4834
-notwen
-Sursa: https://www.pbinfo.ro/probleme/4834/notwen
-
 Notwen a auzit de descoperirile prietenului său de pe Pământ şi a decis să studieze şi el legile gravitaţiei pe planeta sa. Pentru aceasta a conceput un experiment, care utilizează două drepte (o dreaptă verticală şi o dreaptă oblică, înclinată la un unghi oarecare faţă de orizontală) şi un super-măr (care, pentru a simplifica analiza, este considerat punctiform), ca în figură.
 
-
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/notwen_001.jpg
 
 Super-mărul este lăsat să cadă de la o înălțime mare, de la o distanţă de x cm faţă de dreapta verticală. Super-mărul cade vertical până când întâlneşte dreapta înclinată. Când super-mărul se ciocnește de dreapta înclinată acesta sare mult în sus și spre dreapta verticală, deplasându-se astfel cu 1 cm spre dreapta verticală. Apoi, din cauza gravitaţiei, el cade din nou vertical până întâlneşte dreapta înclinată. La a doua ciocnire, super-mărul sare mult în sus și spre dreapta verticală, deplasându-se astfel cu 2 cm spre dreapta verticală. A treia oară când se ciocnește cu dreapta înclinată sare mult în sus și spre dreapta verticală, deplasându-se astfel cu 4 cm spre dreapta verticală ş.a.m.d. Notwen a observat că la fiecare ciocnire, exceptând prima, super-mărul se deplasează spre dreapta verticală cu o distanţă dublă faţă de cea de la deplasarea precedentă. Vom numi acest proces oscilaţie.
 
@@ -42,7 +38,7 @@ Restricții și precizări
 - Pentru 9 puncte, C=1, 101000< x ≤ 1010000
 - Pentru 9 puncte, C=2, 101000< x ≤ 1010000
 
-Exemplu
+Exemplul 1:
 
 notwen.in
 
@@ -53,11 +49,11 @@ notwen.out
 
 2
 
-### Explicație
+Explicație
 
 Vezi figura
 
-Exemplu
+Exemplul 2:
 
 notwen.in
 
@@ -68,11 +64,11 @@ notwen.out
 
 5
 
-### Explicație
+Explicație
 
 Vezi figura
 
-Exemplu
+Exemplul 3:
 
 notwen.in
 
@@ -83,7 +79,7 @@ notwen.out
 
 5
 
-Exemplu
+Exemplul 4:
 
 notwen.in
 
@@ -94,7 +90,7 @@ notwen.out
 
 24
 
-Exemplu
+Exemplul 5:
 
 notwen.in
 
@@ -105,7 +101,7 @@ notwen.out
 
 42
 
-Exemplu
+Exemplul 6:
 
 notwen.in
 

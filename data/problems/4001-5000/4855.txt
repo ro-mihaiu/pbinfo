@@ -1,7 +1,3 @@
-#4855
-Centrala
-Sursa: https://www.pbinfo.ro/probleme/4855/centrala
-
 Cerința
 
 La o centrală solară se monitorizează **stocul zilnic** de energie produsă și **stocul** total calculat pentru fiecare perioadă. Zilele de monitorizare sunt numerotate cu valori naturale consecutive, în ordine cronologică, începând cu ziua 1. O perioadă este formată din cel puțin două zile de monitorizare, consecutive, iar stocul total calculat pentru ea este suma stocurilor zilnice corespunzătoare. O **zi este validată** dacă stocul zilnic este cel puțin egal cu limita zilnică, minZ; o **perioadă este validată** dacă stocul total calculat pentru ea este cel puțin egal cu limita stabilită pentru perioade, minP, fiecare zi a perioadei este validată, iar perioada este maximală în raport cu această proprietate (nu i se mai poate adăuga nicio zi validată).
@@ -17,7 +13,7 @@ Restricții și precizări
 - Pentru determinarea numerelor cerute se utilizează un algoritm eficient din punctul de vedere al memoriei necesare și al timpului de executare.
 - Se recomandă evitarea memorării elementelor șirului într-un tablou sau în altă structură de date similară.
 
-Exemplu
+Exemplu:
 
 bac.in
 

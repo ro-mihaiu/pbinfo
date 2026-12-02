@@ -1,0 +1,37 @@
+Cerința
+
+Fie n cuburi de aceeaşi mărime, cu feţe colorate. Culorile sunt codificate prin câte o literă de la A la M. Pentru fiecare cub se cunosc culorile feţelor în ordinea: bază, capac, faţă frontală, faţă laterală dreapta, faţa din spate, faţă laterală stânga. Să se determine numărul maxim de cuburi care, răsturnate şi rotite convenabil, pot fi puse unul peste altul astfel încât să formeze un turn cu toate feţele uniform colorate (fiecare faţă a turnului sa fie de aceeaşi culoare, de la primul, până la ultimul cub al turnului).
+
+Date de intrare
+
+Fișierul de intrare cuburi1.in conține pe prima linie numărul de cuburi n, iar pe a următoarele n linii culorile fețelor celor n cuburi.
+
+Date de ieșire
+
+Fișierul de ieșire cuburi1.out va conține pe prima linie un singur număr ce reprezintă numărul maxim de cuburi care, răsturnate şi rotite convenabil, pot fi puse unul peste altul astfel încât să formeze un turn cu feţele uniform colorate.
+
+Restricții și precizări
+
+- 0 ≤ n ≤ 50000
+- cuburile ce formează un turn sunt aşezate numai unul peste celalalt, nu şi unul lângă celălalt;
+- culorile fetelor unui cub se pot repeta pentru două sau mai multe dintre cele 6 feţe ale sale;
+- orice cub poate fi rotit sau răsturnat pentru a fi adus într-o poziţie convenabilă;
+- culorile fetelor cuburilor care nu formează feţele laterale ale turnului nu au nici o importanţă;
+- culorile fețelor sunt litere mari din mulțimea {A,B,...,M}
+
+Exemplu:
+
+cuburi1.in
+
+3
+ACADEB
+FBCDAE
+AEDCBB
+
+cuburi1.out
+
+2
+
+Explicație
+
+Primul cub poate fi păstrat în poziţia sa, având feţele laterale A, D, E, B (frontal, lateral-dreapta, spate, lateral-stânga), iar al treilea cub poate fi răsturnat astfel încât să aibă capacele B şi C, şi rotit astfel încât să aibă feţele laterale să fie tot A, D, E, B.

@@ -1,0 +1,51 @@
+Păcală a primit, aşa cum era învoiala, un petec de teren de pe moşia boierului. Terenul este împrejmuit complet cu segmente drepte de gard ce se sprijină la ambele capete de câte un par zdravăn. La o nouă prinsoare, Păcală iese iar in câştig şi primeşte dreptul să strămute nişte pari, unul câte unul, cum i-o fi voia, astfel încât să-şi extindă suprafaţa de teren. Dar învoiala prevede că fiecare par poate fi mutat în orice direcţie, dar nu pe o distanţă mai mare decât o valoare dată (scrisă pe fiecare par) şi fiecare segment de gard, fiind cam şubred, poate fi rotit şi prelungit de la un singur capăt, celălalt rămânând nemişcat.
+
+Cerința
+
+Cunoscând poziţiile iniţiale ale parilor şi valoarea înscrisă pe fiecare par, se cere suprafaţa maximă cu care poate să-şi extindă Păcală proprietatea. Se ştie că parii sunt daţi într-o ordine oarecare, poziţiile lor iniţiale sunt date prin numere întregi de cel mult 3 cifre, distanțele pe care fiecare par poate fi deplasat sunt numere naturale strict pozitive şi figura formată de terenul iniţial este un poligon neconcav.
+
+Date de intrare
+
+Fișierul de intrare mosia1.in conţine n+1 linii cu următoarele valori:
+
+n – numărul de pari
+
+x[1] y[1] d[1] – coordonatele iniţiale şi distanţa pe care poate fi mutat parul 1
+
+x[2] y[2] d[2] – coordonatele iniţiale şi distanţa pe care poate fi mutat parul 2
+
+. . .
+
+x[n] y[n] d[n] – coordonatele iniţiale şi distanţa pe care poate fi mutat parul n
+
+Date de ieșire
+
+Fișierul de ieșire mosia1.out se scrie un număr real cu 4 zecimale ce reprezintă suprafața maximă cu care se poate mări moșia.
+
+Restricții și precizări
+
+- 3 < N ≤ 200 număr natural
+- –1000 < x[i], y[i] < 1000 numere întregi
+- 0 < d[i] ≤ 20 numere întregi
+- poligonul neconcav se defineşte ca un poligon convex cu unele vârfuri coliniare
+- poziţiile parilor sunt date într-o ordine oarecare
+- poligonul obţinut după mutarea parilor poate fi concav
+- poziţiile finale ale parilor nu sunt in mod obligatoriu numere naturale
+
+Exemplu:
+
+mosia1.in
+
+4
+-3 0 2
+3 0 3
+0 6 2
+0 -6 6
+
+mosia1.out
+
+30.0000
+
+Explicație
+
+Prin mutarea parilor 1 si 2 cu câte 2 și respectiv 3 unități, se obține un teren având suprafaţa cu 30 de unităţi mai mare decât terenul iniţial.

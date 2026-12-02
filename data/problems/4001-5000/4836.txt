@@ -1,10 +1,6 @@
-#4836
-joc16
-Sursa: https://www.pbinfo.ro/probleme/4836/joc16
-
 Pentru a îmbunătăţi aptitudinile logico-matematice ale elevilor săi, profesorul Vasile a implementat un joc. Pe ecranul principal al jocului se afişează un şir de N scaune, numerotate de la stânga spre dreapta începând cu 1, pe fiecare scaun fiind așezat câte un copil. Fiecare copil poartă un tricou pe care este scris, de asemenea, câte un număr de la 1 la N. Numerele de pe tricouri sunt distincte și sunt scrise pe spate, deci nu sunt vizibile.
 
-
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/joc16_001.jpg
 
 Scopul jocului este de a descoperi numărul scris pe tricoul fiecărui copil. Pentru aceasta, pe ecran mai este afişat un triunghi de numere T, care ne dă informaţii ajutătoare. Triunghiul arată ca o matrice în care liniile sunt numerotate de sus în jos de la 1 la N, iar coloanele de la stânga la dreapta de la 1 la N. Numărul scris în triunghi pe linia i şi coloana j (1 ≤ i ≤ j ≤ N) reprezintă numărul scaunului pe care stă copilul având cel mai mic număr pe tricou dintre toţi copiii situaţi pe scaune cu numere cuprinse între i şi j (inclusiv i şi j). Observaţi că poziţiile din triunghi de pe linia i şi coloana j cu 1 ≤ j < i ≤ N nu sunt completate.
 
@@ -37,7 +33,7 @@ Restricții și precizări
 - Pentru 24 de puncte, C=2, 10 ≤ N < 28
 - Pentru 36 de puncte, C=2, fără restricții suplimentare
 
-Exemplu
+Exemplul 1:
 
 joc.in
 
@@ -51,7 +47,7 @@ joc.out
 
 2 1 3
 
-### Explicație
+Explicație
 
 O soluţie posibilă este 2 1 3.
 
@@ -69,7 +65,7 @@ Pe secvenţa de scaune 3..3 copilul cu număr minim pe tricou este pe scaunul 3.
 
 O altă soluţie posibilă este 3 1 2, dar 2 1 3 este mai mică din punct de vedere lexicografic.
 
-Exemplu
+Exemplul 2:
 
 joc.in
 

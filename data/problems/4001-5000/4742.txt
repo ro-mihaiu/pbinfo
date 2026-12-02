@@ -1,8 +1,4 @@
-#4742
-Desert1
-Sursa: https://www.pbinfo.ro/probleme/4742/desert1
-
-Cerința
+Cerinţa
 
 Ali Baba și cei 40 de hoți stăpânesc un deșert de formă dreptunghiulară, împărțit în n linii și m coloane, care definesc n*m sectoare. În fiecare sector se află o comoară ascunsă de Ali Baba. Se cunoaște valoarea în galbeni a fiecărei comori.
 
@@ -14,16 +10,16 @@ Date de intrare
 
 Fişierul de intrare desert1.in conţine pe prima linie numerele n m. Următoarele n linii conțin câte m numere naturale, reprezentând valorile comorilor din fiecare sector.
 
-Date de ieșire
+Date de ieşire
 
 Fişierul de ieşire desert1.out va conţine pe prima linie numărul V, reprezentând valoarea maximă a comorilor care pot fi colectate.
 
-Restricții și precizări
+Restricţii şi precizări
 
 - 1 ≤ n,m ≤ 200
 - valoarea fiecărei comori este un număr natural mai mic decât 100
 
-Exemplu
+Exemplu:
 
 desert1.in
 

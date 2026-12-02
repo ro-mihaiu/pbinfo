@@ -1,7 +1,3 @@
-#4768
-raspandaci
-Sursa: https://www.pbinfo.ro/probleme/4768/raspandaci
-
 De câte ori trebuie să transmită un mesaj URGENT!!! directorul şcolii noastre are o mare problemă. Indiferent de canalul de comunicare pe care îl foloseşte (e-mail, what’s app, site-ul şcolii etc.), întotdeauna vor exista elevi la care mesajul nu ajunge sau nu ajunge în timp util. După multe încercări, a decis să numeroteze cei n elevi din şcoală cu numere distincte de la 1 la n şi să studieze relaţiile de comunicare dintre elevi. Apoi, bazându-se pe aceste relaţii de comunicare, să aleagă un număr minim de elevi-răspândaci cărora să le transmită mesajul direct, urmând ca aceasta să fie transmis la absolut toţi elevii, prin relaţiile de comunicare dintre aceştia.
 
 Cerința
@@ -26,7 +22,7 @@ Restricții și precizări
 - Pentru 49 de puncte, fără restricții suplimentare.
 - Pentru exemplul din enunț se acodră 10 puncte
 
-Exemplu
+Exemplu:
 
 raspandaci.in
 
@@ -44,6 +40,6 @@ raspandaci.out
 
 2
 
-### Explicație
+Explicație
 
 Cei doi răspândaci ar putea fi elevii 2 şi 3. Dacă directorul transmite mesajul elevului 2, aceasta va ajunge şi la elevii 1, 5, şi 6. Dacă în plus transmite mesajul şi elevului 3, acesta va ajunge şi la elevul 4. O altă soluţie posibilă ar fi ca directorul să transmită mesajul elevilor 2 şi 4.

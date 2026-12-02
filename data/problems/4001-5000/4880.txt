@@ -1,7 +1,3 @@
-#4880
-Medwalk
-Sursa: https://www.pbinfo.ro/probleme/4880/medwalk
-
 Se dă o matrice cu 2 linii și N coloane. De asemenea, se dau Q operații de 2 tipuri, pe care va trebui să le procesați în ordine. Cele 2 tipuri de operații sunt definite astfel:
 
 - 1lincolx – valoarea elementului aflat pe linia lin și coloana col va deveni x.
@@ -68,7 +64,7 @@ Subtask-uri
 | 6 | 16 | N,Q≤80000 |
 | 7 | 9 | Nicio restricție suplimentară |
 
-Exemplu
+Exemplul 1:
 
 **Intrare**
 
@@ -91,7 +87,7 @@ Exemplu
 5
 4
 
-### Explicație
+Explicație
 
 Pentru prima operație este optim să permutăm coloanele matricei în următorul mod:
 
@@ -99,7 +95,7 @@ Pentru prima operație este optim să permutăm coloanele matricei în următoru
 
 Mediana minimă a unui drum din celula (1,1) în celula (2,6) este 3, obținută din drumul conținând celulele cu valorile \[6,9,1,3,3,1,6\].
 
-Exemplu
+Exemplul 2:
 
 **Intrare**
 
@@ -126,11 +122,11 @@ Exemplu
 1
 2
 
-### Explicație
+Explicație
 
 Acest test se încadrează în subtask-ul 3.
 
-Exemplu
+Exemplul 3
 
 **Intrare**
 
@@ -154,11 +150,11 @@ Exemplu
 5
 3
 
-### Explicație
+Explicație
 
 Acest test se încadrează în subtask-ul 4.
 
-Exemplu
+Exemplul 4
 
 3
 6 7

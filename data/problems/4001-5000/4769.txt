@@ -1,7 +1,3 @@
-#4769
-zaruri
-Sursa: https://www.pbinfo.ro/probleme/4769/zaruri
-
 Să considerăm n zaruri, numerotate de la 1 la n. La aruncarea celor n zaruri obţinem o succesiune de n numere naturale cuprinse între 1 și 6. Suma unei aruncări va fi egală cu suma numerelor obţinute. Câte aruncări de n zaruri au suma cuprinsă între st și dr?
 
 Cerința
@@ -26,7 +22,7 @@ Restricții și precizări
 - Pentru 27 de puncte, fără restricții suplimentare
 - 10 puncte se acordă pentru testul din enunț
 
-Exemplu
+Exemplu:
 
 zaruri.in
 
@@ -41,6 +37,6 @@ zaruri.out
 97790
 215259
 
-### Explicație
+Explicație
 
 Pentru prima întrebare există două zaruri, numerotate 1 şi 2. Se cere să determinăm numărul de aruncări pentru care suma este cuprinsă între 4 şi 5 (deci suma aruncărilor poate fi 4 sau 5). Răspunsul pentru această întrebare este 7, cele 7 aruncări fiind: 1+3, 1+4, 2+2, 2+3, 3+1, 3+2, 4+1.

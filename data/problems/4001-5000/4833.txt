@@ -1,7 +1,3 @@
-#4833
-conturi1
-Sursa: https://www.pbinfo.ro/probleme/4833/conturi1
-
 Alina, managerul unui lanț de magazine, este responsabilă de gestiunea tranzacțiilor bancare din cadrul acestora. Ea lucrează cu conturi bancare și cunoaște sumele de bani (soldul) existente în fiecare dintre acestea. După ce a ales banca cu care va colabora, stabilește următoarele reguli:
 
 - tranzacțiile trebuie efectuate în ordinea în care apar;
@@ -38,7 +34,7 @@ Restricții și precizări
 - Pentru 39 de puncte, C=1
 - Pentru 61 de puncte, C=2
 
-Exemplu
+Exemplul 1:
 
 conturi.in
 
@@ -49,11 +45,11 @@ conturi.out
 
 2
 
-### Explicație
+Explicație
 
 În contul cu codul 1 se depun sumele: 10, 15, 20, deci acesta are soldul 10 + 15 + 20 = 45, iar în contul cu codul 2 se depun sumele 5, 10, deci acesta are soldul 5 + 10 = 15. Sunt 2 conturi active.
 
-Exemplu
+Exemplul 2:
 
 conturi.in
 
@@ -64,11 +60,11 @@ conturi.out
 
 45
 
-### Explicație
+Explicație
 
 Tranzacțiile sunt conform descrierii de mai sus, iar soldul maxim este 45, în contul 1.
 
-Exemplu
+Exemplul 3:
 
 conturi.in
 
@@ -79,11 +75,11 @@ conturi.out
 
 1
 
-### Explicație
+Explicație
 
 Până în momentul tranzacției de retragere, se procedează ca la exemplul 1. Suma 15 se retrage din contul al doilea care astfel se închide (15 - 15 = 0), iar în singurul cont rămas activ se depune suma 35.
 
-Exemplu
+Exemplul 4:
 
 conturi.in
 
@@ -94,11 +90,11 @@ conturi.out
 
 80
 
-### Explicație
+Explicație
 
 Se procedează ca la exemplul 3 deci în contul activ soldul devine 45 + 35 = 80.
 
-Exemplu
+Exemplul 5:
 
 conturi.in
 
@@ -109,6 +105,6 @@ conturi.out
 
 50
 
-### Explicație
+Explicație
 
 Până în momentul tranzacției de retragere, se procedează ca la exemplul 1. Pentru a retrage suma 45 se efectuează o retragere din contul 2 (cu soldul 15) care se închide; suma de retras actualizată (45 - 15 = 30) este extrasă în continuare din contul 1 (cu soldul 45), iar după depunerea următoare (de 35) soldul final al acestuia va fi 50.

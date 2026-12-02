@@ -1,7 +1,3 @@
-#4782
-lumina2
-Sursa: https://www.pbinfo.ro/probleme/4782/lumina2
-
 Cerința
 
 În regatul „Iluminia” există un laborator care conține o rețea de N camere, fiecare cameră are lungimea P și este reprezentată de o secvență de comutatoare, fiecare comutator având starea 0 (stins) sau 1 (aprins).
@@ -43,7 +39,7 @@ lumina.out
 
 2
 
-### Explicație
+Explicație
 
 Regele decide să aplice o operație de flip cu L = 2 pe poziția 2 din camera 1 (schimbând atât starea comutatorului 2 cât și 3) și pe poziția 5 din camera 3 (schimbând doar starea comutatorului 5 de la 1 la 0).
 
@@ -59,7 +55,7 @@ lumina.out
 
 3
 
-### Explicație
+Explicație
 
 Regele decide să aplice o operație de flip cu L = 3 pe poziția 2 din camera 1 schimbând starea comutatoarelor 2 și 4) și pe poziția 6 din camera 1 o operație de flip cu L = 3 (schimbând starea comutatoarelor 6 și 8).
 

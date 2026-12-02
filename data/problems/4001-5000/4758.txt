@@ -1,7 +1,3 @@
-#4758
-MatrixBeauty
-Sursa: https://www.pbinfo.ro/probleme/4758/matrixbeauty
-
 Se dă o matrice cu N linii și N coloane. Trebuie să aflăm cea mai frumoasă submatrice pătratică din matrice. Dacă notăm cu A suma elementelor aflate pe diagonala principală din submatrice și cu B suma elementelor aflate pe diagonala secundară din submatrice, atunci **frumusețea** submatricei este dată de valoarea A - B.
 
 Cerința
@@ -22,7 +18,7 @@ Restricții și precizări
 - Valorile din matrice sunt numere întregi din intervalul [-1000, 1000]
 - Submatricea cu o linie și o coloană are frumusețea 0
 
-Exemplu
+Exemplul 1:
 
 matrixbeauty.in
 
@@ -34,11 +30,11 @@ matrixbeauty.out
 
 4
 
-### Explicație
+Explicație
 
 Submatricea de frumusețe maximă este chiar întreaga matrice: 1 + 5 - (4 - 2) = 4.
 
-Exemplu
+Exemplul 2:
 
 matrixbeauty.in
 
@@ -51,7 +47,7 @@ matrixbeauty.out
 
 0
 
-Exemplu
+Exemplul 3:
 
 matrixbeauty.in
 

@@ -1,0 +1,41 @@
+Cerința
+
+Se citesc trei numere întregi a, r și n. Afișați primii n termeni ai progresiei aritmetice cu rația r și termen inițial a.
+
+Date de intrare
+
+Programul citește de la tastatură întregi a, r și n.
+
+Date de ieșire
+
+Programul va afișa pe ecran termenii ceruți, separați prin câte un spațiu.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 100, -100 ≤ a ≤ 100 , -100 ≤ r ≤ 100
+
+Exemple:
+
+**Intrare**
+
+3 6 4
+
+**Ieșire**
+
+3 9 15 21
+
+**Explicație**
+
+Primii 4 termeni ai progresiei aritmetice cu rație 6 și termen inițial egal cu 3 sunt: 3 9 15 21.
+
+**Intrare**
+
+-3 -2 4
+
+**Ieșire**
+
+-3 -5 -7 -9
+
+**Explicație**
+
+Primii 4 termeni ai progresiei aritmetice cu rație -2 și termen inițial egal cu -3 sunt: -3 -5 -7 -9.

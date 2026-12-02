@@ -1,0 +1,31 @@
+Cerința
+
+Se dau n numere naturale. Determinați primul număr par dintre cele n numere.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n, iar apoi n numere naturale, fiecare de pe un rând.
+
+Date de ieșire
+
+Programul afișează pe ecran numărul P, reprezentând primul număr par dintre cele n numere sau mesajul IMPOSIBIL, dacă printre cele n numere citite nu există numere pare.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 100
+- cele n numere citite vor avea cel mult 9 cifre
+
+Exemplu:
+
+**Date de intrare**
+
+5
+7
+4
+2
+5
+8
+
+**Date de ieșire**
+
+4

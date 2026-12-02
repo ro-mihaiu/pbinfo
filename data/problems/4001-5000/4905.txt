@@ -1,0 +1,35 @@
+Cerința
+
+Se dă un număr natural n de cel puțin patru cifre. Să se determine și să se afișeze numărul format cu primele două și ultimele două cifre ale lui n
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran numărul natural format din primele două și ultimele două cifre ale lui n.
+
+Restricții și precizări
+
+- 1000 ≤ n ≤ 2.000.000.000
+
+Exemplul 1:
+
+**Intrare**
+
+1234567
+
+**Ieșire**
+
+1267
+
+Exemplul 2:
+
+**Intrare**
+
+5478
+
+**Ieșire**
+
+5478

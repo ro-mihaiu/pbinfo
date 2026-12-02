@@ -1,7 +1,3 @@
-#4820
-Bomboane6
-Sursa: https://www.pbinfo.ro/probleme/4820/bomboane6
-
 RAU-Gigel își sărbătorește ziua de naștere și dorește să împartă bomboane colegilor săi de la cercul de informatică. Sărbătoritul speră că are un număr suficient de bomboane și ar vrea ca fiecare coleg să primească cel puțin una.
 
 RAU-Gigel nu își amintește exact câți colegi are, dar își amintește un detaliu important: la lecția despre divizibilitate, profesorul le-a cerut elevilor să se așeze într-un șir indian, pe poziții numerotate de la 1 în sus, respectând regula ca toți elevii să ocupe poziții **coprime cu Q**. RAU-Gigel, fiind ultimul în șir, a primit (ce surpriză!) un număr de ordine egal cu numărul său norocos.
@@ -33,7 +29,7 @@ Restricții și precizări
 - Pentru restul testelor se păstrează restricțiile inițiale din enunț
 - Se garantează că N este coprim cu Q
 
-Exemplu
+Exemplul 1:
 
 bomboane.in
 
@@ -44,7 +40,7 @@ bomboane.out
 7
 6
 
-### Explicație
+Explicație
 
 Avem Q=30, N=23, M=7. Numărul norocos al lui RAU-Gigel este 23, deci la exercițiul propus la cerc, elevii au stat în șir indian pe pozițiile: 1,7,11,13,17,19,23. Sunt, așadar, 7 elevi.
 
@@ -56,7 +52,7 @@ Cele 7 bomboane pot fi împărțite în 6 moduri astfel:
 
 \- șamd.
 
-Exemplu
+Exemplul 2:
 
 bomboane.in
 
@@ -67,6 +63,6 @@ bomboane.out
 7
 NU
 
-### Explicație
+Explicație
 
 Sunt 7 elevi la cercul de informatică, iar cele 5 bomboane nu sunt suficiente pentru colegii lui RAU-Gigel.

@@ -1,7 +1,3 @@
-#4805
-corsa
-Sursa: https://www.pbinfo.ro/probleme/4805/corsa
-
 Cerința
 
 Te-ai decis să ieși la o plimbare cu Opelozaurul pe un traseu care conține, la fiecare kilometru, un indicator cu numerele naturale din intervalul [1, N], în ordine crescătoare. Îți începi traseul în dreptul indicatorului cu numărul 1 și îl termini la indicatorul cu numărul N.
@@ -69,7 +65,7 @@ corsa.out
 430
 872
 
-### Explicație
+Explicație
 
 Inițial, fiecare segment al traseului poate fi parcurs în 100 secunde.
 

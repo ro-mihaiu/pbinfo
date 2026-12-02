@@ -1,0 +1,29 @@
+Cerința
+
+Se dă un număr natural nenul n. Calculați și afișați numărul obținut prin înlocuirea cu 0 a tuturor cifrelor pare din numărul n.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran numărul cerut.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 2.000.000.000
+
+Exemplu:
+
+**Intrare**
+
+12274
+
+**Ieșire**
+
+10070
+
+Explicație
+
+Cifrele pare au fost înlocuite cu 0, iar cele impare au rămas nemodificate.

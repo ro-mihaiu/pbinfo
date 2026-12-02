@@ -1,0 +1,25 @@
+Cerința
+
+Se citește un număr natural, n (n≥10) și se cere să se scrie numărul obținut din n prin înlocuirea fiecărei secvențe 25 cu câte o secvență 26. Dacă nu se înlocuiește nicio secvență, se scrie numărul nemodificat.
+
+Date de intrare
+
+Programul citește de la tastatura numărul natural n.
+
+Date de ieșire
+
+Programul afișează pe ecran numărul natural n, după transformare.
+
+Restricții și precizări
+
+- 10 ≤ n ≤ 2000000000
+
+Exemplu:
+
+**Intrare**
+
+202535255
+
+**Ieșire**
+
+202635265

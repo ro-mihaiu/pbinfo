@@ -1,7 +1,3 @@
-#4707
-nkd
-Sursa: https://www.pbinfo.ro/probleme/4707/nkd
-
 Cerința
 
 Se consideră trei numere naturale n, k și d. Să se determine cel mai mic număr natural care se poate obține prin interschimbarea ultimelor k cifre ale lui n astfel încât numărul obținut să fie divizibil cu d.
@@ -20,7 +16,7 @@ Restricții și precizări
 - 1 ≤ k ≤ 11, k < n
 - 1 < d < 200.000
 
-Exemplu
+Exemplul 1:
 
 nkd.in
 
@@ -32,7 +28,7 @@ nkd.out
 
 68281290
 
-Exemplu
+Exemplul 2:
 
 nkd.in
 

@@ -1,0 +1,35 @@
+Cerinţă
+
+Un număr semioglindit se obţine dintr-un număr cu număr par de cifre, prin interschimbarea în acesta a numărului format din cifrele din prima jumătate cu cel format din cifrele din a doua jumătate.
+
+**Exemplu:** Din numărul 106432 se obţine numărul semioglindit 432106.
+
+Se citesc n numere naturale. Să se afișeze pe ecran semioglinditele numerelor care au număr par de cifre.
+
+Date de intrare
+
+Programul va citi de la tastatură numărul n, apoi cele n numere naturale.
+
+Date de ieşire
+
+Programul va afişa pe ecran semioglinditele numerelor citire care au număr par de cifre. Dacă printre cele n numere citite nu există numere cu număr par de cifre, atunci se va afișa NU EXISTA.
+
+Restricţii şi precizări
+
+- n ≤ 100
+- numerele citite sunt mai mici decât 109
+
+Exemplu
+
+Intrare
+
+5
+18 205 1470 1256 70
+
+Ieşire
+
+81 7014 5612 7
+
+Explicație
+
+Semioglinditul lui 18 este 81, al lui 1470 este 7014, al lui 1256 este 5612, al lui 70 este 7, iar 205 are număr impar de cifre.

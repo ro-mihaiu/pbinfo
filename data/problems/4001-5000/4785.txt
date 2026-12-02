@@ -1,10 +1,6 @@
-#4785
-summat
-Sursa: https://www.pbinfo.ro/probleme/4785/summat
-
 Se consideră şirul crescător 1, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, ..., în care fiecare număr natural nenul i apare de 2i-1 ori. Elementele unei matrice A cu M linii şi N coloane au valori astfel încât, parcurgând matricea de sus în jos, pe linii, și de la stânga la dreapta pe fiecare linie, se obțin primii M x N termeni ai șirului precizat. De exemplu, dacă M = 5 şi N = 8, matricea este:
 
-
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/summat_001.jpg
 
 O submatrice a lui A este definită de patru valori, l1, c1, l2, c2 şi este formată din elementele Ai,j cu proprietatea că l1 ≤ i ≤ l2 și c1 ≤ j ≤ c2.
 
@@ -33,7 +29,7 @@ Restricții și precizări
 - Pentru 15 puncte, 0 ≤ l2 - l1 ≤ 100, Q ≤ 1.000
 - Pentru 17 puncte, fără alte restricții
 
-Exemplu
+Exemplu:
 
 summat.in
 
@@ -48,6 +44,8 @@ summat.out
 100
 62
 
-### Explicație
+Explicație
 
 Matricea generată este cea din enunţ. Submatricele corespunzătoare celor trei cerinţe sunt date mai jos.
+
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/summat_002.jpg

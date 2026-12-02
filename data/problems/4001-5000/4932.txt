@@ -1,0 +1,29 @@
+Cerința
+
+Se dă un număr natural nenul n. Calculați și afișați numărul compus din diferențele în modul ale oricăror două cifre alăturate ale numărului n, în ordinea cifrelor lui n. De exemplu, pentru numărul 15367 se obține numărul 4231. Cifra 4 se obține din diferența în modul a cifrelor 1 și 5, cifra 2 din cea a cifrelor 5 și 3, cifra 3 din cea a cifrelor 3 și 6, iar cifra 1 din cea a cifrelor 6 și 7.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran numărul cerut.
+
+Restricții și precizări
+
+- 10 ≤ n ≤ 2.000.000.000
+
+Exemplu:
+
+**Intrare**
+
+12264
+
+**Ieșire**
+
+1042
+
+Explicație
+
+Cifra 1 se obține din diferența în modul a cifrelor 1 și 2, cifra 0 din cea a cifrelor 2 și 2, cifra 4 din cea a cifrelor 2 și 6, iar cifra 2 din cea a cifrelor 6 și 4.

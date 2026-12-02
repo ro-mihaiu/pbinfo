@@ -1,0 +1,31 @@
+Cerința
+
+Se dă un şir cu n elemente, numere naturale. Aflaţi câte secvenţe din şir au lungimea mai mare decât minimul elementelor din secvenţă.
+
+Date de intrare
+
+Fișierul de intrare minisecvente.in conține pe prima linie numărul n, iar pe a doua linie n numere naturale separate prin spații.
+
+Date de ieșire
+
+Fișierul de ieșire minisecvente.out va conține pe prima linie numărul S, reprezentând numărul secvenţelor din şir cu lungimea mai mare decât minimul elementelor din secvenţă.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 100.000
+- numerele din şir sunt mai mici decât 1.000.000
+
+Exemplu:
+
+minisecvente.in
+
+4
+3 2 6 1
+
+minisecvente.out
+
+4
+
+Explicație
+
+Secvenţele cu lungimea mai mare decât minimul secvenţei sunt: 3,2,6; 3,2,6,1; 2,6,1; 6,1.

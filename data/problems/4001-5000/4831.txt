@@ -1,7 +1,3 @@
-#4831
-perechi4
-Sursa: https://www.pbinfo.ro/probleme/4831/perechi4
-
 Gigel a primit o sarcină interesantă: se dă un șir de N numere numere naturale și un număr natural K. Ajutați-l pe Gigel să rezolve următoarele două cerințe.
 
 Cerința
@@ -34,7 +30,7 @@ Restricții și precizări
 - Pentru 31 de puncte, C = 1
 - Pentru 69 de puncte, C = 2
 
-Exemplu
+Exemplul 1:
 
 perechi.in
 
@@ -46,11 +42,11 @@ perechi.out
 
 6
 
-### Explicație
+Explicație
 
 C = 1, N = 7, K = 3, șirul este [2, 3, 4, 5, 1, 1, 2], iar X = 2. Valorile lui Y din șir pentru care (X + Y) % 3 = 0 sunt: 4 (poziția 3, deoarece 2 + 4 = 6) și 1 (pozițiile 5 și 6, deoarece 2 + 1 = 3). Astfel, valoarea minimă cerută cu proprietatea precizată este Y = 1, iar cea mai din dreapta poziție a sa este 6.
 
-Exemplu
+Exemplul 2:
 
 perechi.in
 
@@ -62,11 +58,11 @@ perechi.out
 
 2
 
-### Explicație
+Explicație
 
 C = 2, N = 4, K = 4, șirul este [1, 2, 3, 4]. Dacă eliminăm elementele 2 și 4 rămân 1 și 3, care formează o pereche cu suma 1 + 3 = 4, divizibilă cu 4. Astfel, răspunsul este 2.
 
-Exemplu
+Exemplul 3:
 
 perechi.in
 
@@ -78,6 +74,6 @@ perechi.out
 
 0
 
-### Explicație
+Explicație
 
 C = 2, N = 6, K = 2, șirul este [2, 4, 6, 8, 10, 12]. Se pot forma perechile (2, 4), (6, 8), (10, 12), cu sumele 6, 14, 22, fiecare divizibilă cu 2. O alta modalitate de a forma perechi este: (2, 8), (4, 10), (6, 12), cu sumele 10, 14, 18, fiecare divizibilă cu 2. Astfel, răspunsul este 0.

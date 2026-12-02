@@ -1,7 +1,3 @@
-#4825
-HeavyLightDecomposition
-Sursa: https://www.pbinfo.ro/probleme/4825/heavylightdecomposition
-
 Cerința
 
 Se dă un arbore cu N noduri cu rădăcina în nodul 1, unde fiecare nod are o pondere asociată întreagă Vi. Să se proceseze Q evenimente de următoarele 3 tipuri:
@@ -29,7 +25,7 @@ Restricții și precizări
 - 1≤N,Q≤200000
 - 1≤ai,bi,ki≤N
 - −1000000000≤Vi,vi≤1000000000
-- Se recomandă folosirea fastio.
+- Se recomandă folosirea fastio (https://www.geeksforgeeks.org/fast-io-for-competitive-programming/).
 
 Exemplu 1:
 

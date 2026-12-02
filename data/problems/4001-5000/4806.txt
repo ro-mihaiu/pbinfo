@@ -1,7 +1,3 @@
-#4806
-EscapeLight
-Sursa: https://www.pbinfo.ro/probleme/4806/escapelight
-
 Cerința
 
 Labirintul EscapeLight este reprezentat printr-o matrice de dimensiuni N x M, unde fiecare celulă reprezintă o cameră. Fiecare cameră poate fi de unul dintre următoarele tipuri:
@@ -46,7 +42,7 @@ Restricții și precizări
 - Pentru 15 puncte, P = 2.
 - Pentru restul testelor se respectă restricțiile generale.
 
-Exemplu
+Exemplu:
 
 escapelight.in
 
@@ -63,6 +59,6 @@ escapelight.out
 
 5
 
-### Explicație
+Explicație
 
 În exemplul de mai sus, Andrei trebuie să utilizeze întrerupătorul din camera (2,1) pentru a aprinde becurile din camerele (1,2) și (3,2), permițându-i să găsească un drum minim de lungime 5.

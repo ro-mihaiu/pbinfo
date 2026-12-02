@@ -1,7 +1,3 @@
-#4874
-anagrameXI
-Sursa: https://www.pbinfo.ro/probleme/4874/anagramexi
-
 Cerința
 
 Se citește de la tastatură un cuvânt s format din cel mult 10 litere mici distincte. Să se genereze în ordine alfabetică și să se afișeze toate anagramele cuvântului s în care literele alăturate nu au fost alăturate în cuvântul s.
@@ -20,7 +16,7 @@ Restricții și precizări
 
 - cuvântul s are cel mult 10 caractere și este format din litere mici distincte
 
-Exemplu
+Exemplu:
 
 **Intrare**
 
@@ -43,6 +39,6 @@ rsoid
 soidr
 srdio
 
-### Explicație
+Explicație
 
 Anagramele sunt afișate în ordine lexicografică, iar literele d și o, o și r, r și i și respectiv i și s nu apar alăturate deaorece au fost alăturate în sirul doris.

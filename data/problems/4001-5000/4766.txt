@@ -1,7 +1,3 @@
-#4766
-dsecv
-Sursa: https://www.pbinfo.ro/probleme/4766/dsecv
-
 Într-un șir de numere naturale, numim **secvență dsecv**, o succesiune de valori situate pe poziții consecutive a[i], a[i+1], a[i+2], a[i+3], … a[j] cu (i ≤ j) dacă oricare două numerele alăturate din secvență (a[i], a[i+1]) au proprietatea că numărul de divizori ai lui a[i] este mai mic sau egal decât numărul de divizori ai lui a[i+1]. Numărul de elemente din secvență reprezintă lungimea secvenței. De exemplu, în șirul 13, 20, 24, 3, 12, 100, 2, 17, 18 există 3 secvențe **dsecv** de lungime 3: 13, 20, 24; 3, 12, 100 și 2, 17, 18.
 
 Cerințe
@@ -31,7 +27,7 @@ Restricții și precizări
 - Pentru 50 de puncte cerinţa va fi C = 2.
 - Se acordă 10 puncte pentru exemplele din enunț.
 
-Exemplu
+Exemplul 1:
 
 dsecv.in
 
@@ -42,11 +38,11 @@ dsecv.out
 
 432 432
 
-### Explicație
+Explicație
 
 Numărul 432 are cei mai mulți divizori (este și minim și maxim)
 
-Exemplu
+Exemplul 2:
 
 dsecv.in
 
@@ -57,6 +53,6 @@ dsecv.out
 
 1 4
 
-### Explicație
+Explicație
 
 Șirul conține o secvență dsecv de lungime 4. dsecv = (3 12 100 120).

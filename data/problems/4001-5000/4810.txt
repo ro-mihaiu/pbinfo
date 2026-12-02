@@ -1,7 +1,3 @@
-#4810
-mandatar
-Sursa: https://www.pbinfo.ro/probleme/4810/mandatar
-
 Se consideră șirul A=(A[1], A[2],..., A[n]) cu n numere naturale nenule. Pe baza șirului A se construiește șirul B, unde fiecare element B[i] este cel mai mic număr natural care are aceiași factori primi cu A[i], cu 1 ≤ i ≤ n.
 
 Exemplu: Dacă A[1] = 24, acesta se descompune în 2^3 * 3^1 și are factorii primi 2 și 3. Ca urmare, B[1] = 6 (6 = 2^1 * 3^1) este cel mai mic număr natural care are aceiași factori primi cu 24.
@@ -36,7 +32,7 @@ Restricții și precizări
 - Pentru 30 de puncte, c = 2
 - Pentru 20 de puncte, c = 3, iar șirul B conține cel puțin o secvență mandatorie.
 
-Exemplu
+Exemplul 1:
 
 mandatar.in
 
@@ -48,11 +44,11 @@ mandatar.out
 
 29
 
-### Explicație
+Explicație
 
 c=1, n=10. Se rezolvă cerința 1. Dintre cele 10 elemente ale șirului A, numerele 17, 2, 29 sunt numere prime, iar numărul 29 este cel mai mare dintre acestea.
 
-Exemplu
+Exemplul 2:
 
 mandatar.in
 
@@ -64,11 +60,11 @@ mandatar.out
 
 66
 
-### Explicație
+Explicație
 
 c=2, n=10. Se rezolvă cerința 2. Se construiește șirul B pe baza șirului A, după cum urmează: 1715330666210292. Sunt două elemente care au număr maxim de factori primi (câte 3 factori primi): 30 și 66, iar 66 este cel mai mare.
 
-Exemplu
+Exemplul 3:
 
 mandatar.in
 
@@ -80,7 +76,7 @@ mandatar.out
 
 5
 
-### Explicație
+Explicație
 
 c=3, n=10. Se rezolvă cerința 3. Se construiește șirul B pe baza șirului A, după cum urmează: 1715330666210292. Sunt două secvențe mandatorii de lungime maximă, care este egală cu 5:
 15 3 30 66 6;

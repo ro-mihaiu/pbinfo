@@ -1,7 +1,3 @@
-#4789
-joc15
-Sursa: https://www.pbinfo.ro/probleme/4789/joc15
-
 Jocul preferat al lui Aurel are o hartă împărțită în N sectoare, numerotate, în ordine, de la 1 la N. Fiecare sector i (1 ≤ i ≤ N) are asociate două numere naturale reprezentând un decor, decori și un scor, scori. Două decoruri de același tip sunt codificate prin același număr natural.
 
 O secvență formată din lg (lg ≥ 2) sectoare aflate pe poziții consecutive este numită **riscantă** dacă cel puțin lg / 2 + 1 dintre sectoarele acesteia au asociat același tip de decor, unde lg / 2 reprezintă câtul împărțirii lui lg la 2.
@@ -41,7 +37,7 @@ Restricții și precizări
 - Pentru 24 de puncte, C=2, 1 ≤ N ≤ 9.000
 - Pentru 30 de puncte, C=2, 9.000 < N ≤ 100.000
 
-Exemplu
+Exemplul 1:
 
 joc.in
 
@@ -54,7 +50,7 @@ joc.out
 
 10
 
-### Explicație
+Explicație
 
 Se notează cu st sectorul de start și cu v vizibilitatea; există 10 moduri în care Aurel poate începe jocul astfel încât prima secvență văzută să nu fie riscantă:
 
@@ -69,7 +65,7 @@ Se notează cu st sectorul de start și cu v vizibilitatea; există 10 moduri î
 - st=5, v=2 (secvența 3,4,5)
 - st=5, v=3 (secvența 2,3,4,5)
 
-Exemplu
+Exemplul 2:
 
 joc.in
 
@@ -82,7 +78,7 @@ joc.out
 
 16
 
-### Explicație
+Explicație
 
 Aurel pornește din sectorul 1 cu vizibilitate v=0. Scorul total este inițial scor1= 2.
 

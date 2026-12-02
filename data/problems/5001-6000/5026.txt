@@ -1,0 +1,31 @@
+Cerinţa
+
+Se dau n numere naturale nenule. Calculați suma lor.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n, iar apoi n numere naturale, câte unul pe linie.
+
+Date de ieşire
+
+Programul afișează pe prima linie a ecranului numărul S, reprezentând suma celor n numere.
+
+Restricţii şi precizări
+
+- 1 ≤ n < 1000
+- cele n numere citite vor fi mai mici decât 1000
+
+Exemplu:
+
+**Intrare**
+
+5
+6
+2
+0
+4
+1
+
+**Ieșire**
+
+13

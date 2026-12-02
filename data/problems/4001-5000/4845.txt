@@ -1,7 +1,3 @@
-#4845
-Muzeu
-Sursa: https://www.pbinfo.ro/probleme/4845/muzeu
-
 Cerința
 
 Un tânăr pasionat de călătorii are o listă cu muzee virtuale și, pentru fiecare, câte un singur interval orar, în care acesta poate fi vizitat online, gratuit. Tânărul dispune zilnic de același interval orar pentru vizite; un muzeu este **convenabil** dacă poate fi vizitat online gratuit în timpul disponibil și dacă pentru vizită îi poate aloca cel puțin o oră. Muzeele din listă sunt numerotate cu valori naturale consecutive, începând cu 1, și cel puțin unul este convenabil.
@@ -15,7 +11,7 @@ Restricții și precizări
 - Pentru determinarea numerelor cerute se utilizează un algoritm eficient din punctul de vedere al memoriei necesare și al timpului de executare.
 - Se recomandă evitarea memorării elementelor șirului într-un tablou sau în altă structură de date similară.
 
-Exemplu
+Exemplu:
 
 bac.in
 
@@ -30,6 +26,6 @@ bac.out
 
 3 4
 
-## Explicație
+Explicație
 
 Pot fi vizitate trei muzee cu numerele de ordine 1, 2 și 4, în intervalele 16-18, 17-19, respectiv 18-19.

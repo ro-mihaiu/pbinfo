@@ -1,0 +1,29 @@
+Cerinţa
+
+Să se scrie un program care citește numărul natural n și care afișează puterile 11, 22, ...  nn.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieşire
+
+Programul afișează pe ecran puterile 11, 22, ...  nn separate prin câte un spațiu.
+
+Restricţii şi precizări
+
+- 0 < n <= 15
+
+Exemplu:
+
+**Intrare**
+
+4
+
+**Ieșire**
+
+1 4 27 256
+
+**Explicație**
+
+Puterile afișate sunt 11=1, 22=4, 33=27, 44=256

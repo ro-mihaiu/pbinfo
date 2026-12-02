@@ -1,0 +1,43 @@
+Cerința
+
+Se dă un număr natural nenul n. Verificați dacă numărul n conține o cifră care să fie egală cu suma celorlalte cifre care îl compun. Dacă numărul n conține o astfel de cifră, atunci se va afișa DA urmat de un spațiu și apoi cifra care este egală cu suma celorlalte, iar în caz contrar, se va afișa NU.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran DA urmat de un spațiu și apoi cifra care este egală cu suma celorlalte, dacă numărul n conține o astfel de cifră, iar în caz contrar, se va afișa NU.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 2.000.000.000
+
+Exemplul 1:
+
+**Intrare**
+
+12274
+
+**Ieșire**
+
+NU
+
+Explicație
+
+Numărul 12274 nu conține nicio cifră care să respecte regula.
+
+Exemplul 2:
+
+**Intrare**
+
+246
+
+**Ieșire**
+
+DA 6
+
+Explicație
+
+Cifra 6 este egală cu suma celorlalte cifre (6=2+4).

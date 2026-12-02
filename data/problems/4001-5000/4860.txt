@@ -1,7 +1,3 @@
-#4860
-Construct\_Arbore
-Sursa: https://www.pbinfo.ro/probleme/4860/construct-arbore
-
 Cerința
 
 Se consideră un arbore binar cu n noduri numeroate de 1 la n pentru care se cunosc parcurgerile în preordine și inordine. Să se afișeze nodurile din arbore în urma parcurgerii în postordine.
@@ -18,7 +14,7 @@ Restricții și precizări
 
 - 1 ≤ n ≤ 100
 
-Exemplu
+Exemplu:
 
 construct_arbore.in
 
@@ -30,8 +26,8 @@ construct_arbore.out
 
 3 4 2 5 1
 
-### Explicație
+Explicație
 
 Exemplul corespunde arborelui de mai jos:
 
-Arbore
+Imagine: https://www.pbinfo.ro/resurse/193752/imagine/arbore_4860.png

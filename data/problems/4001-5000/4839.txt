@@ -1,7 +1,3 @@
-#4839
-minish
-Sursa: https://www.pbinfo.ro/probleme/4839/minish
-
 Se va prezenta în continuare un limbaj minimal de programare: **minishell**.
 
 **Documentație**
@@ -23,12 +19,14 @@ La începutul unui program, toate variabilele sunt inițializate cu 0.
 \
 **Exemplu de program**\
 \
+
 a=1\
 c+=a\
 b=2\
 b+=c\
 c+=c\
 a=7\
+
 \
 După rularea acestui program, a conține valoarea 7, b conține valoarea 3, c conține valoarea 2, și variabilele d, …, z conțin valoarea 0.\
 \
@@ -76,12 +74,15 @@ Exemplu:\
 \
 minish.in\
 \
+
 1 2 3 0 0 0 0 0 0 0\
 0 0 0 0 0 0 0 0 0 0\
 0 0 0 0 0 1\
+
 \
 minish.out\
 \
+
 a=1\
 b+=a\
 b+=a\
@@ -89,8 +90,9 @@ c+=a\
 c+=a\
 c+=a\
 z+=a\
+
 \
-### Explicație\
+Explicație\
 \
 Acesta reprezintă un program valid care rezolvă problema.\
 \

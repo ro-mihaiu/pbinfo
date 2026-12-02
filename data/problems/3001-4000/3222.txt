@@ -1,0 +1,57 @@
+Andrei este un aventurier care a plecat în căutarea unei comori pline cu bănuți de aur. Când a ajuns la ultimul indiciu, cel care ii va spune în ce loc se află comoara, a văzut ca pe indiciu sunt scrise doua numere naturale N și K, iar pe a doua linie un sir de N caractere, litere mici ale alfabetului englez. Andrei trebuie să ia șirul curent și să elimine prima secvență de K litere identice care apar pe poziții consecutive. El va relua acest procedeu până când nu va mai exista nicio secvență de K litere identice consecutive. Andrei vă roagă să-l ajutați să rezolve cât mai repede această problemă pentru a putea ajunge primul la comoară.
+
+Cerința
+
+Fiind date N și K, numere naturale și un șir de N litere mici ale alfabetului englez, trebuie să eliminați mereu prima secvență de K caractere identice aflate pe poziții consecutive până nu va mai exista nicio astfel de secvență.
+
+Date de intrare
+
+Se vor citi de la tastatura pe prima linie două numere naturale N și K, iar pe a doua linie un sir de N litere mici ale alfabetului englez.
+
+Date de ieșire
+
+Se va afișa pe ecran un sir care reprezintă șirul final pe care îl obținem după ce am efectuat toate eliminările posibile.
+
+Restricții și precizări
+
+- 2 ≤ K ≤ N ≤ 200.000
+- Toate caracterele șirului inițial sunt litere mici ale alfabetului englez
+- Se garantează că la final șirul nu va fi vid!
+
+Exemplul 1:
+
+**Intrare**
+
+5 2
+abbac
+
+**Ieșire**
+
+c
+
+Explicație
+
+Șirul inițial : abbac
+
+Șirul după prima eliminare: aac
+
+Șirul după a doua eliminare: c
+
+Exemplul 2:
+
+**Intrare**
+
+12 3
+aabbbaabbaac
+
+**Ieșire**
+
+abbaac
+
+Explicație
+
+Șirul inițial: aabbbaabbaac
+
+Șirul după prima eliminare: aaaabbaac
+
+Șirul după a doua eliminare: abbaac

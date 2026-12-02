@@ -70,6 +70,12 @@
             <% }) %>
           <% }) %>
         </section>
+      <% } else if (statementSummary && !officialPageMissing) { %>
+        <section class="card panel">
+          <h2 class="panel-title">Rezumat disponibil — enunț de completat</h2>
+          <p class="stmt-line"><%= statementSummary %></p>
+          <p class="muted">Pentru cerința completă, consultă pagina PBInfo.</p>
+        </section>
       <% } else if (!officialPageMissing) { %>
         <section class="card panel empty-panel">
           <p class="muted"><%= t('problem_no_statement') %></p>

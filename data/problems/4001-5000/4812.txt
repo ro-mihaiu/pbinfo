@@ -1,7 +1,3 @@
-#4812
-Amadeus
-Sursa: https://www.pbinfo.ro/probleme/4812/amadeus
-
 La ferma din Valea Vinului trăiesc n ciori care stau pe n sperietori (pe fiecare sperietoare poate sta o singură cioară). Fermierul Amadeus, supărat că acestea îi fură porumbul, decide să le alunge folosindu-și pușca, însă el ratează ciorile și nimerește un geam care se sparge. Astfel, ciorile se sperie, dar neștiind de unde vine glonțul, doar își schimbă sperietoarea pe care stă fiecare.
 
 Cerința
@@ -20,7 +16,7 @@ Restricții și precizări
 
 - 1 ≤ n ≤ 1.000.000
 
-Exemplu
+Exemplul 1:
 
 amadeus.in
 
@@ -30,7 +26,7 @@ amadeus.out
 
 2
 
-Exemplu
+Exemplul 2:
 
 amadeus.in
 

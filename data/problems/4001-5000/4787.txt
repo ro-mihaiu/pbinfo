@@ -1,7 +1,3 @@
-#4787
-prietenie
-Sursa: https://www.pbinfo.ro/probleme/4787/prietenie
-
 Elevii celor două clase de a șaptea din școală merg în excursie. În fiecare clasă sunt câte N elevi. Ovidiu și Mihnea, fiind liderii celor două clase din care fac parte, doresc să analizeze reușita excursiei, în funcție de gradul de compatibilitate dintre elevii participanți la excursie. Pentru a determina acest grad, fiecărui elev din cele două clase îi este atribuit un coeficient de amabilitate. Astfel, elevii din clasa lui Ovidiu au, în ordinea din catalog, coeficienții a1, a2, …, aN, iar elevii din clasa lui Mihnea au, în ordinea din catalog, coeficienții b1, b2, …, bN.
 
 **Gradul de compatibilitate dintre doi elevi** din clase diferite este definit ca pătratul diferenței dintre coeficienții de amabilitate atribuiți fiecăruia. Astfel, gradul de compatibilitate Gi,j dintre
@@ -48,7 +44,7 @@ Restricții și precizări
 - Pentru 15 puncte, C = 2 și și 2.500 < N ≤ 200.000 și 0 ≤ ai, bj≤ 5.000, pentru orice 1 ≤ i, j ≤ N
 - Pentru 15 puncte, C = 2 și 2.500 < N ≤ 200.000
 
-Exemplu
+Exemplul 1:
 
 prietenie.in
 
@@ -61,7 +57,7 @@ prietenie.out
 
 136
 
-### Explicație
+Explicație
 
 Se rezolvă cerința C = 1. Avem N = 4.
 
@@ -83,7 +79,7 @@ Gradul de compatibilitate dintre cele două clase este egal cu:
 
 16 + 0 + 9 + 1 + 4 + 4 + 1 + 1 + 0 + 16 + 1 + 9 + 4 + 36 + 9 + 25 = 136
 
-Exemplu
+Exemplul 2:
 
 prietenie.in
 
@@ -96,7 +92,7 @@ prietenie.out
 
 3 2 3 2
 
-### Explicație
+Explicație
 
 Se rezolvă cerința C = 2, pentru care N = 4, X = 3 și Y = 10. Pentru primul elev din clasa lui Ovidiu,
 

@@ -1,0 +1,30 @@
+Cerința
+
+Se citesc de la tastatură numere naturale până la apariția lui zero. Să se determine câte sunt pare și produsul celor formate dintr-o singură cifră.
+
+Date de intrare
+
+Programul citește de la tastatură numere naturale, fiecare pe o linie. Citirea se încheie la introducerea valorii 0, care nu se va lua în considerare.
+
+Date de ieșire
+
+Programul afișează pe ecran numerele C P, separate prin câte un spatiu, reprezentând numărul de valori pare și produsul celor cu o cifră.
+
+Restricții și precizări
+
+- numerele citite vor fi mai mici decât 10000
+- valoarile cerute nu vor depăși 109
+
+Exemplu:
+
+**Intrare**
+
+10
+3
+20
+4
+0
+
+**Ieșire**
+
+3 12

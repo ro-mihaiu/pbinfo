@@ -1,7 +1,3 @@
-#4837
-succes1
-Sursa: https://www.pbinfo.ro/probleme/4837/succes1
-
 Se consideră șirul S = S[1], S[2], ..., S[N] format din N mulțimi de numere naturale cuprinse între 1 și M. De asemenea, se consideră două șiruri de câte M numere întregi A = A[1], A[2], ..., A[M] și B = B[1], B[2], ..., B[M]. Numim secvență de mulțimi (i, j) (1 ≤ i ≤ j ≤ N) succesiunea de mulțimi S[i], S[i+1], ..., S[j].
 
 Pentru o secvență de mulțimi (i, j) (1 ≤ i ≤ j ≤ N), se determină **factorul de succes** pe baza șirului A, respectiv **factorul de insucces**, pe baza șirului B în modul următor:
@@ -42,7 +38,7 @@ Restricții și precizări
 - Pentru 21 de puncte, numerele din șirurile A și B sunt pozitive.
 - Pentru 44 de puncte, fără restricții suplimentare
 
-Exemplu
+Exemplu:
 
 succes.in
 
@@ -58,7 +54,7 @@ succes.out
 
 5
 
-### Explicație
+Explicație
 
 N=4, M=3, K=3. O secvență câștigătoare este (2, 3). Reuniunea mulțimilor pentru secvența (2, 3) este {1,2} U {1} = {1,2}. Factorul de insucces pentru secvența (2, 3) este B[1] + B[2] = 1 + 2 = 3 ≤ K.
 

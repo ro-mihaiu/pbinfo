@@ -1,0 +1,13 @@
+Cerința
+
+Să se scrie o funcție Python care primește ca parametru un număr natural și returnează cifra minimă și cifra maximă.
+
+Restricții și precizări
+
+- nume funcției va fi CifMinMax
+- va avea un singur parametru, număr natural
+- returnează cifra minimă și cifra maximă, în această ordine
+
+Exemplu:
+
+Apelul minim, maxim = CifMinMax(21375) va returna minim = 1, maxim = 7.

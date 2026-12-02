@@ -1,0 +1,30 @@
+Codul Numeric Personal are 13 cifre, fiecare parte având o semnificație: SAALLZZXXXXXX: S – reprezintă sexul și secolul nașterii (1 / 2 → bărbat/femeie născuți între 1900–1999; 5 / 6 → bărbat/femeie născuți între 2000–2099); AA – anul nașterii (ultimele două cifre); LL – luna nașterii; ZZ – ziua nașterii; XXXXXX – 6 cifre care conţin alte informaţii.
+
+Cerința
+
+Se citesc trei numere naturale reprezentând ziua, luna şi anul dintr-o dată calendaristică, precum şi CNP-ul unei persoane. Verifică dacă persoana era majoră la data respectivă (avea 18 ani împliniţi) şi afişează un mesaj corespunzător.
+
+Date de intrare
+
+Programul citește de la tastatură patru numere naturale reprezentând ziua, luna, anul şi respectiv CNP-ul, câte o valoare pe o linie.
+
+Date de ieșire
+
+Programul va afișa pe ecran mesajul Major dacă persoana care are CNP-ul citit are 18 ani împliniţi la data respectivă, respectiv mesajul Minor, în caz contrar.
+
+Restricții și precizări
+
+- cele patru numere citite sunt naturale
+
+Exemplu:
+
+**Intrare**
+
+1
+1
+2010
+1870413123455
+
+**Ieșire**
+
+Major

@@ -1,0 +1,38 @@
+Cerinţa
+
+Scrieţi definiția completă a subprogramului C++ cu antetul:
+
+void FMatrixCol(int a[50][50], int n, int m)
+
+unde a este o matrice cu n linii și m coloane. Subprogramul transformă matricea în memorie, interschimbând, pentru fiecare coloană, elementul său de valoare minimă cu primul element al coloanei, dacă acest minim este par, sau cu ultimul element al coloanei, dacă acest minim este impar. Dacă pe o coloană sunt mai multe elemente de valoare minimă, se alege primul de sus în jos.
+
+Restricţii şi precizări
+
+- 2 ≤ n, m ≤ 50
+- liniile matricei sunt indexate de la 0 la n - 1, iar coloanele de la 0 la m - 1
+
+Exemplu
+
+Dacă n = 4 și m = 5 și matricea este:
+
+7 5 3 0 9
+
+1 2 1 9 7
+
+2 2 0 1 5
+
+5 6 1 2 8
+
+Atunci, după transformare, matricea devine:
+
+7 2 0 0 9
+
+5 5 1 9 7
+
+2 2 3 1 8
+
+1 6 1 2 5
+
+Important
+
+Soluţia propusă va conţine doar definiţia subprogramului cerut. Prezenţa în soluţie a altor instrucţiuni poate duce erori de compilare sau de execuţie care vor avea ca efect depunctarea soluţiei.

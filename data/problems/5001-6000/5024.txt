@@ -1,0 +1,13 @@
+Cerința
+
+Să se scrie o funcție Python care primește ca parametru un număr natural și returnează suma cifrelor sale.
+
+Restricții și precizări
+
+- nume funcției va fi SumCif
+- va avea un singur parametru, număr natural
+- returnează suma cifrelor valorii date ca parametru
+
+Exemplu:
+
+Apelul SumCif(275) va returna 14

@@ -1,7 +1,3 @@
-#4849
-Trixie2
-Sursa: https://www.pbinfo.ro/probleme/4849/trixie2
-
 Enunț
 
 Cu ocazia intrării în sezonul 8 al competiției de robotică FTC, Trixie se decide să își ajute echipa și să curețe terenul pe care au loc sesiunile de antrenament ale echipei. Tema sezonului acesta implică un teren de dimensiuni nemaivăzute până acum, care poate fi reprezentat sub forma de matrice cu n linii și m coloane, matrice cu n * m tile-uri (bucăți de teren cu o formă asemănătoare unei piese de puzzle) pe care Trixie scrie n * m numere naturale notate t[i][j], câte unul pentru fiecare tile. De asemenea, este important să menționăm că terenul este prevăzut cu pereți laterali pe toate cele 4 laturi, astfel încât Trixie nu poate ieși din perimetrul terenului.
@@ -74,7 +70,7 @@ pentru fiecare pereche de linii se dă un k cu 1 ≤ k ≤ m * m + 1; dacă k de
 
 **Atenție:** răspunsurile pot depăși 2^31 - 1, folosiți tipuri pe **64 de biți**.
 
-Exemplu
+Exemplul 1:
 
 trixie2.in
 
@@ -92,7 +88,7 @@ trixie2.out
 50
 -
 
-### Explicație
+Explicație
 
 Valorile terenului după scanarea efectuată de dronă:
 3 5 7 9
@@ -110,7 +106,7 @@ Prime în linia 2: 19
 Aprime în linia 3: 6
 Există doar 1 OMEGA-tile, deci nu există al 6-lea; se afișează „-”.
 
-Exemplu
+Exemplul 2:
 
 trixie2.in
 
@@ -136,7 +132,7 @@ trixie2.out
 -
 42
 
-### Explicație
+Explicație
 
 Valorile terenului după scanări:
 3 4 7 22 22 22

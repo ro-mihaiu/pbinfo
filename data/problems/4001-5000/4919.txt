@@ -1,0 +1,31 @@
+Cerinţa
+
+Se citește un număr n, apoi un șir de n numere întregi. Să se determine câte dintre numerele din șirul citit sunt diferite atât de minimul cât și de maximul numerelor din șirul citit.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n, apoi n numere întregi.
+
+Date de ieşire
+
+Programul afișează pe ecran numărul c, reprezentând câte dintre numerele din șirul citit sunt diferite atât de minimul cât și de maximul numerelor din șirul citit.
+
+Restricţii şi precizări
+
+- n ≤ 100.000
+- numerele din șir vor fi mai mari decât -1.000.000 și mai mici decât 1.000.000
+
+Exemplu:
+
+**Intrare**
+
+9
+12 2 4 -5 12 2 2 4 -5
+
+**Ieșire**
+
+5
+
+Explicație
+
+Dintre numerele citite, cele diferite de maxim (adică 12) și diferite de minim (adică -5) sunt numerele 2, 4, 2, 2, 2 adică 5 numere.

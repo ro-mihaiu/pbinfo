@@ -1,7 +1,3 @@
-#4841
-MatriceInteresanta
-Sursa: https://www.pbinfo.ro/probleme/4841/matriceinteresanta
-
 Cerința
 
 În urma petrecerii de ziua lui RAU-Gigel, copiii au primit atâtea bomboane încât au câștigat o energie debordantă – așa că l-au provocat pe RAU-Gigel la un concurs de … numărat!
@@ -27,7 +23,7 @@ Restricții și precizări
 - Pentru alte teste în valoare de 10 de puncte, 1 ≤ N, M ≤ 200
 - Pentru restul testelor se păstrează restricțiile inițiale din enunț
 
-Exemplu
+Exemplul 1:
 
 **Intrare**
 
@@ -40,11 +36,11 @@ Exemplu
 
 6
 
-### Explicație
+Explicație
 
 Submatricele căutate trebuie să aibă exact 3 elemente distincte, deci singurele potrivite din exemplu sunt cele de dimensiune 1x3 sau 3x1, adică liniile și coloanele din matricea inițială, în total fiind 6.
 
-Exemplu
+Exemplul 2:
 
 **Intrare**
 
@@ -57,6 +53,6 @@ Exemplu
 
 7
 
-### Explicație
+Explicație
 
 Un exemplu de submatrice care conține exact 3 numere distincte este cea de dimensiune 2x2 din colțul stânga-jos, care conține elementele 3, 4, 2, 2 (cele 3 numere distincte fiind în acest caz 2, 3 și 4), iar exemple de submatrice care nu conțin exact 3 numere sunt cea formată din totalitatea primelor 2 linii (conține 4 numere distincte) sau cea formată doar din ultima linie (conține 2 numere distincte).

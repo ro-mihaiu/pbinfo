@@ -201,6 +201,16 @@ app.get('/archive', (req, res) => {
   res.redirect(301, qs ? `/p?${qs}` : '/p');
 });
 
+// Problems missing a solution and/or a usable statement. A one-line summary
+// in `enunt` does not count as a recovered PBInfo statement.
+function hasFullProblemStatement(problem) {
+  const parsed = store.getParsedStatement(problem.id);
+  if (Array.isArray(parsed) && parsed.some((section) => String(section.content || '').trim())) return true;
+  const details = problem.details || {};
+  return Boolean(String(details.cerinta || '').trim()) ||
+    Boolean(String(details.date_intrare || '').trim() && String(details.date_iesire || '').trim());
+}
+
 // Problems missing a solution and/or statement
 function getUnresolvedProblemGroups(categoryDefinitions, reviewedIds = new Set()) {
   const byGrade = new Map();
@@ -210,19 +220,9 @@ function getUnresolvedProblemGroups(categoryDefinitions, reviewedIds = new Set()
     return Number.isInteger(grade) && grade > 0 ? grade : null;
   }
 
-  function hasStatement(problem) {
-    const parsed = store.getParsedStatement(problem.id);
-    if (Array.isArray(parsed) && parsed.some((section) => String(section.content || '').trim())) {
-      return true;
-    }
-    const details = problem.details || {};
-    return ['enunt', 'cerinta', 'date_intrare', 'date_iesire', 'restrictii']
-      .some((key) => String(details[key] || '').trim().length > 0);
-  }
-
   for (const problem of store.getProblems()) {
     if (reviewedIds.has(problem.id)) continue;
-    const statementExists = hasStatement(problem);
+    const statementExists = hasFullProblemStatement(problem);
     const solutionExists = store.hasSolution(problem.id);
     if (statementExists && solutionExists) continue;
 
@@ -342,9 +342,7 @@ app.get('/n', (req, res) => {
     } else if (status === 'access_error') {
       reviewed.retryOther.push(problem);
     } else {
-      const statementExists = ['enunt', 'cerinta', 'date_intrare', 'date_iesire', 'restrictii']
-        .some((key) => String(problem.details?.[key] || '').trim())
-        || !!store.getParsedStatement(problem.id)?.some((section) => String(section.content || '').trim());
+      const statementExists = hasFullProblemStatement(problem);
       const solutionExists = store.hasSolution(problem.id);
       if (!statementExists && !solutionExists) reviewed.both.push(problem);
       else if (!solutionExists) reviewed.solution.push(problem);
@@ -725,13 +723,15 @@ async function renderProblemById(req, res) {
 
   const solution = store.getSolution(id);
   const parsedStatement = store.getParsedStatement(id);
-  const statement = (parsedStatement && parsedStatement.length > 0) ? parsedStatement : Object.entries({
+  const hasFullStatement = hasFullProblemStatement(problem);
+  const statement = (parsedStatement && parsedStatement.length > 0) ? parsedStatement : hasFullStatement ? Object.entries({
     'Enunț': problem.details?.enunt,
     'Cerință': problem.details?.cerinta,
     'Date de intrare': problem.details?.date_intrare,
     'Date de ieșire': problem.details?.date_iesire,
     'Restricții și precizări': problem.details?.restrictii
-  }).filter(([, content]) => content).map(([heading, content]) => ({ heading, content }));
+  }).filter(([, content]) => content).map(([heading, content]) => ({ heading, content })) : [];
+  const statementSummary = !hasFullStatement ? String(problem.details?.enunt || '').trim() : '';
   const examples = problem.details?.exemple || [];
   const officialPageMissing = await pbinfo.isOfficialPageMissing(id);
 
@@ -741,6 +741,7 @@ async function renderProblemById(req, res) {
     solution,
     hasSolution: !!solution,
     statement,
+    statementSummary,
     officialPageMissing,
     officialProblemUrl: pbinfo.problemUrl(id),
     prev,

@@ -1,7 +1,3 @@
-#4817
-cromatic
-Sursa: https://www.pbinfo.ro/probleme/4817/cromatic
-
 Fie a = (a[1], a[2], ..., a[n]) un șir de n numere întregi. Pentru fiecare k ∈ {1,2, ...,n}, definim min[k] = min{a[1], a[2], ... ,a[k]} și max[k] = max{a[1], a[2], ...,a[k]}. Astfel, asociem șirului a un alt șir de intervale închise minmax = ([min[1], max[1]], [min[2], max[2]], ..., [min[n], max[n]]).
 
 Vom spune că șirul a este un **șir cromatic** dacă și numai dacă elementele șirului minmax sunt distincte două câte două, adică nu există două intervale identice în șir.
@@ -59,7 +55,7 @@ Restricții și precizări
 - Pentru 10 puncte, c=3, n ≤ 20
 - Pentru 12 puncte, c=3, 21 ≤ n ≤ 300.000
 
-Exemplu
+Exemplul 1:
 
 cromatic.in
 
@@ -71,7 +67,7 @@ cromatic.out
 
 8
 
-### Explicație
+Explicație
 
 Avem 8 șiruri cromatice distincte:
 
@@ -91,7 +87,7 @@ Avem 8 șiruri cromatice distincte:
 
 8: 8 5 3 1
 
-Exemplu
+Exemplul 2:
 
 cromatic.in
 
@@ -103,11 +99,11 @@ cromatic.out
 
 5
 
-### Explicație
+Explicație
 
 În lista ordonată lexicografic, șirul citit se găsește pe poziția 5.
 
-Exemplu
+Exemplul 3:
 
 cromatic.in
 
@@ -119,6 +115,6 @@ cromatic.out
 
 5 8 3 1
 
-### Explicație
+Explicație
 
 A șaptea soluție în ordine lexicografică este 5 8 3 1

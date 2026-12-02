@@ -1,7 +1,3 @@
-#4814
-teleportor
-Sursa: https://www.pbinfo.ro/probleme/4814/teleportor
-
 Áles se află într-un castel, reprezentat printr-o matrice A cu N linii și N coloane, fiecare element corespunzând unei camere. Fiecare cameră are asociat câte un număr natural de la 1 la K, care este memorat în elementul corespunzător din matrice. Oricare două camere cu același număr asociat sunt conectate printr-un tunel. De asemenea, fiecare cameră este conectată printr-o ușă cu o cameră vecină, elementele corespunzătoare acestora fiind în matrice pe acceași linie și pe coloane alăturate sau pe aceeași coloană și pe linii alăturate. Scopul lui Áles este să viziteze toate camerele, fiecare cel puțin o dată, astfel încât numerele asociate lor, în ordinea vizitării acestora, să formeze un şir crescător, începând de la 1.
 
 Áles alege la început o cameră care are asociat numărul 1. Din fiecare cameră ce corespunde unui element Ai,j el poate vizita:
@@ -62,7 +58,7 @@ teleportor.out
 0
 0
 
-### Explicație
+Explicație
 
 Înainte de prima operație un posibil drum care obține o singură teleportare poate fi: (1, 2) → (1, 3) → (2, 3) → (3, 2) → (2, 1) → (1, 1) → (2, 2) → (3, 1) → (3, 3).
 

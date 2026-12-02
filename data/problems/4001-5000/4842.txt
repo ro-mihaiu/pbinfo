@@ -1,7 +1,3 @@
-#4842
-sudoku diagonal
-Sursa: https://www.pbinfo.ro/probleme/4842/sudoku-diagonal
-
 Cerința
 
 Se dă o matrice 9x9, reprezentând un puzzle **Sudoku Diagonal** incomplet. Determinați soluția acestui puzzle, știind că trebuie să completați spațiile libere astfel încât să se respecte următoarele condiții:
@@ -13,7 +9,7 @@ Se dă o matrice 9x9, reprezentând un puzzle **Sudoku Diagonal** incomplet. Det
 
 Un exemplu de puzzle SudokuDiagonal completat corect:
 
-
+Imagine: https://www.pbinfo.ro/resurse/9dc152/p-4400/4842-sudoku-diagonal.png.png
 
 Date de intrare
 
@@ -27,7 +23,7 @@ Restricții și precizări
 
 - se garantează că puzzle-ul SudokuDiagonal din fișierul de intrare are **soluție** **unică**, pentru toate testele de evaluare
 
-Exemplu
+Exemplu:
 
 sudokudiagonal.in
 

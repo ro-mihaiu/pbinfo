@@ -1,0 +1,28 @@
+Cerința
+
+Se dă o matrice pătratică de dimensiune n. Să se calculeze determinantul ei.
+
+Date de intrare
+
+Fișierul de intrare determinant.in conține pe prima linie numărul n, iar pe următoarele n linii câte n numere întregi, reprezentând elementele matricei.
+
+Date de ieșire
+
+Fișierul de ieșire determinant.out va conține pe prima linie numărul D, reprezentând valoarea determinantului.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 10
+
+Exemplu:
+
+determinant.in
+
+3
+1 -2 3
+0 1 -1
+2 1 -3
+
+determinant.out
+
+-4

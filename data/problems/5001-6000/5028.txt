@@ -1,0 +1,17 @@
+Cerinţa
+
+Un număr este reprezentat în baza b dacă cifrele sale aparțin intervalului [0, b-1]. Subprogramul baza are doi parametri, n și b, prin care primește câte un număr natural (n ∈ [0, 1.000.000.000]), b ∈ [2, 10]). Subprogramul returnează valoarea 1, dacă n este reprezentat în baza b, sau 0, în caz contrar. Scrieți definiția completă a subprogramului C/C++.
+
+Restricţii şi precizări
+
+- numele subprogramului va fi baza
+- 0 < n ≤ 1.000.000.000
+- 2 ≤ b ≤ 10
+
+Exemplu
+
+Dacă n = 32412 Și b = 8, subprogramul returnează valoarea 1, iar dacă n = 32412 și b = 3, subprogramul returnează valoarea 0.
+
+Important
+
+Soluţia propusă va conţine doar definiţia funcţiei cerute. Prezenţa în soluţie a altor instrucţiuni poate duce erori de compilare sau de execuţie care vor avea ca efect depunctarea soluţiei.

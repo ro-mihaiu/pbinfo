@@ -1,0 +1,27 @@
+Cerința
+
+Dăm de n ori cu zarul și însumăm valorile care le obținem, care este probabilitatea ca răspunsul să fie în intervalul [a,b]?
+
+Date de intrare
+
+Programul citește de la tastatură numerele n a b.
+
+Date de ieșire
+
+Programul va afișa pe ecran numărul S cu semnificația din enunț răspunsul se va afișa cu exact 6 zecimale.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 100
+- 1 ≤ a,b ≤ 6*n
+- Răspunsul se va afișa cu exact 6 zecimale.
+
+Exemplu:
+
+**Intrare**
+
+2 9 10
+
+**Ieșire**
+
+0.194444

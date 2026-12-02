@@ -1,7 +1,3 @@
-#4728
-Inlocuire\_X
-Sursa: https://www.pbinfo.ro/probleme/4728/inlocuire-x
-
 Cerința
 
 Se dă un tablou cu n elemente, numere naturale mai mari decât 1. Să se înlocuiască fiecare element din tablou astfel:
@@ -36,7 +32,7 @@ Restricții și precizări
 - 1 ≤ n ≤ 1000
 - elementele tabloului vor fi mai mici sau egale cu 1.000.000
 
-Exemplu
+Exemplu:
 
 **Intrare**
 
@@ -47,7 +43,7 @@ Exemplu
 
 2 5 7 24 39 39 42
 
-### Explicație
+Explicație
 
 Modificările efectuate sunt:
 
