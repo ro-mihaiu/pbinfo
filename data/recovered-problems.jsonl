@@ -647,3 +647,40 @@
 {"id":4970,"title":"posta","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Verificarea unor proprietăţi"]}
 {"id":4997,"title":"Mapat","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}
 {"id":5003,"title":"Scuderia","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}
+{"id":689,"title":"risipa","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":712,"title":"Pirati","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":1111,"title":"Zimeria","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Şiruri de caractere","Probleme diverse"]}
+{"id":1203,"title":"KSecv","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":1231,"title":"Cardinal","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":1756,"title":"Arpsohood","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Probleme diverse","Combinatorică"]}
+{"id":2065,"title":"cod2","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Programare dinamică","Probleme diverse de programare dinamică"]}
+{"id":2066,"title":"boats","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}
+{"id":2147,"title":"z","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":2437,"title":"Turnuri","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Structuri de date liniare","Stiva"]}
+{"id":2466,"title":"proiectoare","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Divide et Impera","Probleme diverse"]}
+{"id":2468,"title":"antivirus","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Programare dinamică","Probleme diverse de programare dinamică"]}
+{"id":2478,"title":"laser","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Probleme diverse","Geometrie"]}
+{"id":2511,"title":"cherhanale","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Probleme diverse","Geometrie"]}
+{"id":2867,"title":"Norela","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Backtracking","Probleme diverse"]}
+{"id":2929,"title":"origami","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":3230,"title":"Cambridge","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Structuri de date arborescente","Arbori de intervale"]}
+{"id":3240,"title":"sequences","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Programare dinamică","Probleme de numărare"]}
+{"id":3361,"title":"stringAIB","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":3,"clasa":11,"tags":["Structuri de date arborescente","Structuri de date"]}
+{"id":3508,"title":"Bal","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":3,"clasa":11,"tags":["Programare dinamică","Probleme de numărare"]}
+{"id":3596,"title":"Cifre_romane2","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":3,"clasa":10,"tags":["Şiruri de caractere","Prelucrări elementare pe șiruri de caractere"]}
+{"id":3597,"title":"Dyson","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":3,"clasa":11,"tags":["Programare dinamică","Probleme diverse de programare dinamică"]}
+{"id":3637,"title":"Interesting Array","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":3660,"title":"unghidrept","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":3,"clasa":11,"tags":["Structuri de date arborescente","Structuri de date"]}
+{"id":3722,"title":"Logic","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":3723,"title":"Bob1","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Programare dinamică","Probleme diverse de programare dinamică"]}
+{"id":3879,"title":"best_sum1","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":2,"clasa":11,"tags":["Programare dinamică","Probleme diverse de programare dinamică"]}
+{"id":3889,"title":"CntSubsirMax","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":11,"tags":["Probleme diverse","Probleme diverse"]}
+{"id":3954,"title":"PartitiiMultime4","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":3,"clasa":11,"tags":["Backtracking","Elemente de combinatorică"]}
+{"id":4200,"title":"roboclean","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}
+{"id":4424,"title":"aranjare1","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Probleme diverse"]}
+{"id":4429,"title":"Concert1","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}
+{"id":4434,"title":"castel5","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":10,"tags":["Probleme diverse","Geometrie"]}
+{"id":4590,"title":"joc14","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Verificarea unor proprietăţi"]}
+{"id":4673,"title":"Muguri","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Vectori caracteristici / de frecventa"]}
+{"id":4692,"title":"SCCI","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":2,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Sortarea vectorilor"]}
+{"id":5015,"title":"Cifru2","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}

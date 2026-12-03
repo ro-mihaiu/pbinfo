@@ -1,0 +1,101 @@
+Magazinul de jocuri a lansat cea mai recentă versiune a jocului **Z**, pentru a-i ajuta pe elevii din clasa a VIII-a să înțeleagă mai bine modul de identificare a coordonatelor unui punct din plan, într-un sistem de axe ortogonale.
+
+Numim semn **Z** în planul xOy figura obținută cu ajutorul a 4 puncte distincte A(xA, yA), B(xB, yB), C(xC, yC), D(xD, yD), unite ca în fig.1, în care xA = xC , xB = xD , yA = yB , yC = yD.
+
+Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1700/2147-z-fig-1.png
+
+Pe ecran este afișată o foaie de matematică și sistemul de axe ortogonale xOy. Succesiv, apar coordonatele întregi ale
+
+unor puncte din plan. Jucătorul trebuie să marcheze pe foaie fiecare punct și să traseze un segment care să unească
+
+punctul (cu excepția primului punct marcat) cu cel marcat anterior.
+
+În exemplul din fig.2 au fost marcate succesiv punctele: (-8,4), (-5,6), (-2,6), (1,6), (-2,2), (-5,-2), (-5,2), (1,2), (-5,-2), (1,-2), (-1,2), (2,6), (-1,2), (1,-2). Se observă că punctele se pot repeta.
+
+Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1700/2147-z-fig-2.png
+
+La sfârșitul jocului, jucătorul trebuie să numere de câte ori a trecut prin originea sistemului de coordonate O(0,0) și care este numărul maxim al semnelor **Z** distincte, formate cu puncte marcate.
+
+Cerința
+
+Cunoscându-se n (numărul de puncte afișate succesiv pe ecran) și coordonatele celor n puncte din plan, să se scrie un program care determină:
+
+1. Numărul de treceri prin originea sistemului de coordonate.
+2. Numărul maxim al semnelor **Z** distincte, formate cu puncte marcate.
+
+Date de intrare
+
+Fișierul de intrare z.in conține pe prima linie un număr natural P reprezentând cerinţa care trebuie să fie rezolvată (1 sau 2). Pe cea de a doua linie se află numărul natural n, reprezentând numărul punctelor afișate succesiv pe ecran. Pe următoarele n linii se află câte două numere întregi, x și y, separate printr-un spațiu, reprezentând coordonatele unui punct (x,y) din plan, în ordinea apariției pe ecran.
+
+Date de ieșire
+
+Dacă cerinţa este P=1, atunci pe prima linie a fişierului z.out va fi scris un număr natural reprezentând numărul de treceri prin originea sistemului de coordonate.
+
+Dacă cerinţa este P=2, atunci fişierul de ieşire z.out va conţine numărul maxim al semnelor Z distincte, formate cu puncte marcate.
+
+Restricții și precizări
+
+- 4≤n≤1000
+- -1000≤x≤1000; -1000≤y≤1000
+- O trecere prin originea sistemului de coordonate este determinată de trasarea unui segment care conține originea sistemului și are capetele diferite de origine.
+- Pentru rezolvarea corectă a primei cerinţe se va acorda 20% din punctaj, iar pentru rezolvarea corectă a celei de a doua cerințe se va acorda 80% din punctaj.
+
+Exemplul 1
+
+z.in
+
+1
+14
+-8 4
+-5 6
+-2 6
+1 6
+-2 2
+-5 -2
+-5 2
+1 2
+-5 -2
+1 -2
+-1 2
+2 6
+-1 2
+1 -2
+
+z.out
+
+2
+
+Explicație
+
+A trecut de două ori prin originea sistemului de coordonate.
+
+Exemplul 2
+
+z.in
+
+1
+14
+-8 4
+-5 6
+-2 6
+1 6
+-2 2
+-5 -2
+-5 2
+1 2
+-5 -2
+1 -2
+-1 2
+2 6
+-1 2
+1 -2
+
+z.out
+
+3
+
+Explicație
+
+S-au format 3 semne **Z**, reprezentate în figurile 3, 4 și 5.
+
+Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1700/2147-z-fig-3.pngImagine: https://www.pbinfo.ro/resurse/9dc152/p-1700/2147-z-fig-4.pngImagine: https://www.pbinfo.ro/resurse/9dc152/p-1700/2147-z-fig-5.png
