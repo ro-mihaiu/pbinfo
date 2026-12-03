@@ -1,0 +1,18 @@
+Cerinţa
+
+Numim număr uniform asociat unei valori naturale numărul obținut din aceasta prin eliminarea fie a tuturor cifrelor sale pare, fie a tuturor cifrelor sale impare. Exemplu: lui 19472 i se asociază numerele uniforme 197 și 42. Subprogramul ImparPar are un singur parametru, n, prin care primește un număr natural cu toate cifrele nenule (n ∈ [11, 1.000.000.000)), având cel puțin o cifră pară și cel puțin o cifră impară. Subprogramul returnează un număr obținut din cifrele numărului uniform impar asociat lui n, urmate de cifrele numărului uniform par asociat lui n. Scrieți definiția completă a subprogramului.\
+\
+Restricţii şi precizări\
+\
+- numele subprogramului va fi ImparPar\
+- 11 ≤ n < 1.000.000.000\
+\
+Exemplu\
+\
+Dacă n = 19472, subprogramul returnează numărul 19742.\
+\
+Important\
+\
+Soluţia propusă va conţine doar definiţia funcţiei cerute. Prezenţa în soluţie a altor instrucţiuni poate duce erori de compilare sau de execuţie care vor avea ca efect depunctarea soluţiei.\
+\
+\

@@ -1,0 +1,43 @@
+Cerința
+
+Scrieți un program care citește un număr natural n și care să afișeze toate numerele distincte obținute prin rearanjarea cifrelor lui n.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran în ordine strict crescătoare numerele obținute, câte unul pe fiecare linie.
+
+Restricții și precizări
+
+- n are cel mult 9 cifre.
+- Nu este obligatoriu ca n să aibă cifrele distincte.
+
+Exemplu 1:
+
+**Intrare**
+
+1331
+
+**Ieșire**
+
+1133
+1313
+1331
+3113
+3131
+3311
+
+Exemplu 2:
+
+**Intrare**
+
+100
+
+**Ieșire**
+
+1
+10
+100

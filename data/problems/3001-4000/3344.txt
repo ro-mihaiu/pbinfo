@@ -1,0 +1,33 @@
+Cerința
+
+Șirul lui Fibonacci este definit astfel:
+
+ăăFn={1dacă n=1 sau n=2,Fn−1+Fn−2dacă n>2.
+
+Se dă un număr natural n. Determinați al n-lea termen al șirului, modulo 666013.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran numărul F, reprezentând al n-lea termen al șirului, modulo 666013.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 2.000.000.000
+
+Exemplu:
+
+**Intrare**
+
+6
+
+**Ieșire**
+
+8
+
+Explicație
+
+Termenii sunt: 1 1 2 3 5 8 13 21 34 55 89 ...

@@ -1,0 +1,29 @@
+Cerința
+
+Se dă un număr natural n cu cel puțin două cifre, care conține atât cifre pare cât și cifre impare. Calculați suma dintre cea mai mică cifră pară și cea mai mare cifră impară a lui n.
+
+Date de intrare
+
+Programul citește de la tastatură numărul n.
+
+Date de ieșire
+
+Programul va afișa pe ecran suma cerută.
+
+Restricții și precizări
+
+- 10 ≤ n ≤ 1.000.000.000
+
+Exemplu:
+
+**Intrare**
+
+57289
+
+**Ieșire**
+
+11
+
+Explicație
+
+Cea mai mică cifră pară a lui 57289 este 2, iar cea mai mare impară este 9.
