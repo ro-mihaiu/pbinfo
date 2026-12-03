@@ -1,0 +1,37 @@
+Ovi este un băieţel foarte isteţ căruia îi place să scrie pe asfalt cu creta şi să ţopăie. El desenează cu cretă roşie un dreptunghi de lăţime exact 2 metri şi lungime N metri, pe care îl împarte în pătrate egale de latură 1 metru, unele laturi interioare fiind desenate cu cretă roşie, iar restul laturilor interioare cu cretă albă. Ovi porneşte din pătratul aflat în colţul stânga sus al dreptunghiului, sărind dintr-un pătrat în altul vecin pe linie sau coloană, cu condiţia ca latura care desparte cele două pătrate să nu fie colorată în roşu. El îşi doreşte ca prin sărituri succesive să ajungă în toate pătratele dreptunghiului, dar a observat că numai pentru anumite variante de colorare a laturilor pătratelor reuşeşte acest lucru.
+
+În exemplele de mai jos (cu N = 2) liniile interioare îngroşate sunt colorate cu roşu, iar cele punctate sunt colorate cu alb. La exemplul din **fig.1**, pornind din colţul stânga sus se poate ajunge în oricare alt pătrat, dar în exemplul din **fig.2** nu se poate ajunge la pătratele din partea dreaptă.
+
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/ONI2004_patrate2_1.jpg
+
+Cerința
+
+Ajutaţi-l pe Ovi să numere câte posibilităţi de colorare în roşu a unor laturi interioare ale pătratelor sunt astfel încât plecând din colţul stânga sus să poată ajunge prin sărituri în oricare alt pătrat.
+
+Date de intrare
+
+Fișierul de intrare patrate2.in conține pe prima linie un singur număr natural N ce reprezintă lungimea în metri a dreptunghiului.
+
+Date de ieșire
+
+Fișierul de ieșire patrate2.out va conține un singur număr natural ce reprezintă numărul de posibilităţi cerut.
+
+Restricții și precizări
+
+- 2 ≤ n ≤ 1000
+
+Exemplu:
+
+patrate2.in
+
+2
+
+patrate2.out
+
+5
+
+Explicație
+
+Cele 5 posibilităţi sunt:
+
+Imagine: https://www.pbinfo.ro/resurse/16a4b0/ONI2004_patrate2_2.jpg

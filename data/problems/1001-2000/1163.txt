@@ -1,0 +1,29 @@
+Cerința
+
+Cei m cowboys și cei n aliens s-au întâlnit în vestul sălbatic și, păstrând tradiția locului, s-au așezat în șir indian. Cum cowboys erau gazde primitoare și în special foarte precaute, s-au gândit că între doi cowboys consecutivi ar fi bine să fie cel mult un alien (din motive de securitate). De asemenea primul și ultimul din șir să fie cawboys. Dilema care s-a ivit a fost numărul de moduri în care s-ar putea așeza în șir indian ținând cont de condițiile de securitate impuse.
+
+Date de intrare
+
+Fișierul de intrare cowboysandaliens.in conține pe prima linie numerele naturale m și n.
+
+Date de ieșire
+
+Fișierul de ieșire cowboysandaliens.out va conține pe prima linie numărul S, reprezentând numărul de moduri modulo 555557, în care s-ar putea așeza în șir indian.
+
+Restricții și precizări
+
+- 1 ≤ n < m ≤ 500.000
+
+Exemplu:
+
+cowboysandaliens.in
+
+3 1
+
+cowboysandaliens.out
+
+12
+
+Explicație
+
+Dacă cei trei cawboys ar fi Jake, Percy și Roy pe care-i vom nota J, P, R iar alien ar fi Bronc, notat B, atunci ei s-ar putea așeza în șir indian în următoarele moduri: JBPR , JPBR , JBRP , JRBP , PBJR , PJBR , PBRJ , PRBJ , RBPJ , RPBJ , RBJP , RJBP. În total avem 12 moduri.

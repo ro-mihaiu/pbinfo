@@ -1,0 +1,49 @@
+Costel are o mare pasiune pentru rezolvarea cubului Rubik, atât de mare încât a început să facă cercetări și calcule diverse pornind de la acest joc. Ultima lui idee, inspirată de cubul Rubik, folosește un cub de latură 2 unități, compus din 8 cuburi cu latura de o unitate (cub unitate), având fețele exterioare colorate. Fiecare cub unitate are 3 fețe exterioare şi fiecare dintre acestea este colorată cu una din cele 10 culori disponibile, codificate prin cifrele de la 0 la 9.
+
+|     |     |
+| --- | --- |
+| Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-1.png | Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-2.png |
+| **Figura 1** | **Figura 2** |
+
+Identificarea cuburilor unitate se face conform specificaţiilor din **Figura 1**. Cubul care nu este vizibil în Figura 1 are coordonatele (1, 1, 2). Cubul lui Costel permite efectuarea următoarelor tipuri de mutări, asemănătoare cu cele din cubul Rubik:
+
+|     |     |
+| --- | --- |
+| **M1:** Paralelipipedul 1 conține cuburile unitate de coordonate: (1, 1, 1); (1, 2, 1); (2, 1, 1); (2, 2, 1). Acesta este un disc așezat orizontal și poate fi rotit cu 90 de grade către dreapta, în sensul acelor de ceasornic. | Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-3.png |
+| **M2:** Paralelipipedul 2 conține cuburile unitate de coordonate: (1, 1, 2); (1, 2, 2); (2, 1, 2); (2, 2, 2). Acesta este un disc așezat orizontal și poate fi rotit cu 90 de grade către dreapta, în sens invers acelor de ceasornic. | Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-4.png |
+| **M3:** Paralelipipedul 3 conține cuburile unitate de coordonate: (1, 1, 1); (2, 1, 1); (1, 1, 2); (2, 1, 2). Acesta este un disc așezat vertical și poate fi rotit cu 90 de grade către planul îndepărtat, în sens invers acelor de ceasornic. | Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-5.png |
+| **M4:** Paralelipipedul 4 conține cuburile unitate de coordonate: (1, 2, 1); (2, 2, 1); (1, 2, 2); (2, 2, 2). Acesta este un disc așezat vertical și poate fi rotit cu 90 de grade către planul îndepărtat, în sensul acelor de ceasornic. | Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-6.png |
+
+Prin configurație se înțelege memorarea culorii fiecărei fețe exterioare a celor 8 cuburi unitate, deci culorile celor 24 de feţe exterioare. Aplicând o succesiune validă de mutări se obține o altă configurație.
+
+Pentru ușurința memorării unei configurații, Costel utilizează desfășurarea în plan a celor 6 fețe ale cubului său după modelul din **Figura 2**, care ilustrează modul în care sunt dispuse fețele în desfăşurare. Fiecare faţă a cubului conţine patru feţe exterioare ale cuburilor unitate având, în ordine, coordonatele specificate în figură.
+
+Cerință
+
+Fiind date o configuraţie iniţială şi o configuraţie finală ale jocului, determinați numărul minim de mutări prin care se poate ajunge de la configurația inițială la configurația finală şi succesiunea corespunzătoare de mutări prin care se poate obţine configuraţia finală.
+
+Date de intrare
+
+Fișierul de intrare joc5.in conține:
+
+- 12 linii corespunzătoare configuraţiei iniţiale – câte două linii pentru fiecare din cele şase feţe; pe fiecare linie sunt memorate câte două cifre, separate prin exact un spaţiu (pe primele două linii se află elementele feței 1, pe următoarele două linii se află elementele feței 2, … , pe liniile 11 și 12 se află elementele feței 6).
+- Pe următoarele 12 linii se află elementele configurației finale – câte două linii pentru fiecare din cele şase feţe; pe fiecare linie sunt memorate câte două cifre, separate prin exact un spaţiu.
+
+Date de ieșire
+
+Fișierul de ieșire joc5.out va conține:
+
+- Pe prima linie, un număr natural MIN, reprezentând numărul minim de mutări determinat.
+- Pe următoarele MIN linii succesiunea de mutări care transformă configuraţia iniţială în cea finală, pe fiecare linie fiind scris un număr natural cuprins între 1 și 4 ce reprezintă numărul asociat unei mutări.
+
+Restricții și precizări
+
+- Se garantează că pentru toate datele de test există soluție, aceasta având cel mult 11 mutări.
+- Orice soluţie cu număr minim de mutări care conduce la obţinerea configuraţiei finale va obţine punctajul maxim.
+
+Exemplu:
+
+|     |     |     |
+| --- | --- | --- |
+| joc5.in | joc5.out | Explicație |
+| <br>1 2 <br>3 1<br>2 7<br>5 4<br>2 9<br>9 4<br>2 9<br>4 5<br>5 8<br>2 3<br>6 4<br>1 7<br>2 2<br>9 1<br>2 7<br>5 4<br>7 9<br>4 4<br>1 9<br>3 5<br>8 3<br>5 2<br>6 4<br>1 2<br> | <br>1<br>3<br> | Se efectuează mutarea discului 3, către planul îndepărtat, adică mutarea 3.<br>Imagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-7.pngImagine: https://www.pbinfo.ro/resurse/9dc152/p-1100/joc5-8.png |
