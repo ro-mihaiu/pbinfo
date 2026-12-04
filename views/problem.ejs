@@ -51,7 +51,13 @@
     <div class="problem-main">
       <% if (officialPageMissing) { %>
         <section class="card panel empty-panel">
+          <h2 class="panel-title">Nu există pe PBInfo</h2>
           <p class="muted"><%= t('problem_official_missing').replace('{id}', problem.id) %></p>
+        </section>
+      <% } else if (accessStatus === 'http_403') { %>
+        <section class="card panel empty-panel">
+          <h2 class="panel-title">PBInfo: acces 403</h2>
+          <p class="muted">Pagina oficială a problemei #<%= problem.id %> a refuzat accesul la ultima verificare. Enunțul nu a putut fi confirmat.</p>
         </section>
       <% } else { %>
         <section class="card panel">
@@ -107,13 +113,13 @@
             <% }) %>
           <% } %>
         </section>
-      <% } else if (statementSummary && !officialPageMissing) { %>
+      <% } else if (statementSummary && !officialPageMissing && accessStatus !== 'http_403') { %>
         <section class="card panel">
           <h2 class="panel-title">Rezumat disponibil — enunț de completat</h2>
           <p class="stmt-line"><%= statementSummary %></p>
           <p class="muted">Pentru cerința completă, consultă pagina PBInfo.</p>
         </section>
-      <% } else if (!officialPageMissing) { %>
+      <% } else if (!officialPageMissing && accessStatus !== 'http_403') { %>
         <section class="card panel empty-panel">
           <p class="muted"><%= t('problem_no_statement') %></p>
         </section>
@@ -127,7 +133,7 @@
           </div>
           <pre class="code-block"><code id="solutionCode" class="language-cpp"><%= solution %></code></pre>
         </section>
-      <% } else { %>
+      <% } else if (!officialPageMissing && accessStatus !== 'http_403') { %>
         <section class="card panel empty-panel">
           <p class="muted"><%= t('problem_no_solution') %></p>
         </section>

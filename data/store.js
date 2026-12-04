@@ -118,7 +118,10 @@ function getSolution(id) {
 
 function hasSolution(id) {
   try {
-    return fs.existsSync(getSolutionPath(id));
+    const file = getSolutionPath(id);
+    if (!fs.existsSync(file)) return false;
+    const source = fs.readFileSync(file, 'utf8');
+    return /\b(?:#include\s*[<"]|using\s+namespace\s+std|std::|int\s+main\s*\(|(?:bool|char|short|int|long|float|double|void|auto|signed|unsigned|const|static|inline|class|struct|template|vector|pair|string|map|set|queue|stack)\s+[A-Za-z_][A-Za-z0-9_:<>*&\s]*\([^;{}]*\)\s*\{)/.test(source);
   } catch (err) {
     return false;
   }

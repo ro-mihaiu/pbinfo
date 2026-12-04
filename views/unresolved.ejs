@@ -18,94 +18,33 @@
       <strong><%= total %></strong>
       <span>De verificat</span>
     </div>
-    <% categoryTotals.forEach(function(category) { %>
+    <% categories.forEach(function(category) { %>
       <div class="unresolved-summary-card">
-        <strong><%= category.count %></strong>
+        <strong><%= category.problems.length %></strong>
         <span><%= category.label %></span>
       </div>
     <% }) %>
   </section>
 
-  <p class="unresolved-queue-note">Lista principală conține doar problemele care nu au fost verificate încă. Problemele deja analizate apar mai jos, în listele de urmărire.</p>
+  <p class="unresolved-queue-note">Sunt afișate doar problemele care nu au fost verificate încă.</p>
 
-  <% if (gradeGroups.length === 0) { %>
-    <div class="unresolved-empty card panel">
-      <% if (query) { %>
-        <h2>Nicio problemă nu a fost găsită</h2>
-        <p>Nu există probleme incomplete pentru „<%= query %>”. Încearcă alt ID sau titlu.</p>
+  <% categories.forEach(function(category) { %>
+    <section class="unresolved-category card panel">
+      <header class="unresolved-category-head">
+        <h2><%= category.label %></h2>
+        <span><%= category.problems.length %></span>
+      </header>
+      <% if (category.problems.length === 0) { %>
+        <p class="unresolved-none"><%= query ? 'Nicio problemă găsită în această categorie.' : 'Nicio problemă în această categorie.' %></p>
       <% } else { %>
-        <h2>Lista de verificare este goală</h2>
-        <p>Problemele deja verificate pot avea în continuare nevoie de o soluție sau de un nou acces la PBInfo.</p>
+        <div class="unresolved-ids">
+          <% category.problems.forEach(function(problem) { %>
+            <a href="/p/<%= problem.id %>" title="<%= problem.titles.ro %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %></a>
+          <% }) %>
+        </div>
       <% } %>
-    </div>
-  <% } else { %>
-    <% gradeGroups.forEach(function(gradeGroup) { %>
-      <section class="unresolved-grade">
-        <header class="unresolved-grade-head">
-          <div>
-            <span class="unresolved-kicker">Clasă</span>
-            <h2><%= gradeGroup.label %></h2>
-          </div>
-          <span class="unresolved-count"><%= gradeGroup.count %> ID-uri</span>
-        </header>
-
-        <% gradeGroup.difficulties.forEach(function(difficultyGroup) { %>
-          <section class="unresolved-difficulty-group">
-            <header class="unresolved-difficulty-head">
-              <h3>Dificultate: <%= difficultyGroup.label %></h3>
-              <span><%= difficultyGroup.count %></span>
-            </header>
-            <% difficultyGroup.categories.forEach(function(category) { %>
-              <section class="unresolved-category">
-                <header class="unresolved-category-head">
-                  <h4><%= category.label %></h4>
-                  <span><%= category.count %></span>
-                </header>
-                <% if (category.count === 0) { %>
-                  <p class="unresolved-none">Nicio problemă în această categorie.</p>
-                <% } else { %>
-                  <div class="unresolved-ids">
-                    <% category.problems.forEach(function(problem) { %>
-                      <a href="/p/<%= problem.id %>" title="<%= problem.titles.ro %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %><% if (officialStatus.get(problem.id) === 'official_missing') { %><span class="unresolved-official-status">Nu există pe PBInfo</span><% } else if (officialStatus.get(problem.id) === 'http_403') { %><span class="unresolved-official-status">PBInfo: acces 403</span><% } else if (officialStatus.get(problem.id) === 'access_error') { %><span class="unresolved-official-status">PBInfo: verificare indisponibilă</span><% } %></a>
-                    <% }) %>
-                  </div>
-                <% } %>
-              </section>
-            <% }) %>
-          </section>
-        <% }) %>
-      </section>
-    <% }) %>
-  <% } %>
-
-  <section class="unresolved-followups" aria-label="Probleme verificate">
-    <h2>Probleme verificate</h2>
-    <p>Aceste ID-uri au ieșit din lista principală și nu vor fi verificate din nou în loturile obișnuite.</p>
-    <% [
-      { key: 'solution', label: 'Enunț găsit — soluție de adăugat' },
-      { key: 'both', label: 'Date verificate — enunț și soluție de completat' },
-      { key: 'statement', label: 'Soluție existentă — enunț de completat' },
-      { key: 'retry403', label: 'Acces 403 — de reîncercat separat' },
-      { key: 'retryOther', label: 'Alte erori de acces — de reîncercat separat' },
-      { key: 'missing', label: '404 — problemă inexistentă pe PBInfo' }
-    ].forEach(function(group) { %>
-      <section class="unresolved-followup-group card panel">
-        <header class="unresolved-category-head">
-          <h3><%= group.label %></h3>
-          <span><%= reviewed[group.key].length %></span>
-        </header>
-        <% if (reviewed[group.key].length) { %>
-          <div class="unresolved-ids">
-            <% reviewed[group.key].forEach(function(problem) { %>
-              <a href="/p/<%= problem.id %>" aria-label="Deschide problema <%= problem.id %>: <%= problem.titles.ro %>"><span>#<%= problem.id %></span><% if (problem.titles.ro !== `Problema ${problem.id}`) { %><span class="unresolved-problem-title"><%= problem.titles.ro %></span><% } %></a>
-            <% }) %>
-          </div>
-        <% } else { %>
-          <p class="unresolved-none">Nicio problemă în această categorie.</p>
-        <% } %>
-      </section>
-    <% }) %>
-  </section>
+    </section>
+  <% }) %>
 </main>
 
 <%- include('partials/footer') %>

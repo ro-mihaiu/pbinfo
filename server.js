@@ -213,183 +213,33 @@ function hasFullProblemStatement(problem) {
     Boolean(String(details.date_intrare || '').trim() && String(details.date_iesire || '').trim());
 }
 
-// Problems missing a solution and/or statement
-function getUnresolvedProblemGroups(categoryDefinitions, reviewedIds = new Set()) {
-  const byGrade = new Map();
-
-  function getGradeKey(value) {
-    const grade = Number(value);
-    return Number.isInteger(grade) && grade > 0 ? grade : null;
-  }
+// Unchecked problems missing a statement, a solution, or both.
+app.get('/n', (req, res) => {
+  const query = String(req.query.q || '').trim().toLocaleLowerCase('ro');
+  const categories = ['both', 'solution', 'statement'].map((key) => ({
+    key,
+    label: res.locals.t(`unresolved_${key}`),
+    problems: []
+  }));
 
   for (const problem of store.getProblems()) {
-    if (reviewedIds.has(problem.id) || officialStatus.isOfficiallyMissing(problem.id)) continue;
+    if (officialStatus.isChecked(problem.id)) continue;
     const statementExists = hasFullProblemStatement(problem);
     const solutionExists = store.hasSolution(problem.id);
     if (statementExists && solutionExists) continue;
+    if (query && !String(problem.id).includes(query) &&
+      !problem.titles.ro.toLocaleLowerCase('ro').includes(query)) continue;
 
-    const gradeKey = getGradeKey(problem.grade);
-    if (!byGrade.has(gradeKey)) {
-      byGrade.set(gradeKey, {
-        grade: gradeKey,
-        label: gradeKey === null ? 'Clasă nespecificată' : grades.getGradeLabel(gradeKey),
-        difficulties: new Map()
-      });
-    }
-
-    const gradeGroup = byGrade.get(gradeKey);
-    const difficultyValue = Number(problem.difficulty);
-    const difficulty = Number.isInteger(difficultyValue) && difficultyValue >= 1 && difficultyValue <= 4
-      ? difficultyValue
-      : null;
-    if (!gradeGroup.difficulties.has(difficulty)) {
-      gradeGroup.difficulties.set(difficulty, {
-        difficulty,
-        label: difficulty === null ? 'Nespecificată' : grades.getDifficultyLabel(difficulty),
-        count: 0,
-        categories: categoryDefinitions.map((category) => ({
-          ...category,
-          count: 0,
-          problems: []
-        }))
-      });
-    }
-
-    const difficultyGroup = gradeGroup.difficulties.get(difficulty);
-    const categoryKey = !statementExists && !solutionExists
-      ? 'both'
-      : !solutionExists
-        ? 'solution'
-        : 'statement';
-    const category = difficultyGroup.categories.find((item) => item.key === categoryKey);
-    category.problems.push(problem);
-    category.count += 1;
-    difficultyGroup.count += 1;
+    const key = !statementExists && !solutionExists ? 'both' : !solutionExists ? 'solution' : 'statement';
+    categories.find((category) => category.key === key).problems.push(problem);
   }
 
-  const gradeGroups = [...byGrade.values()].sort((a, b) => {
-    if (a.grade === null) return 1;
-    if (b.grade === null) return -1;
-    return a.grade - b.grade;
-  });
-
-  for (const group of gradeGroups) {
-    group.difficulties = [...group.difficulties.values()]
-      .sort((a, b) => {
-        if (a.difficulty === null) return 1;
-        if (b.difficulty === null) return -1;
-        return a.difficulty - b.difficulty;
-      })
-      .map((difficultyGroup) => ({
-        ...difficultyGroup,
-        categories: difficultyGroup.categories.map((category) => ({
-          ...category,
-          problems: category.problems.sort((a, b) => a.id - b.id)
-        }))
-      }));
-    group.count = group.difficulties.reduce((sum, difficulty) => sum + difficulty.count, 0);
-  }
-
-  return gradeGroups;
-}
-
-function summarizeUnresolvedGroups(gradeGroups, categoryDefinitions) {
-  const total = gradeGroups.reduce((sum, group) => sum + group.count, 0);
-  const categoryTotals = categoryDefinitions.map((definition) => ({
-    ...definition,
-    count: gradeGroups.reduce((gradeSum, group) => gradeSum + group.difficulties.reduce(
-      (difficultySum, difficulty) => difficultySum + difficulty.categories.find((item) => item.key === definition.key).count,
-      0
-    ), 0)
-  }));
-  return { gradeGroups, total, categoryTotals };
-}
-
-function getReviewedProblemStatuses() {
-  const statuses = new Map();
-  const directory = path.join(__dirname, 'data/recovery-batches');
-  try {
-    for (const file of fs.readdirSync(directory).filter((name) => name.endsWith('.tsv')).sort()) {
-      const lines = fs.readFileSync(path.join(directory, file), 'utf8').split(/\r?\n/).slice(1);
-      for (const line of lines) {
-        const columns = line.split('\t');
-        const id = Number(columns[0]);
-        const status = columns[4];
-        if (!Number.isInteger(id) || !['verified', 'official_missing', 'http_403', 'access_error'].includes(status)) continue;
-        if (!statuses.has(id) || status === 'verified') statuses.set(id, status);
-      }
-    }
-  } catch (error) {
-    console.error('Failed to read recovery batches:', error.message);
-  }
-  return statuses;
-}
-
-app.get('/n', (req, res) => {
-  const query = String(req.query.q || '').trim();
-  const categoryDefinitions = ['both', 'solution', 'statement'].map((key) => ({
-    key,
-    label: res.locals.t(`unresolved_${key}`)
-  }));
-  const reviewedStatus = getReviewedProblemStatuses();
-  const gradeGroups = getUnresolvedProblemGroups(categoryDefinitions, new Set(reviewedStatus.keys()));
-  const reviewed = { solution: [], both: [], statement: [], retry403: [], retryOther: [], missing: [] };
-  for (const problem of store.getProblems()) {
-    const status = reviewedStatus.get(problem.id);
-    if (!status) continue;
-    if (status === 'official_missing') {
-      reviewed.missing.push(problem);
-    } else if (status === 'http_403') {
-      reviewed.retry403.push(problem);
-    } else if (status === 'access_error') {
-      reviewed.retryOther.push(problem);
-    } else {
-      const statementExists = hasFullProblemStatement(problem);
-      const solutionExists = store.hasSolution(problem.id);
-      if (!statementExists && !solutionExists) reviewed.both.push(problem);
-      else if (!solutionExists) reviewed.solution.push(problem);
-      else if (!statementExists) reviewed.statement.push(problem);
-    }
-  }
-  if (query) {
-    const matches = (problem) => String(problem.id).includes(query) || problem.titles.ro.toLocaleLowerCase('ro').includes(query.toLocaleLowerCase('ro'));
-    for (const key of Object.keys(reviewed)) reviewed[key] = reviewed[key].filter(matches);
-  }
-
-  if (query) {
-    const matchesQuery = (problem) => String(problem.id).includes(query) || problem.titles.ro.toLocaleLowerCase('ro').includes(query.toLocaleLowerCase('ro'));
-    for (const gradeGroup of gradeGroups) {
-      for (const difficultyGroup of gradeGroup.difficulties) {
-        for (const category of difficultyGroup.categories) {
-          category.problems = category.problems.filter(matchesQuery);
-          category.count = category.problems.length;
-        }
-        difficultyGroup.count = difficultyGroup.categories.reduce((sum, category) => sum + category.count, 0);
-      }
-      gradeGroup.difficulties = gradeGroup.difficulties.filter((difficulty) => difficulty.count > 0);
-      gradeGroup.count = gradeGroup.difficulties.reduce((sum, difficulty) => sum + difficulty.count, 0);
-    }
-    for (let index = gradeGroups.length - 1; index >= 0; index--) {
-      if (gradeGroups[index].count === 0) gradeGroups.splice(index, 1);
-    }
-  }
-
-  const groups = summarizeUnresolvedGroups(gradeGroups, categoryDefinitions);
-  let officialStatus = new Map();
-  try {
-    officialStatus = new Map(fs.readFileSync(path.join(__dirname, 'data/problem-import-errors.jsonl'), 'utf8')
-      .split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line))
-      .map((entry) => [Number(entry.id), entry.status]));
-  } catch (error) {
-    console.error('Failed to read problem import statuses:', error.message);
-  }
-
+  for (const category of categories) category.problems.sort((a, b) => a.id - b.id);
   res.render('unresolved', {
     title: res.locals.t('unresolved_title'),
-    query,
-    officialStatus,
-    reviewed,
-    ...groups
+    query: String(req.query.q || '').trim(),
+    categories,
+    total: categories.reduce((sum, category) => sum + category.problems.length, 0)
   });
 });
 
@@ -736,9 +586,10 @@ async function renderProblemById(req, res) {
   const statementSummary = !hasFullStatement ? String(problem.details?.enunt || '').trim() : '';
   const examples = (problem.details?.exemple || []).filter(example =>
     String(example.date_intrare || example.date_iesire || example.explicatie || '').trim());
+  const accessStatus = officialStatus.getAccessStatus(id);
   const recordedStatus = officialStatus.getOfficialStatus(id);
-  const officialPageMissing = recordedStatus === 'missing' ||
-    (recordedStatus === null && (!statement.length || !solution) && await pbinfo.isOfficialPageMissing(id));
+  const officialPageMissing = accessStatus === 'official_missing' ||
+    (accessStatus === null && recordedStatus === null && (!statement.length || !solution) && await pbinfo.isOfficialPageMissing(id));
 
   res.render('problem', {
     title: `#${problem.id} · ${problem.titles?.ro || String(id)}`,
@@ -748,6 +599,7 @@ async function renderProblemById(req, res) {
     statement,
     statementSummary,
     officialPageMissing,
+    accessStatus,
     officialProblemUrl: pbinfo.problemUrl(id),
     prev,
     next,

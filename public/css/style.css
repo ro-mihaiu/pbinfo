@@ -1109,9 +1109,12 @@ body::before { display: none; }
 .unresolved-category { margin: 0 -20px; padding: 14px 20px 16px; }
 .unresolved-category-head h3, .unresolved-category-head h4 { font-size: 13px; font-weight: 600; }
 .unresolved-category + .unresolved-category { border-top: 1px solid rgba(48, 54, 61, 0.6); }
+.unresolved-page > .unresolved-category { margin: 16px 0; padding: 22px 24px; border: 1px solid var(--border); border-radius: 12px; }
+.unresolved-page > .unresolved-category .unresolved-category-head h2 { font-size: 17px; font-weight: 650; }
 @media (max-width: 700px) {
   .unresolved-difficulty-group { padding-left: 14px; padding-right: 14px; }
   .unresolved-category { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
+  .unresolved-page > .unresolved-category { margin: 12px 0; padding: 18px 16px; }
 }
 
 
