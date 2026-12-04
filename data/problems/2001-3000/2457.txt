@@ -1,0 +1,24 @@
+Cerința
+
+Un număr poate fi reprezentat ca sumă de termeni i!×f(i). Reprezentarea sa în bază factorială este cea unică în care 0 ≤ f(i) ≤ i pentru indicii de sub ultimul și 0 < f(m) ≤ m. Pentru V=1 transformați numărul X în această reprezentare. Pentru V=2 primiți o reprezentare factorială necanonică a lui Y și transformați-o în forma canonică.
+
+Date de intrare
+
+Fișierul bazaf.in conține V. Pentru V=1 urmează X. Pentru V=2 urmează m și cei m coeficienți f(1)..f(m) ai unei descompuneri, cu ultimul nenul.
+
+Date de ieșire
+
+Fișierul bazaf.out conține m și coeficienții formei canonice, separați prin spații.
+
+Restricții și precizări
+
+2 ≤ X ≤ 10^15; 1 < m ≤ 100000; 0 ≤ f(i) ≤ 10^9.
+
+Exemplu
+
+Intrare
+2
+2 10 5
+
+Ieșire
+3 0 1 3

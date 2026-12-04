@@ -1,0 +1,25 @@
+Cerința
+
+Șirul w conține toate numerele unui șir inițial v și toți cei mai mari divizori comuni care se pot obține din cel puțin două elemente ale lui v. Primind valorile distincte ale lui w, reconstruiți un posibil v cu un număr minim de elemente.
+
+Date de intrare
+
+Fișierul comun.in conține N, apoi cele N valori distincte ale lui w, în ordine strict crescătoare.
+
+Date de ieșire
+
+Fișierul comun.out conține K, numărul minim de elemente ale lui v, apoi cele K valori distincte în ordine crescătoare.
+
+Restricții și precizări
+
+Valorile din intrare sunt naturale pozitive și nu depășesc 100000. Există cel puțin o soluție; dacă sunt mai multe soluții minime, oricare este acceptată.
+
+Exemplu
+
+Intrare
+5
+1 2 4 6 7
+
+Ieșire
+3
+4 6 7

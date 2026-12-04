@@ -1,0 +1,23 @@
+#2585 getbymask
+Sursa specificației: https://www.pbinfo.ro/probleme/2585
+
+Cerința
+
+Interpretați ultimii k biți ai întregului n ca pe un număr natural și afișați valoarea lor.
+
+Date de intrare
+
+Se citesc n și k de la tastatură.
+
+Date de ieșire
+
+Se afișează valoarea ultimilor k biți.
+
+Restricții și precizări
+
+- n este întreg cu semn pe 32 de biți; 1 ≤ k ≤ 30.
+
+Exemplu
+
+Intrare: 14 3
+Ieșire: 6

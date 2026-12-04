@@ -1,0 +1,23 @@
+#2295 Baza
+Sursa specificației: https://www.pbinfo.ro/probleme/2295
+
+Cerința
+
+Interpretați un cuvânt cu litere mici ca număr în baza 26, folosind a=0, b=1, ..., z=25. Afișați valoarea sa în baza 10.
+
+Date de intrare
+
+baza.in conține cuvântul pe prima linie.
+
+Date de ieșire
+
+baza.out conține valoarea zecimală exactă.
+
+Restricții și precizări
+
+- Cuvântul are cel mult 50 de litere.
+
+Exemplu
+
+baza.in: abz
+baza.out: 51

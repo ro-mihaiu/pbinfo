@@ -1,0 +1,29 @@
+Cerința
+
+Într-un teren dreptunghiular N×M se află P copaci cu coordonate întregi. Alegeți o piscină dreptunghiulară, cu laturile paralele cu ale terenului, care atinge cel puțin un colț al acestuia. Niciun copac nu poate fi în interiorul piscinei, dar poate fi pe margine. Determinați aria maximă posibilă.
+
+Date de intrare
+
+Fișierul piscina.in conține N M, apoi P și câte o pereche Xi Yi pentru fiecare copac.
+
+Date de ieșire
+
+Fișierul piscina.out conține aria maximă.
+
+Restricții și precizări
+
+1 ≤ N, M ≤ 500000; 3 ≤ P ≤ 100000.
+0 < Xi < N și 0 < Yi < M. Coordonatele X ale copacilor sunt distincte între ele, la fel și coordonatele Y.
+
+Exemplu
+
+Intrare
+5 7
+4
+1 2
+2 1
+3 5
+4 6
+
+Ieșire
+15

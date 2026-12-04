@@ -1,0 +1,32 @@
+Cerința
+
+Sunt N pătrate numerotate, fiecare cu un nivel pozitiv și cu o listă de pătrate spre care se poate sări. Efortul unui salt între nivelurile X și Y este partea întreagă a raportului dintre nivelul mai mare și cel mai mic. Din S trebuie să se ajungă în F cu efort total minim. Pentru p=1 determinați efortul, iar pentru p=2 afișați un traseu cu efort minim.
+
+Date de intrare
+
+Fișierul joc.in conține p pe prima linie, apoi N S F. Urmează N niveluri. Pentru fiecare pătrat i, o linie începe cu numărul de salturi permise din i, urmat de destinațiile acelor salturi.
+
+Date de ieșire
+
+În joc.out, pentru p=1 scrieți efortul minim. Pentru p=2 scrieți pe prima linie numărul M de pătrate ale traseului, apoi cele M numere ale pătratelor vizitate, în ordine.
+
+Restricții și precizări
+
+1 ≤ S, F ≤ N ≤ 50000; S și F sunt diferite.
+Numărul total de salturi posibile nu depășește 500000, iar nivelurile nu depășesc 50000.
+Există întotdeauna un traseu de la S la F.
+
+Exemplu
+
+Intrare
+1
+5 1 4
+20 10 34 45 5
+2 2 3
+2 4 5
+0
+2 1 3
+2 4 1
+
+Ieșire
+6

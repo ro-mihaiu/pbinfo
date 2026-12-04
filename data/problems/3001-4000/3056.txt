@@ -1,0 +1,28 @@
+Cerința
+
+Într-un labirint N×M, WALL-E pornește din W și trebuie să ajungă în E. Poate merge într-o secundă într-o celulă vecină accesibilă; # este zid, . este liberă, iar după intrarea într-o ușă + trebuie să aștepte T secunde înainte de a continua. Intrarea într-un portal P îl mută instantaneu într-un alt portal ales imprevizibil, de unde trebuie să plece spre o celulă vecină. Determinați timpul minim în care poate garanta ieșirea, indiferent de alegerea portalurilor; afișați -1 dacă nu există o garanție.
+
+Date de intrare
+
+Fișierul walle.in conține N M T și apoi N linii de câte M caractere ale labirintului.
+
+Date de ieșire
+
+Fișierul walle.out conține timpul minim garantat sau -1.
+
+Restricții și precizări
+
+1 ≤ N, M ≤ 500; 0 ≤ T ≤ 1000. Există câte o singură celulă W și E și cel puțin două portaluri. Fiecare portal are cel puțin un vecin accesibil. Ieșirea din labirint se face numai prin E.
+
+Exemplu
+
+Intrare
+5 12 3
+.....#P..E..
+..P..###....
+.....+...P..
+..W...##....
+............
+
+Ieșire
+5

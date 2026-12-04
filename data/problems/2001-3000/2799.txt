@@ -1,0 +1,23 @@
+#2799 AddOne
+Sursa specificației: https://www.pbinfo.ro/probleme/2799
+
+Cerința
+
+Calculați n+1 folosind operații pe biți.
+
+Date de intrare
+
+Se citește n de la tastatură.
+
+Date de ieșire
+
+Se afișează n+1.
+
+Restricții și precizări
+
+- n și rezultatul se reprezintă ca întregi cu semn pe 32 de biți.
+
+Exemplu
+
+Intrare: 5
+Ieșire: 6

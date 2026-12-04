@@ -1,0 +1,23 @@
+#2321 HappyNY2018
+Sursa specificației: https://www.pbinfo.ro/probleme/2321
+
+Cerința
+
+Pentru fiecare dintre n valori, afișați m numere naturale cu acea sumă. Dintre toate variantele, cel mai mic termen trebuie să fie cât mai mare, apoi diferența dintre cel mai mare și cel mai mic trebuie să fie cât mai mică. Afișați termenii crescător.
+
+Date de intrare
+
+Se citesc n și m, apoi n valori naturale.
+
+Date de ieșire
+
+Pentru fiecare valoare se afișează pe o linie cei m termeni ai descompunerii.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 2017; 2 ≤ m ≤ 2018; fiecare valoare este sub 1.000.000.
+
+Exemplu
+
+Intrare: 1 2 / 5
+Ieșire: 2 3

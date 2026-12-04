@@ -1,0 +1,23 @@
+#3146 Sort4
+Sursa specificației: https://www.pbinfo.ro/probleme/3146
+
+Cerința
+
+Sortați numerele după următoarele criterii, în ordine: mai multe cifre distincte mai întâi, apoi sumă mai mică a cifrelor, apoi produs mai mic al cifrelor, apoi valoare numerică mai mică.
+
+Date de intrare
+
+sort4.in conține n și apoi n numere naturale.
+
+Date de ieșire
+
+sort4.out conține numerele sortate, separate prin spații.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 1.000.000; fiecare număr este sub 2.000.000.000.
+
+Exemplu
+
+sort4.in: 5 / 111 19 223 51 37
+sort4.out: 51 223 19 37 111

@@ -1,0 +1,32 @@
+Cerința
+
+O matrice (n+2)×(n+2) conține numerele 1..n² și zerouri pe restul pozițiilor. Configurația țintă are zerouri pe contur și numerele 1..n² în interior, în ordine crescătoare pe linii. Transformați configurația dată în cea țintă folosind rotiri circulare la dreapta ale unei linii sau în jos ale unei coloane. Fiecare rotire mută elementele cu 1..n+1 poziții.
+
+Date de intrare
+
+Fișierul shift1.in conține n, apoi cele n+2 linii ale matricei inițiale, fiecare cu n+2 numere.
+
+Date de ieșire
+
+Fișierul shift1.out conține numărul k de rotiri, apoi câte o rotire pe linie: L sau C, indicele liniei ori coloanei și numărul de poziții.
+
+Restricții și precizări
+
+1 ≤ n ≤ 500. Numărul de mutări trebuie să fie sub 1234567. Indicii liniilor și coloanelor încep de la 0.
+
+Exemplu
+
+Intrare
+3
+0 0 0 4 0
+0 0 2 9 0
+0 1 5 6 0
+0 0 8 0 0
+0 7 0 3 0
+
+Ieșire
+4
+C 1 4
+L 2 2
+C 3 2
+L 2 3

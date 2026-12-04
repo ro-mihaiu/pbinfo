@@ -1,0 +1,32 @@
+Cerința
+
+Fiecare dintre N camere are o literă mică. Camera i are o listă ordonată de camere dependente, toate cu indice mai mare decât i. Șirul camerei începe cu litera sa; pentru fiecare dependentă, adaugă întregul șir al acelei camere și apoi încă o dată propria literă. Pentru fiecare întrebare (q,k), aflați caracterul de pe poziția k în șirul camerei q, fără a presupune că șirul poate fi construit integral.
+
+Date de intrare
+
+Fișierul birocratie.in conține N M. Pentru fiecare cameră i urmează o linie cu litera s(i), numărul L(i) de dependențe și indicii lor în ordinea cerută. Urmează M linii q k.
+
+Date de ieșire
+
+Fișierul birocratie.out conține câte un caracter pe linie, pentru fiecare întrebare.
+
+Restricții și precizări
+
+N, M ≤ 1000; L(i) ≤ 5000; k ≤ 10^9. Toți indicii dependenți sunt mai mari decât i. Fiecare k este valid, iar lungimea șirului oricărei camere este cel mult 10^9. Indicii de caractere încep de la 1.
+
+Exemplu
+
+Intrare
+2 4
+b 1 2
+a 0
+1 1
+1 2
+1 3
+2 1
+
+Ieșire
+b
+a
+b
+a

@@ -1,0 +1,23 @@
+#1645 Fibocel
+Sursa specificației: https://www.pbinfo.ro/probleme/1645
+
+Cerința
+
+Un număr este fibocel dacă numărul biților săi egali cu 1 este un număr Fibonacci din șirul 1, 1, 2, 3, 5, ... . Pentru fiecare interval închis [A, B], numărați numerele fibocel din el.
+
+Date de intrare
+
+fibocel.in conține Q, apoi Q perechi A B.
+
+Date de ieșire
+
+fibocel.out conține câte un rezultat pe linie.
+
+Restricții și precizări
+
+- 1 ≤ Q ≤ 50.000; 1 ≤ A ≤ B ≤ 10^15.
+
+Exemplu
+
+fibocel.in: 1 / 15 16
+fibocel.out: 1

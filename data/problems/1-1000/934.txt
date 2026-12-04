@@ -1,0 +1,23 @@
+Cerința
+
+Calculați distanța minimă dintre un punct din plan și un segment dat prin cele două capete ale sale.
+
+Date de intrare
+
+Fișierul distantapunctsegment.in conține șase coordonate întregi: X1 Y1 pentru punct, apoi X2 Y2 și X3 Y3 pentru capetele segmentului.
+
+Date de ieșire
+
+În distantapunctsegment.out afișați distanța cu exact două zecimale, fără rotunjire.
+
+Restricții și precizări
+
+Fiecare coordonată este între -1001 și 1001. Capetele segmentului sunt distincte.
+
+Exemplu
+
+Intrare
+0 1 0 0 1 0
+
+Ieșire
+1.00

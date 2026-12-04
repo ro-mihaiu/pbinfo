@@ -1,0 +1,24 @@
+Cerința
+
+Dintr-o mulțime de n numere naturale distincte, numărați submulțimile nevide a căror sumă este pară. Afișați rezultatul modulo 666013.
+
+Date de intrare
+
+Fișierul memory005.in conține n, apoi cele n elemente distincte ale mulțimii.
+
+Date de ieșire
+
+Fișierul memory005.out conține numărul de submulțimi cerut, modulo 666013.
+
+Restricții și precizări
+
+1 ≤ n ≤ 1000000. Valorile sunt naturale distincte și mai mici decât 2000000000.
+
+Exemplu
+
+Intrare
+4
+1 3 8 2
+
+Ieșire
+7

@@ -1,0 +1,30 @@
+Cerința
+
+Construiți imaginar un șir infinit de cifre prin concatenarea numerelor naturale pozitive, fiecare număr x fiind scris de x ori: 1, 22, 333, 4444, ... . Pentru fiecare dintre T întrebări, aflați cifra de pe poziția k a șirului rezultat.
+
+Date de intrare
+
+Fișierul superstring.in conține T, apoi câte un indice k pe fiecare dintre următoarele T linii.
+
+Date de ieșire
+
+Fișierul superstring.out conține câte o cifră pe linie, în ordinea întrebărilor.
+
+Restricții și precizări
+
+1 ≤ T ≤ 31000; 1 ≤ k ≤ 10^15. Prima cifră are poziția 1.
+
+Exemplu
+
+Intrare
+4
+1
+3
+46
+47
+
+Ieșire
+1
+2
+1
+0

@@ -12,6 +12,10 @@ const ISSUES_FILE = path.join(DATA_DIR, 'issues.jsonl');
 const SOLUTIONS_DIR = path.join(DATA_DIR, 'solutions');
 const EXERCISES_DIR = path.join(DATA_DIR, 'exercises');
 const HOMEWORK_DIR = path.join(DATA_DIR, 'homework');
+const MAX_PROBLEM_ID = 5065;
+const unresolvedCatalog = new Map(
+  require('./unresolved-catalog.json').map(({ id, title }) => [id, { title }])
+);
 // --- Problems ---
 
 function getProblems() {
@@ -33,8 +37,17 @@ function getProblems() {
       } catch (err) { return null; }
     }).filter((problem) => problem && Number.isInteger(problem.id));
     const byId = new Map(problems.map((problem) => [problem.id, problem]));
-    for (let id = 1; id <= 5040; id += 1) {
-      if (!byId.has(id)) byId.set(id, { id, titles: { ro: `Problema ${id}`, en: '' }, difficulty: null, grade: null, tags: [], notes: {}, details: { enunt: '', cerinta: '', date_intrare: '', date_iesire: '', restrictii: '', exemple: [] } });
+    for (let id = 1; id <= MAX_PROBLEM_ID; id += 1) {
+      if (!byId.has(id)) {
+        const catalogEntry = unresolvedCatalog.get(id);
+        byId.set(id, {
+          id,
+          titles: { ro: catalogEntry?.title || `Problema ${id}`, en: '' },
+          sourceUrl: catalogEntry ? `https://www.pbinfo.ro/probleme/${id}` : null,
+          difficulty: null, grade: null, tags: [], notes: {},
+          details: { enunt: '', cerinta: '', date_intrare: '', date_iesire: '', restrictii: '', exemple: [] }
+        });
+      }
     }
     return [...byId.values()].sort((a, b) => a.id - b.id);
   } catch (err) {
@@ -55,7 +68,7 @@ function getProblemMeta() {
 
 function getProblemById(id) {
   const idNum = parseInt(id, 10);
-  if (!Number.isSafeInteger(idNum) || idNum < 1) return null;
+  if (!Number.isSafeInteger(idNum) || idNum < 1 || idNum > MAX_PROBLEM_ID) return null;
   return getProblems().find((p) => p.id === idNum) || null;
 }
 

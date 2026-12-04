@@ -17,10 +17,6 @@
       const saved = localStorage.getItem('pbinfo-theme');
       if (saved === 'dark' || saved === 'light') return saved;
     } catch (e) { /* ignore */ }
-    // Follow system preference
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-      return 'light';
-    }
     return 'dark';
   }
 
@@ -43,13 +39,19 @@
     if (!dropdownMenu || !dropdownOverlay) return;
     dropdownMenu.classList.toggle('open', open);
     dropdownOverlay.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
     dropdownMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
     if (menuBtn) menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && dropdownClose) dropdownClose.focus();
+    if (!open && menuBtn && dropdownMenu.contains(document.activeElement)) menuBtn.focus();
   }
 
   if (menuBtn) menuBtn.addEventListener('click', function () { openMenu(!dropdownMenu.classList.contains('open')); });
   if (dropdownClose) dropdownClose.addEventListener('click', function () { openMenu(false); });
   if (dropdownOverlay) dropdownOverlay.addEventListener('click', function () { openMenu(false); });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 900 && dropdownMenu && dropdownMenu.classList.contains('open')) openMenu(false);
+  });
 
   // Close on Escape
   document.addEventListener('keydown', function (e) {

@@ -1,0 +1,25 @@
+Cerința
+
+Pe o bară sunt n frunze în poziții strict crescătoare x(i). Viermele începe pe frunza k, se deplasează cu un milimetru pe secundă și consumă s(i) secunde pentru a mânca frunza i. Când ajunge la o frunză, trebuie să o mănânce complet înainte de a pleca; poate apoi merge spre stânga sau dreapta. Determinați numărul maxim de frunze mâncate integral în cel mult t secunde.
+
+Date de intrare
+
+Fișierul mts.in conține n k t, apoi n durate s(i) și n poziții x(i).
+
+Date de ieșire
+
+Fișierul mts.out conține numărul maxim de frunze.
+
+Restricții și precizări
+
+1 ≤ k ≤ n ≤ 200000; 1 ≤ s(i) ≤ 1000; 1 ≤ x(1) < ... < x(n) ≤ 1000000; 1 ≤ t ≤ 2000000.
+
+Exemplu
+
+Intrare
+3 2 9
+4 2 5
+1 5 6
+
+Ieșire
+2

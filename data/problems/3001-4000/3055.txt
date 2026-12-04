@@ -1,0 +1,24 @@
+Cerința
+
+Pentru fiecare dintre N valori pozitive v(k), calculați suma cmmdc(v(k), v(j)) peste toate pozițiile j diferite de k. Afișați aceste N sume în ordinea valorilor inițiale.
+
+Date de intrare
+
+Fișierul pericol.in conține N, apoi N valori pozitive.
+
+Date de ieșire
+
+Fișierul pericol.out conține cele N sume, separate prin spații.
+
+Restricții și precizări
+
+1 ≤ N ≤ 200000; 1 ≤ v(k) ≤ 10000000. Valorile se pot repeta.
+
+Exemplu
+
+Intrare
+6
+2 3 4 5 6 4
+
+Ieșire
+8 7 10 5 10 10

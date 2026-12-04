@@ -1,0 +1,24 @@
+Cerința
+
+Sunt N persoane cu etichete distincte în șir și o scară cu N trepte goale. Repetat, persoana de la capătul drept al șirului urcă pe prima treaptă liberă; persoanele de pe treptele inferioare coboară și se adaugă la capătul drept al șirului, începând cu cea de pe prima treaptă. Continuați până când toate treptele sunt ocupate și afișați etichetele de pe scară în ordinea treptelor.
+
+Date de intrare
+
+Fișierul scara.in conține N, apoi N etichete în ordinea inițială a șirului, de la stânga la dreapta.
+
+Date de ieșire
+
+Fișierul scara.out conține etichetele de pe scară la final, separate prin spații.
+
+Restricții și precizări
+
+1 ≤ N ≤ 2000.
+
+Exemplu
+
+Intrare
+4
+4 2 1 3
+
+Ieșire
+3 2 1 4

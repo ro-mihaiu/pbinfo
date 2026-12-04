@@ -684,3 +684,33 @@
 {"id":4673,"title":"Muguri","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Vectori caracteristici / de frecventa"]}
 {"id":4692,"title":"SCCI","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":2,"clasa":9,"tags":["Tablouri unidimensionale (vectori)","Sortarea vectorilor"]}
 {"id":5015,"title":"Cifru2","enunt":"","cerinta":"","date_intrare":"","date_iesire":"","restrictii":"","exemple":[],"dificultate":4,"clasa":9,"tags":["Tablouri bidimensionale (matrice)","Probleme diverse"]}
+{"id":630,"title":"Joc","dificultate":null,"clasa":null,"tags":[]}
+{"id":934,"title":"DistantaPunctSegment","dificultate":null,"clasa":null,"tags":[]}
+{"id":1042,"title":"Subsecvente","dificultate":null,"clasa":null,"tags":[]}
+{"id":1699,"title":"Robotel","dificultate":null,"clasa":null,"tags":[]}
+{"id":1834,"title":"Memory005","dificultate":null,"clasa":null,"tags":[]}
+{"id":2042,"title":"episodul1","dificultate":null,"clasa":null,"tags":[]}
+{"id":2067,"title":"curiosity2","dificultate":null,"clasa":null,"tags":[]}
+{"id":2092,"title":"Actualizare Element, Produs Interval, Matrice","dificultate":null,"clasa":null,"tags":[]}
+{"id":2093,"title":"Actualizare Element, Stergere Minim","dificultate":null,"clasa":null,"tags":[]}
+{"id":2125,"title":"Piscina","dificultate":null,"clasa":null,"tags":[]}
+{"id":2381,"title":"petrecere","dificultate":null,"clasa":null,"tags":[]}
+{"id":2383,"title":"plaja1","dificultate":null,"clasa":null,"tags":[]}
+{"id":2457,"title":"bazaf","dificultate":null,"clasa":null,"tags":[]}
+{"id":3044,"title":"comun1","dificultate":null,"clasa":null,"tags":[]}
+{"id":3049,"title":"scara2","dificultate":null,"clasa":null,"tags":[]}
+{"id":3052,"title":"nozero","dificultate":null,"clasa":null,"tags":[]}
+{"id":3055,"title":"pericol","dificultate":null,"clasa":null,"tags":[]}
+{"id":3056,"title":"walle","dificultate":null,"clasa":null,"tags":[]}
+{"id":3225,"title":"simple","dificultate":null,"clasa":null,"tags":[]}
+{"id":3290,"title":"matd3","dificultate":null,"clasa":null,"tags":[]}
+{"id":150,"title":"shift1","dificultate":null,"clasa":null,"tags":[]}
+{"id":152,"title":"sir","dificultate":null,"clasa":null,"tags":[]}
+{"id":611,"title":"superstring","dificultate":null,"clasa":null,"tags":[]}
+{"id":612,"title":"Birocratie","dificultate":null,"clasa":null,"tags":[]}
+{"id":614,"title":"carti","dificultate":null,"clasa":null,"tags":[]}
+{"id":625,"title":"vraji","dificultate":null,"clasa":null,"tags":[]}
+{"id":631,"title":"Passwd","dificultate":null,"clasa":null,"tags":[]}
+{"id":678,"title":"mts","dificultate":null,"clasa":null,"tags":[]}
+{"id":679,"title":"calatorie","dificultate":null,"clasa":null,"tags":[]}
+{"id":682,"title":"partitie","dificultate":null,"clasa":null,"tags":[]}

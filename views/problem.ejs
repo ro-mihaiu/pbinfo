@@ -2,6 +2,7 @@
 <%- include('partials/nav') %>
 
 <main class="page">
+  <span class="section-index" aria-hidden="true">02 / PROBLEMA</span>
   <nav class="breadcrumb">
     <a href="/p"><%= t('nav_problems') %></a>
     <span>/</span>
@@ -58,17 +59,53 @@
           <a class="btn btn-primary btn-sm" href="#issue-form"><%= t('problem_report_action') %></a>
         </section>
       <% } %>
-      <% if (statement && statement.length > 0) { %>
+      <% if ((statement && statement.length > 0) || examples.length > 0) { %>
         <section class="card panel">
           <h2 class="panel-title"><%= t('problem_statement') %></h2>
           <% statement.forEach(function(sec) { %>
             <% if (sec.heading) { %>
               <h3 class="stmt-heading"><%= sec.heading %></h3>
             <% } %>
-            <% sec.content.split('\n').forEach(function(line) { %>
-              <p class="stmt-line"><%= line %></p>
-            <% }) %>
+            <% if (/^Exempl(?:u|e)$/i.test((sec.heading || '').trim())) { %>
+              <% const exampleBlocks = []; let currentExample = null; %>
+              <% sec.content.split('\n').forEach(function(line) { %>
+                <% const match = line.trim().match(/^\*{0,2}(Intrare|Ieșire|Ieşire|Input|Output)\*{0,2}\s*:?\s*(.*)$/i); %>
+                <% if (match) { %>
+                  <% if (currentExample) exampleBlocks.push(currentExample); %>
+                  <% currentExample = { label: match[1], value: match[2] ? [match[2]] : [] }; %>
+                <% } else if (currentExample) { %>
+                  <% currentExample.value.push(line); %>
+                <% } else if (line.trim()) { %>
+                  <% exampleBlocks.push({ text: line.trim() }); %>
+                <% } %>
+              <% }) %>
+              <% if (currentExample) exampleBlocks.push(currentExample); %>
+              <% exampleBlocks.forEach(function(block) { %>
+                <% if (block.text) { %><p class="stmt-line"><%= block.text %></p><% } else if (block.value.join('').trim()) { %>
+                  <h4 class="stmt-example-label"><%= block.label %></h4>
+                  <pre class="stmt-example-value"><%= block.value.join('\n').trim() %></pre>
+                <% } %>
+              <% }) %>
+            <% } else { %>
+              <% sec.content.split('\n').forEach(function(line) { %>
+                <% if (line.trim()) { %><p class="stmt-line"><%= line %></p><% } %>
+              <% }) %>
+            <% } %>
           <% }) %>
+          <% if (examples.length > 0 && !statement.some(function(sec) { return /^Exempl(?:u|e)$/i.test((sec.heading || '').trim()); })) { %>
+            <h3 class="stmt-heading">Exemple</h3>
+            <% examples.forEach(function(example) { %>
+              <% if (example.date_intrare) { %>
+                <h4 class="stmt-example-label">Intrare</h4>
+                <pre class="stmt-example-value"><%= example.date_intrare %></pre>
+              <% } %>
+              <% if (example.date_iesire) { %>
+                <h4 class="stmt-example-label">Ieșire</h4>
+                <pre class="stmt-example-value"><%= example.date_iesire %></pre>
+              <% } %>
+              <% if (example.explicatie) { %><p class="stmt-line"><%= example.explicatie %></p><% } %>
+            <% }) %>
+          <% } %>
         </section>
       <% } else if (statementSummary && !officialPageMissing) { %>
         <section class="card panel">
@@ -79,32 +116,6 @@
       <% } else if (!officialPageMissing) { %>
         <section class="card panel empty-panel">
           <p class="muted"><%= t('problem_no_statement') %></p>
-        </section>
-      <% } %>
-
-      <% if (examples.length > 0) { %>
-        <section class="card panel">
-          <h2 class="panel-title">Exemple</h2>
-          <% examples.forEach(function(example, index) { %>
-            <div class="example-block">
-              <h3 class="stmt-heading">Exemplul <%= index + 1 %></h3>
-              <div class="example-grid">
-                <% if (example.date_intrare) { %>
-                  <div class="example-field">
-                    <div class="example-field-head"><strong>Intrare</strong><button type="button" class="icon-copy-btn copy-btn" data-copy-target="example-input-<%= problem.id %>-<%= index %>" aria-label="Copiază intrarea" title="Copiază intrarea">📋</button></div>
-                    <textarea id="example-input-<%= problem.id %>-<%= index %>" class="example-editor" rows="3"><%= example.date_intrare %></textarea>
-                  </div>
-                <% } %>
-                <% if (example.date_iesire) { %>
-                  <div class="example-field">
-                    <div class="example-field-head"><strong>Ieșire</strong><button type="button" class="icon-copy-btn copy-btn" data-copy-target="example-output-<%= problem.id %>-<%= index %>" aria-label="Copiază ieșirea" title="Copiază ieșirea">📋</button></div>
-                    <textarea id="example-output-<%= problem.id %>-<%= index %>" class="example-editor" rows="3"><%= example.date_iesire %></textarea>
-                  </div>
-                <% } %>
-              </div>
-              <% if (example.explicatie) { %><p class="stmt-line"><%= example.explicatie %></p><% } %>
-            </div>
-          <% }) %>
         </section>
       <% } %>
 

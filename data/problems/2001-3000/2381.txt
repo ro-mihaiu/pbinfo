@@ -1,0 +1,23 @@
+Cerința
+
+La o petrecere participă N băieți și N fete, fiecare grup numerotat de la 1 la N. Într-o configurație, băiatul i dansează fie cu fata i, fie cu fata j și atunci băiatul j trebuie să danseze cu fata i. Numărați configurațiile distincte posibile; fiecare este folosită timp de un minut.
+
+Date de intrare
+
+Fișierul petrecere.in conține N.
+
+Date de ieșire
+
+Fișierul petrecere.out conține numărul de minute, adică numărul configurațiilor.
+
+Restricții și precizări
+
+1 ≤ N ≤ 2000. Răspunsul poate avea până la 3000 de cifre.
+
+Exemplu
+
+Intrare
+3
+
+Ieșire
+4

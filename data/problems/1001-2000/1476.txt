@@ -1,0 +1,23 @@
+#1476 FSortare
+Sursa specificației: https://www.pbinfo.ro/probleme/1476
+
+Cerința
+
+Implementați funcția void sortareCrescator(nod *&prim), care sortează crescător o listă simplu înlănțuită. Structura nod are câmpurile int info și nod *urm.
+
+Date de intrare
+
+Lista și structura nod sunt furnizate de programul care apelează funcția.
+
+Date de ieșire
+
+Funcția modifică lista prin referința prim și nu afișează nimic.
+
+Restricții și precizări
+
+- Lista conține cel puțin trei noduri.
+- Numele și prototipul funcției trebuie păstrate.
+
+Exemplu
+
+Lista 5 3 9 4 2 12 devine 2 3 4 5 9 12.

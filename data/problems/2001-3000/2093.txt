@@ -1,0 +1,33 @@
+Cerința
+
+Mențineți un șir de numere pozitive sub două operații. Operația 1 afișează valoarea minimă și șterge prima apariție a ei; elementele din dreapta se deplasează la stânga. Operația 2 p x schimbă valoarea elementului aflat acum pe poziția p în x.
+
+Date de intrare
+
+Fișierul aesm.in conține N, cele N valori inițiale, apoi M și cele M operații, fiecare pe o linie.
+
+Date de ieșire
+
+Fișierul aesm.out conține câte o valoare ștearsă pe linie, în ordinea operațiilor de tip 1.
+
+Restricții și precizări
+
+1 ≤ N, M ≤ 100000. Valorile sunt între 1 și 2000000000.
+Pozițiile încep de la 1; fiecare actualizare indică o poziție existentă. Există cel mult N ștergeri.
+
+Exemplu
+
+Intrare
+7
+1 6 3 9 3 7 2
+5
+1
+2 4 2
+1
+2 5 8
+1
+
+Ieșire
+1
+2
+3

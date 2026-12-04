@@ -1,0 +1,26 @@
+Cerința
+
+Pe o cale navigabilă sunt N ecluze, numerotate în ordinea traversării. Pentru a trece dintr-o ecluză în următoarea, cele două trebuie să aibă același nivel al apei. O modificare poate schimba nivelul unei ecluze. Determinați numărul minim de ecluze al căror nivel trebuie modificat astfel încât toate ecluzele să poată fi traversate.
+
+Date de intrare
+
+Fișierul ecluze.in conține N pe prima linie, apoi N niveluri naturale h(1), h(2), ..., h(N).
+
+Date de ieșire
+
+Fișierul ecluze.out conține numărul minim de modificări.
+
+Restricții și precizări
+
+2 ≤ N ≤ 100000.
+1 ≤ h(i) ≤ 1000.
+Pentru o parte dintre teste, N ≤ 30.
+
+Exemplu
+
+Intrare
+9
+1 2 3 3 2 1 1 2 3
+
+Ieșire
+6

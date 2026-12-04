@@ -1,0 +1,24 @@
+#2100 ProdNr
+Sursa specificației: https://www.pbinfo.ro/probleme/2100
+
+Cerința
+
+Decodificați un șir în care fiecare număr este scris ca lungimea sa în cifre, urmată de acele cifre. Afișați câte numere au fost codificate și factorizarea primă a produsului lor.
+
+Date de intrare
+
+prodnr.in conține șirul codificat pe prima linie.
+
+Date de ieșire
+
+prodnr.out conține numărul de valori, apoi câte o pereche factor prim și exponent pe fiecare linie, în ordine crescătoare a factorilor.
+
+Restricții și precizări
+
+- Șirul are cel mult 30.000 de caractere.
+- Fiecare număr este pozitiv și are cel mult cinci cifre; produsul este mai mare decât 1.
+
+Exemplu
+
+prodnr.in: 410242253100213235
+prodnr.out: 5 / 2 12 / 5 5 / 7 1 / 13 1

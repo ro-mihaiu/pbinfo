@@ -1,0 +1,23 @@
+Cerința
+
+Considerați a K-a permutare în ordine lexicografică a numerelor 1..N. Numărați pozițiile p pentru care nici p, nici valoarea aflată pe poziția p nu conțin cifra 0.
+
+Date de intrare
+
+Fișierul nozero.in conține N K.
+
+Date de ieșire
+
+Fișierul nozero.out conține numărul pozițiilor cerute.
+
+Restricții și precizări
+
+1 ≤ N, K ≤ 1000000000. Permutările sunt ordonate lexicografic.
+
+Exemplu
+
+Intrare
+10 2
+
+Ieșire
+8

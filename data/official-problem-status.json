@@ -1,0 +1,1732 @@
+{
+  "3": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/3"
+  },
+  "4": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/4"
+  },
+  "5": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/5"
+  },
+  "6": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/6"
+  },
+  "15": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/15"
+  },
+  "22": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/22"
+  },
+  "28": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/28"
+  },
+  "31": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/31"
+  },
+  "39": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/39"
+  },
+  "83": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/83"
+  },
+  "120": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/120"
+  },
+  "128": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/128"
+  },
+  "145": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/145/bilute"
+  },
+  "148": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/148/matrice1"
+  },
+  "149": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/149/scara"
+  },
+  "150": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/150/shift1"
+  },
+  "151": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/151/drum"
+  },
+  "152": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/152/sir"
+  },
+  "154": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/154/xor"
+  },
+  "174": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/174"
+  },
+  "195": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/195"
+  },
+  "203": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/203"
+  },
+  "230": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/230"
+  },
+  "265": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/265"
+  },
+  "266": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/266"
+  },
+  "308": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/308"
+  },
+  "311": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/311"
+  },
+  "315": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/315"
+  },
+  "325": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/325"
+  },
+  "345": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/345"
+  },
+  "349": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/349"
+  },
+  "399": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/399"
+  },
+  "415": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/415"
+  },
+  "470": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/470"
+  },
+  "483": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/483"
+  },
+  "517": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/517"
+  },
+  "532": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/532"
+  },
+  "540": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/540"
+  },
+  "542": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/542"
+  },
+  "599": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/599/covoare"
+  },
+  "611": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/611/superstring"
+  },
+  "612": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/612/birocratie"
+  },
+  "613": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/613/cuburi"
+  },
+  "614": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/614/carti"
+  },
+  "615": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/615/gate"
+  },
+  "625": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/625/vraji"
+  },
+  "626": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/626/anagrame2"
+  },
+  "630": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/630/joc"
+  },
+  "631": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/631/passwd"
+  },
+  "656": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/656"
+  },
+  "657": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/657"
+  },
+  "678": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/678/mts"
+  },
+  "679": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/679/calatorie"
+  },
+  "680": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/680/ksplit"
+  },
+  "681": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/681/orase1"
+  },
+  "682": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/682/partitie"
+  },
+  "683": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/683/ssce"
+  },
+  "685": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/685/domino"
+  },
+  "686": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/686/grad"
+  },
+  "687": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/687/liste"
+  },
+  "689": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/689/risipa"
+  },
+  "690": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/690/domino1"
+  },
+  "692": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/692/robot"
+  },
+  "694": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/694/sam"
+  },
+  "695": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/695/sumall"
+  },
+  "696": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/696/mario"
+  },
+  "697": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/697/multimi3"
+  },
+  "700": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/700/labir"
+  },
+  "701": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/701/numere4"
+  },
+  "702": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/702/pascal"
+  },
+  "703": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/703/salturi"
+  },
+  "704": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/704/smsm"
+  },
+  "706": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/706/fibosir"
+  },
+  "707": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/707/sumk"
+  },
+  "708": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/708/cerc1"
+  },
+  "709": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/709/cmmstr"
+  },
+  "710": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/710/verone"
+  },
+  "711": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/711/desc"
+  },
+  "712": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/712/pirati"
+  },
+  "713": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/713/secvpal1"
+  },
+  "714": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/714/birocratie1"
+  },
+  "715": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/715/cladire4"
+  },
+  "716": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/716/cmin"
+  },
+  "717": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/717/implementare"
+  },
+  "718": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/718/sah2"
+  },
+  "719": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/719/minime"
+  },
+  "720": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/720/albine"
+  },
+  "721": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/721/cd"
+  },
+  "722": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/722/cifru"
+  },
+  "723": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/723/fibo"
+  },
+  "724": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/724/puteri35"
+  },
+  "725": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/725/rege"
+  },
+  "726": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/726/acoperire1"
+  },
+  "727": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/727/joc1"
+  },
+  "728": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/728/triburi"
+  },
+  "730": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/730/minusk"
+  },
+  "731": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/731/radioactiv"
+  },
+  "732": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/732/robot1"
+  },
+  "733": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/733/matrice2"
+  },
+  "735": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/735/piatra"
+  },
+  "736": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/736/codif"
+  },
+  "738": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/738/left"
+  },
+  "739": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/739/cuburi1"
+  },
+  "740": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/740/horse"
+  },
+  "741": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/741/mins"
+  },
+  "742": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/742/numar2"
+  },
+  "743": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/743/operatii"
+  },
+  "744": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/744/rec"
+  },
+  "745": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/745/k1"
+  },
+  "746": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/746/multiplu1"
+  },
+  "748": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/748/bile"
+  },
+  "790": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/790"
+  },
+  "818": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/818"
+  },
+  "820": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/820/factorialrec"
+  },
+  "873": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/873/vase"
+  },
+  "879": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/879/egalitati"
+  },
+  "885": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/885/imperii"
+  },
+  "934": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/934/distantapunctsegment"
+  },
+  "935": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/935/punctinpoligonsimplu"
+  },
+  "936": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/936/infasuratoareconvexa"
+  },
+  "940": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/940"
+  },
+  "952": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/952/suprasolicitare"
+  },
+  "984": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/984"
+  },
+  "1012": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1012/aranjare"
+  },
+  "1026": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1026/pseudobil"
+  },
+  "1029": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1029/triunghi2"
+  },
+  "1035": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1035/blis"
+  },
+  "1036": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1036/parc1"
+  },
+  "1038": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1038/zona2"
+  },
+  "1041": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1041/biperm"
+  },
+  "1042": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1042/subsecvente"
+  },
+  "1049": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1049/arrows"
+  },
+  "1058": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1058/puncte1"
+  },
+  "1064": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1064/cri"
+  },
+  "1076": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1076/grupe"
+  },
+  "1077": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1077/litere"
+  },
+  "1079": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1079/comp"
+  },
+  "1093": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1093/text"
+  },
+  "1097": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1097/placare"
+  },
+  "1100": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1100"
+  },
+  "1103": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1103/harta"
+  },
+  "1104": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1104/qvect"
+  },
+  "1106": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1106/progresie"
+  },
+  "1107": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1107/reflex"
+  },
+  "1109": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1109/joc5"
+  },
+  "1110": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1110/spion1"
+  },
+  "1111": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1111/zimeria"
+  },
+  "1112": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1112/puteri4"
+  },
+  "1113": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1113/rascoala"
+  },
+  "1114": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1114/stiva1"
+  },
+  "1115": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1115/avarcolaci"
+  },
+  "1116": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1116/karb"
+  },
+  "1117": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1117/volum"
+  },
+  "1118": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1118/clepsidra"
+  },
+  "1119": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1119/permutare1"
+  },
+  "1120": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1120/xcmmdc"
+  },
+  "1135": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1135/p2sah"
+  },
+  "1140": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1140/ordine"
+  },
+  "1144": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1144/pavare1"
+  },
+  "1146": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1146/greieri"
+  },
+  "1158": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1158"
+  },
+  "1162": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1162/rox"
+  },
+  "1163": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1163/cowboysandaliens"
+  },
+  "1164": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1164/inception"
+  },
+  "1165": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1165/puncte2"
+  },
+  "1166": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1166/geometrie"
+  },
+  "1167": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1167/naveplanare"
+  },
+  "1183": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1183/superperfecte"
+  },
+  "1185": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1185/cub2"
+  },
+  "1186": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1186/risc"
+  },
+  "1190": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1190/sipet"
+  },
+  "1193": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1193/cabana"
+  },
+  "1194": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1194/fence"
+  },
+  "1196": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1196/procente"
+  },
+  "1197": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1197/robotics"
+  },
+  "1198": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1198/sablon1"
+  },
+  "1199": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1199/metrou"
+  },
+  "1200": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1200/spiridusi"
+  },
+  "1201": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1201/text1"
+  },
+  "1202": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1202/arbvalmax"
+  },
+  "1203": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1203/ksecv"
+  },
+  "1204": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1204/trenuri"
+  },
+  "1205": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1205/nod"
+  },
+  "1206": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1206/placa"
+  },
+  "1210": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1210"
+  },
+  "1211": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1211"
+  },
+  "1219": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1219/cript"
+  },
+  "1221": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1221/piesesah"
+  },
+  "1226": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1226/nebuni"
+  },
+  "1227": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1227/spioni"
+  },
+  "1228": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1228/ssk"
+  },
+  "1229": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1229/matrice-div-et-imp"
+  },
+  "1230": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1230/teamwork"
+  },
+  "1231": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1231/cardinal"
+  },
+  "1234": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1234/easydel"
+  },
+  "1235": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1235/nessie"
+  },
+  "1236": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1236/pastile"
+  },
+  "1237": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1237/numereiajb"
+  },
+  "1239": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1239/fractii3"
+  },
+  "1241": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1241/labirint2"
+  },
+  "1242": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1242/ecluze"
+  },
+  "1243": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1243/insula"
+  },
+  "1245": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1245/birot"
+  },
+  "1247": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1247/torturi"
+  },
+  "1249": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1249"
+  },
+  "1250": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1250"
+  },
+  "1251": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1251"
+  },
+  "1252": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1252"
+  },
+  "1253": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1253"
+  },
+  "1254": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1254"
+  },
+  "1259": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1259"
+  },
+  "1263": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1263"
+  },
+  "1269": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1269"
+  },
+  "1271": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1271"
+  },
+  "1272": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1272/numararedp"
+  },
+  "1276": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1276"
+  },
+  "1279": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1279"
+  },
+  "1280": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1280"
+  },
+  "1283": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1283"
+  },
+  "1285": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1285"
+  },
+  "1292": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1292"
+  },
+  "1293": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1293"
+  },
+  "1294": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1294"
+  },
+  "1296": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1296"
+  },
+  "1299": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1299"
+  },
+  "1302": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1302"
+  },
+  "1304": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1304"
+  },
+  "1305": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1305"
+  },
+  "1312": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1312"
+  },
+  "1314": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1314"
+  },
+  "1315": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1315"
+  },
+  "1317": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1317"
+  },
+  "1323": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1323/matrice-rara"
+  },
+  "1324": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1324"
+  },
+  "1325": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1325"
+  },
+  "1328": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1328"
+  },
+  "1331": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1331"
+  },
+  "1337": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1337/susan"
+  },
+  "1338": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1338"
+  },
+  "1339": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1339"
+  },
+  "1344": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1344/nrsubsircresc2"
+  },
+  "1348": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1348"
+  },
+  "1349": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1349"
+  },
+  "1351": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1351/nano"
+  },
+  "1361": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1361"
+  },
+  "1363": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1363"
+  },
+  "1367": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1367"
+  },
+  "1368": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1368"
+  },
+  "1370": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1370/pepeuri"
+  },
+  "1371": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1371"
+  },
+  "1372": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1372"
+  },
+  "1375": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1375"
+  },
+  "1379": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1379"
+  },
+  "1381": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1381"
+  },
+  "1382": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1382"
+  },
+  "1386": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1386"
+  },
+  "1387": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1387"
+  },
+  "1389": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1389"
+  },
+  "1391": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1391"
+  },
+  "1397": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1397"
+  },
+  "1398": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1398/determinant"
+  },
+  "1401": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1401"
+  },
+  "1402": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1402"
+  },
+  "1403": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1403"
+  },
+  "1404": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1404"
+  },
+  "1406": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1406"
+  },
+  "1407": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1407"
+  },
+  "1414": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1414"
+  },
+  "1415": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1415"
+  },
+  "1416": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1416"
+  },
+  "1417": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1417"
+  },
+  "1418": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1418"
+  },
+  "1419": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1419"
+  },
+  "1421": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1421/tabel"
+  },
+  "1427": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1427/manager"
+  },
+  "1430": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1430"
+  },
+  "1431": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1431/points"
+  },
+  "1433": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1433"
+  },
+  "1445": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1445"
+  },
+  "1447": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1447/secventak"
+  },
+  "1448": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1448"
+  },
+  "1449": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1449"
+  },
+  "1455": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1455"
+  },
+  "1457": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1457"
+  },
+  "1463": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1463/tmax"
+  },
+  "1465": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1465"
+  },
+  "1467": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1467"
+  },
+  "1477": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1477/amplasare-cuvinte"
+  },
+  "1480": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1480"
+  },
+  "1484": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1484"
+  },
+  "1486": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1486/gropi"
+  },
+  "1493": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1493/masca"
+  },
+  "1498": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1498/ciocolata"
+  },
+  "1513": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1513"
+  },
+  "1514": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1514"
+  },
+  "1518": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1518/sudoku"
+  },
+  "1520": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1520"
+  },
+  "1521": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1521"
+  },
+  "1522": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1522"
+  },
+  "1523": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1523"
+  },
+  "1524": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1524"
+  },
+  "1525": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1525"
+  },
+  "1530": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1530"
+  },
+  "1531": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1531"
+  },
+  "1532": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1532"
+  },
+  "1533": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1533"
+  },
+  "1534": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1534"
+  },
+  "1535": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1535"
+  },
+  "1540": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1540"
+  },
+  "1541": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1541"
+  },
+  "1543": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1543"
+  },
+  "1545": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1545"
+  },
+  "1547": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1547"
+  },
+  "1548": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1548/minioni"
+  },
+  "1549": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1549"
+  },
+  "1552": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1552"
+  },
+  "1553": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1553"
+  },
+  "1554": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1554"
+  },
+  "1555": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1555"
+  },
+  "1556": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1556"
+  },
+  "1557": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1557"
+  },
+  "1560": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1560"
+  },
+  "1561": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1561"
+  },
+  "1570": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1570"
+  },
+  "1571": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1571"
+  },
+  "1572": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1572/componentebiconexe"
+  },
+  "1577": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1577"
+  },
+  "1578": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1578"
+  },
+  "1579": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1579"
+  },
+  "1586": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1586"
+  },
+  "1587": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1587"
+  },
+  "1588": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1588"
+  },
+  "1589": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1589"
+  },
+  "1593": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1593"
+  },
+  "1597": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1597/vizita"
+  },
+  "1599": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1599"
+  },
+  "1602": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1602"
+  },
+  "1605": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1605"
+  },
+  "1606": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1606"
+  },
+  "1607": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1607"
+  },
+  "1614": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1614/litere1"
+  },
+  "1616": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1616/galerie"
+  },
+  "1619": {
+    "status": "exists",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1619/pic"
+  },
+  "1624": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1624"
+  },
+  "1626": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1626"
+  },
+  "1627": {
+    "status": "missing",
+    "checkedAt": "2026-12-01",
+    "url": "https://www.pbinfo.ro/probleme/1627"
+  }
+}

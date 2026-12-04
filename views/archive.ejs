@@ -3,6 +3,7 @@
 
 <main class="page archive-page">
   <div class="page-head">
+    <span class="section-index" aria-hidden="true">01 / ARHIVA</span>
     <h1 class="page-title"><%= t('archive_title') %></h1>
     <p class="page-sub"><%= t('archive_subtitle') %></p>
   </div>
@@ -10,7 +11,8 @@
   <form class="archive-controls" method="get" action="/p" id="archiveForm">
     <div class="search-box">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-      <input type="text" name="q" id="searchInput" value="<%= query %>" placeholder="<%= t('archive_search_ph') %>" autocomplete="off">
+      <label class="sr-only" for="searchInput"><%= t('archive_search_ph') %></label>
+      <input type="search" name="q" id="searchInput" value="<%= query %>" placeholder="<%= t('archive_search_ph') %>" autocomplete="off">
     </div>
     <div class="filter-row">
       <div class="grade-radios" role="radiogroup" aria-label="<%= t('archive_filter_grade') %>">
@@ -29,10 +31,6 @@
         <label class="grade-radio">
           <input type="radio" name="grade" value="11" <%= String(selectedGrade) === '11' ? 'checked' : '' %>>
           <span><%= t('archive_grade_11_short') %></span>
-        </label>
-        <label class="grade-radio">
-          <input type="radio" name="grade" value="12" <%= String(selectedGrade) === '12' ? 'checked' : '' %>>
-          <span><%= t('archive_grade_12_short') %></span>
         </label>
       </div>
       <div class="difficulty-radios" role="radiogroup" aria-label="<%= t('archive_filter_difficulty') %>">
@@ -95,7 +93,7 @@
               <span class="grade-chip"><%= archiveGradeLabel %></span>
             <% } %>
             <% if (hasSolution(p.id)) { %>
-              <span class="sol-badge">&#128221; Soluție</span>
+              <span class="sol-badge">Soluție C++</span>
             <% } %>
           </div>
         </a>
@@ -114,7 +112,7 @@
           <% if (item.type === 'ellipsis') { %>
             <span class="pager-ellipsis">..</span>
           <% } else { %>
-            <a href="<%= item.url %>" class="pager-link <%= item.current ? 'active' : '' %>"><%= item.page %></a>
+            <a href="<%= item.url %>" class="pager-link <%= item.current ? 'active' : '' %>" <%= item.current ? 'aria-current="page"' : '' %>><%= item.page %></a>
           <% } %>
         <% }) %>
 

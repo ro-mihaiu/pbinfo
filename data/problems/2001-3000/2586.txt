@@ -1,0 +1,23 @@
+#2586 getsecvbits
+Sursa specificației: https://www.pbinfo.ro/probleme/2586
+
+Cerința
+
+Extrageți biții 8, 7 și 6 ai întregului n și interpretați-i în aceeași ordine ca un număr pe trei biți.
+
+Date de intrare
+
+Se citește n de la tastatură.
+
+Date de ieșire
+
+Se afișează valoarea dintre 0 și 7 a celor trei biți.
+
+Restricții și precizări
+
+- n este întreg cu semn pe 32 de biți.
+
+Exemplu
+
+Intrare: 65
+Ieșire: 1

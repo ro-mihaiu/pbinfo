@@ -1,0 +1,23 @@
+#2587 swapbytes
+Sursa specificației: https://www.pbinfo.ro/probleme/2587
+
+Cerința
+
+Schimbați între ei cei doi octeți ai reprezentării pe 16 biți a întregului n și afișați noua valoare cu semn.
+
+Date de intrare
+
+Se citește n de la tastatură.
+
+Date de ieșire
+
+Se afișează valoarea obținută după schimbarea octeților.
+
+Restricții și precizări
+
+- -32768 ≤ n ≤ 32767.
+
+Exemplu
+
+Intrare: 1
+Ieșire: 256

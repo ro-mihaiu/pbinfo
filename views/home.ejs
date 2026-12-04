@@ -44,33 +44,25 @@
   <section class="section">
     <div class="section-head row">
       <div>
-        <h2 class="section-title"><%= t('recent_title') %></h2>
-        <p class="section-sub"><%= t('recent_subtitle') %></p>
+        <h2 class="section-title"><%= t('nav_changes') %></h2>
+        <p class="section-sub">Cele mai recente modificări pe GitHub.</p>
       </div>
-      <a href="/p" class="btn btn-ghost btn-sm"><%= t('view_all') %> &rarr;</a>
+      <a href="/s" class="btn btn-ghost btn-sm"><%= t('view_all') %> &rarr;</a>
     </div>
-    <div class="problem-grid">
-      <% recent.forEach(function(p) { %>
-<a href="/p/<%= p.id %>" class="card problem-card">
-          <div class="card-top">
-            <span class="problem-id">#<%= p.id %></span>
-            <span class="diff-badge diff-<%= p.difficulty %>"><%= grades.getDifficultyLabel(p.difficulty) %></span>
-          </div>
-          <h3 class="card-title"><%= p.titles.ro %></h3>
-          <div class="card-tags">
-            <% (p.tags || []).slice(0, 3).forEach(function(tag) { %>
-              <span class="tag"><%= tag %></span>
-            <% }) %>
-          </div>
-          <div class="card-foot">
-            <% const homeGradeLabel = grades.getGradeLabel(p.grade); %>
-            <% if (homeGradeLabel) { %>
-              <span class="grade-chip"><%= homeGradeLabel %></span>
-            <% } %>
-          </div>
-        </a>
-      <% }) %>
-    </div>
+    <% if (changesStale) { %><p class="changes-notice">Istoricul GitHub nu s-a putut actualiza acum. Postările afișate pot să nu includă cele mai recente commituri.</p><% } %>
+    <% if (recentChanges.length) { %>
+      <div class="home-changes">
+        <% recentChanges.forEach(function(post) { %>
+          <a class="home-change" href="<%= post.url %>" target="_blank" rel="noopener noreferrer">
+            <span class="home-change-date"><% if (post.date) { %><time datetime="<%= post.date %>"><%= new Date(post.date).toLocaleDateString('ro-RO', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Europe/Bucharest' }) %></time><% } %></span>
+            <span class="home-change-title"><%= post.subject %></span>
+            <span class="home-change-sha"><%= post.sha %> <span aria-hidden="true">↗</span></span>
+          </a>
+        <% }) %>
+      </div>
+    <% } else { %>
+      <p class="changes-notice">Nu s-au putut încărca schimbările. <a href="https://github.com/ro-mihaiu/pbinfo/commits/main" target="_blank" rel="noopener noreferrer">Vezi commiturile pe GitHub</a>.</p>
+    <% } %>
   </section>
 </main>
 

@@ -1,0 +1,24 @@
+Cerința
+
+Se dau N numere naturale a(1)..a(N), cu a(i) ≤ a(i+1) ≤ 2×a(i). Puneți semnul + sau - înaintea fiecăruia astfel încât suma cu semn S să satisfacă 0 ≤ S ≤ a(1). Este suficientă oricare soluție validă.
+
+Date de intrare
+
+Fișierul sir.in conține N și apoi cele N valori.
+
+Date de ieșire
+
+Fișierul sir.out conține un șir de N semne, în ordinea valorilor.
+
+Restricții și precizări
+
+1 ≤ N ≤ 100000; 1 ≤ a(i) ≤ 10^9.
+
+Exemplu
+
+Intrare
+3
+2 3 5
+
+Ieșire
+--+

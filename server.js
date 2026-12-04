@@ -17,6 +17,7 @@ const i18n = require('./lib/i18n');
 const grades = require('./lib/grades');
 const parser = require('./lib/parser');
 const pbinfo = require('./lib/pbinfo');
+const officialStatus = require('./lib/official-status');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -91,12 +92,13 @@ app.get('/', async (req, res, next) => {
   try {
     const problems = store.getProblems();
     const totalSolutions = countSolutions();
-    const recent = [...problems].sort((a, b) => b.id - a.id).slice(0, 6);
+    const changelog = await getRecentChangePosts();
 
     res.render('home', {
       totalProblems: problems.length,
       totalSolutions,
-      recent
+      recentChanges: changelog.posts.slice(0, 5),
+      changesStale: changelog.stale
     });
   } catch (err) {
     next(err);
@@ -221,7 +223,7 @@ function getUnresolvedProblemGroups(categoryDefinitions, reviewedIds = new Set()
   }
 
   for (const problem of store.getProblems()) {
-    if (reviewedIds.has(problem.id)) continue;
+    if (reviewedIds.has(problem.id) || officialStatus.isOfficiallyMissing(problem.id)) continue;
     const statementExists = hasFullProblemStatement(problem);
     const solutionExists = store.hasSolution(problem.id);
     if (statementExists && solutionExists) continue;
@@ -730,10 +732,13 @@ async function renderProblemById(req, res) {
     'Date de intrare': problem.details?.date_intrare,
     'Date de ieșire': problem.details?.date_iesire,
     'Restricții și precizări': problem.details?.restrictii
-  }).filter(([, content]) => content).map(([heading, content]) => ({ heading, content })) : [];
+  }).filter(([, content]) => String(content || '').trim()).map(([heading, content]) => ({ heading, content: String(content).trim() })) : [];
   const statementSummary = !hasFullStatement ? String(problem.details?.enunt || '').trim() : '';
-  const examples = problem.details?.exemple || [];
-  const officialPageMissing = await pbinfo.isOfficialPageMissing(id);
+  const examples = (problem.details?.exemple || []).filter(example =>
+    String(example.date_intrare || example.date_iesire || example.explicatie || '').trim());
+  const recordedStatus = officialStatus.getOfficialStatus(id);
+  const officialPageMissing = recordedStatus === 'missing' ||
+    (recordedStatus === null && (!statement.length || !solution) && await pbinfo.isOfficialPageMissing(id));
 
   res.render('problem', {
     title: `#${problem.id} · ${problem.titles?.ro || String(id)}`,

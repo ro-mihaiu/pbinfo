@@ -1,0 +1,28 @@
+Cerința
+
+Se dau n șiruri nevide formate numai din literele a și b. Determinați lungimea celei mai lungi subsecvențe de caractere consecutive care apare în fiecare șir.
+
+Date de intrare
+
+Fișierul subsecvente.in conține n, apoi câte un șir pe fiecare dintre următoarele n linii.
+
+Date de ieșire
+
+Fișierul subsecvente.out conține lungimea maximă cerută.
+
+Restricții și precizări
+
+2 ≤ n ≤ 4. Lungimea totală a șirurilor este sub 50001.
+Există cel puțin o subsecvență comună, iar răspunsul nu depășește 60.
+
+Exemplu
+
+Intrare
+4
+abbabaaaaabb
+aaaababab
+bbbbaaaab
+aaaaaaabaaab
+
+Ieșire
+5

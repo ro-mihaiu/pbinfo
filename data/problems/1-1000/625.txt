@@ -1,0 +1,30 @@
+Cerința
+
+Fiecare vrajă este un cuvânt cu litere mici. Vocalele sunt a, e, i, o, u, q, w, y; celelalte litere sunt consoane. Puterea de bază este partea întreagă a raportului (număr_vocale×V + număr_consoane×C) / număr_litere_distincte, plus 1. Pentru fiecare grup maximal de cel puțin două litere identice alăturate, adăugați puterea literei ridicată la lungimea grupului. O vrajă cu cel puțin un astfel de grup este specială. Pentru p=1 numărați vrăjile speciale; pentru p=2 găsiți prima vrajă cu putere maximă și câte vrăji au acea putere.
+
+Date de intrare
+
+Fișierul vraji.in conține p, apoi N V C și N vrăji, în ordinea în care sunt amintite.
+
+Date de ieșire
+
+Pentru p=1, vraji.out conține numărul vrăjilor speciale. Pentru p=2, conține numărul vrăjilor de putere maximă, urmat de prima astfel de vrajă.
+
+Restricții și precizări
+
+-50 ≤ V, C ≤ 50; 1 ≤ N ≤ 50000. Fiecare vrajă are cel mult 50 de litere. Puterea calculată se încadrează în 32 de biți cu semn.
+
+Exemplu
+
+Intrare
+2
+6 5 2
+stupefy
+accio
+expelliarmus
+depulso
+levicorpus
+reductuu
+
+Ieșire
+1 reductuu

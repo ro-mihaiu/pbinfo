@@ -1,0 +1,41 @@
+Cerința
+
+Se dă un șir de N numere și Q operații. Operația 0 a b val adaugă val fiecărui element din intervalul [a,b]. Operația 1 a b cere cel mai mic număr par și cel mai mare număr impar din acel interval, în această ordine. Pentru fiecare valoare inexistentă afișați -1.
+
+Date de intrare
+
+De la tastatură se citesc N, cele N valori inițiale, Q și apoi cele Q operații.
+
+Date de ieșire
+
+Afișați câte o linie cu două numere pentru fiecare operație de tip 1.
+
+Restricții și precizări
+
+N, Q ≤ 200000. Valorile inițiale și valorile adăugate sunt între 1 și 2000000000.
+
+Exemplu
+
+Intrare
+7
+5 6 3 1 9 8 5
+10
+1 2 5
+0 2 3 2
+1 2 4
+0 2 7 3
+1 2 4
+1 4 7
+0 5 7 1
+1 1 6
+1 1 2
+1 3 4
+
+Ieșire
+6 9
+8 5
+4 11
+4 11
+4 13
+-1 11
+4 -1

@@ -1,0 +1,29 @@
+Cerința
+
+Considerați șirul Fibonacci F(1)=F(2)=1, iar F(k)=F(k-1)+F(k-2) pentru k ≥ 3. Folosind termenii cu indicii de la 1 la N drept numărător și numitor, determinați câte fracții subunitare distincte și ireductibile se pot forma.
+
+Date de intrare
+
+Fișierul fibofrac.in conține numărul natural N.
+
+Date de ieșire
+
+Fișierul fibofrac.out conține numărul F de fracții cerute.
+
+Restricții și precizări
+
+1 ≤ N < 1000000.
+Două fracții ireductibile sunt diferite dacă numărătorii sau numitorii lor diferă.
+0 ≤ F < 2^63.
+
+Exemplu
+
+Intrare
+7
+
+Ieșire
+14
+
+Explicație
+
+Primii șapte termeni sunt 1, 1, 2, 3, 5, 8, 13; ei dau 14 fracții distincte care respectă cerința.

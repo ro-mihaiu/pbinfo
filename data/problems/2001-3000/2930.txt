@@ -1,0 +1,23 @@
+#2930 NREcou
+Sursa specificației: https://www.pbinfo.ro/probleme/2930
+
+Cerința
+
+Numărați numerele cu exact N cifre a căror scriere zecimală constă din repetarea de cel puțin două ori a aceluiași bloc de cifre. Afișați rezultatul modulo 1.000.000.017.
+
+Date de intrare
+
+nrecou.in conține N.
+
+Date de ieșire
+
+nrecou.out conține numărul de valori ecou modulo 1.000.000.017.
+
+Restricții și precizări
+
+- 1 ≤ N ≤ 1.000.000.
+
+Exemplu
+
+nrecou.in: 3
+nrecou.out: 9

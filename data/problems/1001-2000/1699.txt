@@ -1,0 +1,29 @@
+Cerința
+
+Pe o tablă R×R, K celule sunt semnalizatoare marcate N, E, S sau V; celelalte sunt libere. Roboțelul pornește din (1,1), merge inițial spre est dacă acea celulă este liberă și schimbă direcția când ajunge pe un semnalizator. Într-un pas trece la o celulă vecină. O pereche blocantă este formată din două semnalizatoare consecutive pe aceeași linie, marcate E apoi V, sau pe aceeași coloană, marcate S apoi N. Roboțelul se oprește înainte de a ieși din tablă printr-o celulă liberă de pe margine ori după ce ajunge dintr-un semnalizator al unei perechi blocante în celălalt.
+
+Pentru P=1 găsiți toate perechile blocante. Pentru P=2 numărați pașii făcuți în fiecare dintre cele patru direcții.
+
+Date de intrare
+
+Fișierul robotel.in conține P, apoi R K. Urmează K linii cu linia, coloana și litera fiecărui semnalizator.
+
+Date de ieșire
+
+Pentru P=1, în robotel.out scrieți câte o pereche pe linie ca L1 C1 L2 C2, ordonată după linia și coloana primei celule; scrieți 0 dacă nu există perechi. Pentru P=2 scrieți patru numere: pașii spre nord, est, sud și vest, în această ordine.
+
+Restricții și precizări
+
+2 ≤ R ≤ 200; 1 ≤ K ≤ R×R. Fiecare semnalizator are o singură literă. Pentru P=2, deplasarea se oprește întotdeauna.
+
+Exemplu
+
+Intrare
+2
+5 3
+1 3 S
+4 1 E
+4 3 V
+
+Ieșire
+0 2 3 2

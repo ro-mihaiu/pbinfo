@@ -1,0 +1,29 @@
+Cerința
+
+Mențineți un șir de N matrice pătratice K×K. Operația 1 A B cere produsul matricelor de pe pozițiile A..B, în această ordine. Operația 2 A B înlocuiește matricea de pe poziția A cu matricea codificată B. Afișați fiecare produs modulo 9901.
+
+Date de intrare
+
+Fișierul aepim.in conține N K, apoi N coduri de câte K×K cifre 1 sau 2, obținute prin citirea matricei pe linii. Urmează M și M operații, fiecare descrisă prin T A B.
+
+Date de ieșire
+
+În aepim.out scrieți câte un produs pentru fiecare operație de tip 1. Elementele matricei rezultat se afișează pe linii, separate prin spații, modulo 9901.
+
+Restricții și precizări
+
+1 ≤ N, M ≤ 100000; 2 ≤ K ≤ 3. Pozițiile din șir încep de la 1.
+
+Exemplu
+
+Intrare
+4 2
+1121 1221 1121 1121
+3
+1 2 4
+2 2 2112
+1 2 4
+
+Ieșire
+11 8 10 7
+10 7 11 8

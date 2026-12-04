@@ -1,0 +1,27 @@
+Cerința
+
+Împărțiți numerele 1..N² în N submulțimi disjuncte cu câte N elemente, fiecare afișată crescător. Toate submulțimile trebuie să aibă aceeași sumă. În plus, în nicio submulțime diferența dintre două elemente consecutive nu poate fi N-1 sau N+1. Afișați oricare partiție validă.
+
+Date de intrare
+
+Fișierul partitie.in conține N.
+
+Date de ieșire
+
+Fișierul partitie.out conține N linii, fiecare cu elementele crescătoare ale unei submulțimi.
+
+Restricții și precizări
+
+5 ≤ N ≤ 1000.
+
+Exemplu
+
+Intrare
+5
+
+Ieșire
+1 8 15 17 24
+3 10 12 19 21
+5 7 14 16 23
+2 9 11 18 25
+4 6 13 20 22

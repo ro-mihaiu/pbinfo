@@ -1,0 +1,28 @@
+Cerința
+
+Pentru fiecare raft de lungime L aveți o cutie cu N cărți de grosimi cunoscute. Alegeți și poziționați cât mai puține cărți pe raft astfel încât niciuna dintre cărțile rămase în cutie să nu mai încapă în spațiile libere. Distanța dintre cărțile așezate poate fi un număr real pozitiv.
+
+Date de intrare
+
+Fișierul carti.in conține T. Pentru fiecare raft urmează N L, apoi grosimile celor N cărți ale sale.
+
+Date de ieșire
+
+Fișierul carti.out conține câte un număr minim pe linie pentru fiecare raft.
+
+Restricții și precizări
+
+1 ≤ T ≤ 13; 1 ≤ L ≤ 10000; 1 ≤ N ≤ 100. Nicio carte nu este mai groasă decât raftul său. Fiecare carte așezată trebuie să fie complet în interiorul raftului.
+
+Exemplu
+
+Intrare
+2
+5 23
+1 4 4 4 1
+2 13
+5 4
+
+Ieșire
+4
+1

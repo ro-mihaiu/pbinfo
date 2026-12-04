@@ -1,0 +1,23 @@
+#1713 ecuatie3
+Sursa specificației: https://www.pbinfo.ro/probleme/1713
+
+Cerința
+
+Numărați tuplurile ordonate de N numere naturale al căror produs este T.
+
+Date de intrare
+
+ecuatie3.in conține N și T.
+
+Date de ieșire
+
+ecuatie3.out conține numărul de tupluri cerute.
+
+Restricții și precizări
+
+- 1 ≤ N ≤ 10; 2 ≤ T < 10^15.
+
+Exemplu
+
+ecuatie3.in: 2 28
+ecuatie3.out: 6

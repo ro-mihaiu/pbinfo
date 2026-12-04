@@ -1,0 +1,23 @@
+#2577 getbit
+Sursa specificației: https://www.pbinfo.ro/probleme/2577
+
+Cerința
+
+Pentru fiecare pereche (n, b), aflați bitul de pe poziția b din reprezentarea pe 64 de biți a întregului n. Poziția 0 este bitul cel mai puțin semnificativ.
+
+Date de intrare
+
+Se citește T, apoi T perechi n b de la tastatură.
+
+Date de ieșire
+
+Se afișează pe un singur rând cei T biți, fără separatori.
+
+Restricții și precizări
+
+- n este întreg cu semn pe 64 de biți; 0 ≤ b ≤ 63.
+
+Exemplu
+
+Intrare: 2 / 6 0 / 5 2
+Ieșire: 01

@@ -1,0 +1,28 @@
+Cerința
+
+Robotul parcurge axa de la 0 la Xf cu viteză de o unitate pe unitate de timp. Poate transmite pachete numai în N intervale disjuncte de recepție. Un pachet ocupă D unități de timp și trebuie transmis complet; după ce oprește transmisia, robotul poate începe din nou abia după cel puțin T unități de timp. Determinați numărul maxim de pachete care pot fi trimise până la Xf.
+
+Date de intrare
+
+Fișierul curiosity2.in conține Xf D T N, apoi N perechi Xi Li: începutul și lungimea fiecărei zone, în ordine crescătoare după Xi.
+
+Date de ieșire
+
+Fișierul curiosity2.out conține numărul maxim de pachete.
+
+Restricții și precizări
+
+1 ≤ N ≤ 100000; 1 ≤ D ≤ 1000000; 1 ≤ T ≤ 1000000000.
+0 < Li, Xf ≤ 1000000000 și 0 ≤ Xi ≤ Xf.
+Un pachet începe și se termină la coordonate întregi. Transmisiile nu se suprapun și trebuie încheiate până la Xf.
+
+Exemplu
+
+Intrare
+16 2 3 3
+2 5
+8 4
+14 3
+
+Ieșire
+4

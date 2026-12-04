@@ -1,0 +1,23 @@
+#2174 numar6
+Sursa specificației: https://www.pbinfo.ro/probleme/2174
+
+Cerința
+
+Din multiplii a n numere prime distincte formați un șir strict crescător, fiecare valoare apărând o singură dată. Aflați valoarea de pe poziția m, numerotată de la 1.
+
+Date de intrare
+
+numar6.in conține n și m, apoi cele n numere prime în ordine crescătoare.
+
+Date de ieșire
+
+numar6.out conține al m-lea multiplu din reuniunea cerută.
+
+Restricții și precizări
+
+- n ≤ 100; m ≤ 15.000; ultimul număr prim este sub 1.000.000.
+
+Exemplu
+
+numar6.in: 3 10 / 2 3 5
+numar6.out: 14

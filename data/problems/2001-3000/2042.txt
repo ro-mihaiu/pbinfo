@@ -1,0 +1,42 @@
+Cerința
+
+Procesați M evenimente asupra unei rețele de orașe, inițial goală. Evenimentul 1 adaugă următorul oraș numerotat consecutiv. Evenimentul 2 x y c propune un drum bidirecțional de cost c între orașele x și y. Pentru evenimentul 3 x, aflați costul minim necesar pentru a conecta toate orașele din componenta lui x folosind drumurile propuse până atunci. Afișați răspunsul pentru fiecare eveniment de tip 3.
+
+Date de intrare
+
+Fișierul episodul1.in conține M, apoi M linii cu evenimentele în formatul 1, 2 x y c sau 3 x.
+
+Date de ieșire
+
+În episodul1.out scrieți câte un răspuns pe linie pentru interogările de tip 3, în ordinea apariției.
+
+Restricții și precizări
+
+1 ≤ M ≤ 1000000. Costul unui drum nu depășește 100000000.
+
+Exemplu
+
+Intrare
+14
+1
+1
+3 1
+3 2
+2 1 2 1
+3 2
+1
+2 1 3 1
+3 1
+1
+1
+2 3 4 3
+3 4
+3 5
+
+Ieșire
+0
+0
+1
+2
+5
+0

@@ -1,0 +1,25 @@
+Cerința
+
+O parolă conține exact a litere mici, b litere mari, c cifre și d caractere din mulțimea ! @ # $ %. Pentru p=1 determinați parola de rang x în ordinea lexicografică precizată. Pentru p=2 numărați parolele distincte, modulo 666013.
+
+Date de intrare
+
+Fișierul passwd.in conține p, apoi a b c d și x. Valoarea x este citită și pentru p=2, deși nu influențează răspunsul.
+
+Date de ieșire
+
+Fișierul passwd.out conține parola de rang x pentru p=1 ori numărul de parole modulo 666013 pentru p=2.
+
+Restricții și precizări
+
+1 ≤ a, b, c, d ≤ 2500; 1 ≤ x ≤ 4000000. Ordinea caracterelor este: a..z, A..Z, 0..9, apoi ! @ # $ %.
+
+Exemplu
+
+Intrare
+1
+1 1 1 1
+66
+
+Ieșire
+aA@5

@@ -1,0 +1,23 @@
+#1256 FListaVerPalindrom
+Sursa specificației: https://www.pbinfo.ro/probleme/1256
+
+Cerința
+
+Implementați funcția bool palindrom(node *l) pentru o listă simplu înlănțuită ale cărei noduri au câmpurile char key și node *next. Rezultatul este adevărat dacă șirul de caractere din listă se citește la fel în ambele sensuri.
+
+Date de intrare
+
+Lista și structura node sunt furnizate de programul care apelează funcția.
+
+Date de ieșire
+
+Funcția returnează o valoare bool și nu afișează nimic.
+
+Restricții și precizări
+
+- Lista are cel puțin două noduri; caracterele sunt comparate exact după codul ASCII.
+- Numele și prototipul funcției trebuie păstrate.
+
+Exemplu
+
+Lista r a d a r produce true.

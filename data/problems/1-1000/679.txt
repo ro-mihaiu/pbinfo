@@ -1,0 +1,25 @@
+Cerința
+
+Din (0,0) trebuie să ajungeți în (X,X), deplasându-vă numai cu un pas la dreapta sau în sus. Fiecare pas consumă un litru dintr-un rezervor de capacitate K. În punctele diagonale permise (a,a) puteți reumple rezervorul; N puncte diagonale sunt interzise. Numărați traseele valide distincte, modulo 997.
+
+Date de intrare
+
+Fișierul calatorie.in conține X K, apoi N și indicii a ai celor N puncte (a,a) interzise.
+
+Date de ieșire
+
+Fișierul calatorie.out conține numărul traseelor modulo 997.
+
+Restricții și precizări
+
+1 ≤ X ≤ 50000; 2 ≤ K ≤ 50; 0 ≤ N ≤ 10. Călătoria începe cu rezervorul plin și există cel puțin un traseu valid.
+
+Exemplu
+
+Intrare
+3 10
+1
+1
+
+Ieșire
+8

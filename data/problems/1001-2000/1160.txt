@@ -1,0 +1,23 @@
+#1160 Necuatie
+Sursa specificației: https://www.pbinfo.ro/probleme/1160
+
+Cerința
+
+Numărați șirurile de lungime n formate din -1, 0 și 1 care au suma 0. Afișați numărul modulo 555557.
+
+Date de intrare
+
+necuatie.in conține n.
+
+Date de ieșire
+
+necuatie.out conține numărul de șiruri cerut modulo 555557.
+
+Restricții și precizări
+
+- 1 ≤ n ≤ 2.000.
+
+Exemplu
+
+necuatie.in: 3
+necuatie.out: 7

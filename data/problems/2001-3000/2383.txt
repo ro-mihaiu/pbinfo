@@ -1,0 +1,34 @@
+Cerința
+
+O plajă este împărțită într-o grilă a×b. Unele celule conțin umbrele. Fiecare turist încearcă, în ordine, să așeze un prosop dreptunghiular: prosoapele se pot suprapune, dar niciunul nu poate acoperi o umbrelă. După aceste încercări, fiecare localnic verifică dacă dreptunghiul său favorit nu conține nici umbrelă, nici prosop așezat. Numărați turiștii care au reușit și localnicii cu dreptunghiuri libere.
+
+Date de intrare
+
+Fișierul plaja1.in conține a b u, apoi u coordonate de umbrele. Urmează N și N dreptunghiuri de prosoape x1 y1 x2 y2, apoi M și M dreptunghiuri favorite în același format.
+
+Date de ieșire
+
+Fișierul plaja1.out conține cele două numere cerute, în această ordine.
+
+Restricții și precizări
+
+3 ≤ a, b ≤ 2000; 0 ≤ u ≤ 100; 3 ≤ N, M ≤ 100000.
+Coordonatele grilei încep de la (1,1); pentru fiecare dreptunghi, x1 ≤ x2 și y1 ≤ y2, iar toate coordonatele sunt în grilă.
+
+Exemplu
+
+Intrare
+12 13 1
+6 11
+4
+3 4 7 7
+5 6 8 8
+9 2 10 3
+5 10 8 12
+3
+1 8 3 13
+10 3 12 4
+2 10 5 12
+
+Ieșire
+3 2
